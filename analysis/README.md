@@ -14,3 +14,10 @@ Ohio's conditional rule (HB 96) begins Sep 2025, after the data end.
 Design: triple difference (covered public sector vs private Business, within state, pre/post,
 vs other states), Poisson with state×sector, state×month and sector×month fixed effects;
 inference by placebo-in-space randomisation over states with comparable pre-period volume.
+
+## Power / efficiency (`power_and_efficiency.py` → `output/results_power.txt`)
+
+Decomposes the estimator's sampling variance, measures non-Poisson state-level shocks
+across placebo states, compares DiD / triple-difference / optimally-weighted estimators,
+pools NC and FL by inverse variance, and runs studentised randomisation inference
+(single-state and joint).

@@ -1,0 +1,30 @@
+
+=== North Carolina (covered: Government, Education; start 2021-12) ===
+Attack counts  covered pre/post: 24/11   business pre/post: 23/40
+Share of triple-difference sampling variance: treated covered 64%, treated business 33%, other states (both sectors) 3%
+Placebo states n=36: excess state-shock var covered=-0.001, business=-0.048, cov=+0.017;  SD of standardised placebo DiD = 1.05 (1.0 = pure Poisson noise)
+  DiD vs other states (w=0)            IRR=0.41  se=0.36  one-sided p=0.008
+  Triple diff (w=1)                    IRR=0.39  se=0.41  one-sided p=0.011
+  Optimal control weight (w=0.25)      IRR=0.41  se=0.36  one-sided p=0.006
+  Studentised RI (DiD): z=-2.42, one-sided p=0.026 (n placebo=38; smallest attainable p=0.026)
+  donut: drop 12 months before law     IRR=0.35  se=0.37
+  horizon: through Dec 2023 only       IRR=0.60  se=0.39
+  placebo-in-time (law 2 yrs early)    IRR=0.81  se=0.41
+
+=== Florida (covered: Government; start 2022-07) ===
+Attack counts  covered pre/post: 20/13   business pre/post: 54/65
+Share of triple-difference sampling variance: treated covered 74%, treated business 20%, other states (both sectors) 6%
+Placebo states n=26: excess state-shock var covered=-0.049, business=-0.056, cov=-0.008;  SD of standardised placebo DiD = 1.05 (1.0 = pure Poisson noise)
+  DiD vs other states (w=0)            IRR=0.84  se=0.36  one-sided p=0.314
+  Triple diff (w=1)                    IRR=0.86  se=0.42  one-sided p=0.357
+  Optimal control weight (w=0.00)      IRR=0.84  se=0.36  one-sided p=0.314
+  Studentised RI (DiD): z=-0.48, one-sided p=0.321 (n placebo=27; smallest attainable p=0.036)
+  donut: drop 12 months before law     IRR=0.84  se=0.37
+  horizon: through Dec 2023 only       IRR=0.79  se=0.50
+  placebo-in-time (law 2 yrs early)    IRR=0.73  se=0.49
+
+=== Pooled across NC and FL (inverse-variance weights) ===
+  DiD vs other states      IRR=0.60  90% CI [0.39, 0.90]  one-sided p=0.021  80%-power MDE (one-sided 5%): IRR 0.53
+  Triple diff              IRR=0.57  90% CI [0.35, 0.93]  one-sided p=0.029  80%-power MDE (one-sided 5%): IRR 0.48
+  Optimal control weight   IRR=0.59  90% CI [0.39, 0.89]  one-sided p=0.018  80%-power MDE (one-sided 5%): IRR 0.53
+  Joint studentised RI (pooled DiD z=-2.04): one-sided p=0.025
