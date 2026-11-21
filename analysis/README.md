@@ -21,3 +21,17 @@ Decomposes the estimator's sampling variance, measures non-Poisson state-level s
 across placebo states, compares DiD / triple-difference / optimally-weighted estimators,
 pools NC and FL by inverse variance, and runs studentised randomisation inference
 (single-state and joint).
+
+## Pre-trend bounds, joint tests, Bayesian model
+
+- `honest_did.py` → `output/results_honest_did.txt`, `honest_did.csv`: Poisson event study
+  (12-month bins around each law), Rambachan–Roth sensitivity. Smoothness class uses the
+  optimal fixed-length CI; relative-magnitudes class uses a bootstrap of identified-set bounds
+  (approximation to RR's conditional test).
+- `joint_test.py` → `output/results_joint_test.txt`: sign-pattern tests of backlash vs deterrence
+  vs displacement, with randomisation inference over placebo-state pairs, under two baselines
+  (all pre-law months; 12 months before the law).
+- `bayes_model.py` → `output/results_bayes.txt`, `bayes_main_draws.csv` (needs pymc, arviz;
+  ~5 min): negative-binomial hierarchical model, state×sector baselines and trends partially
+  pooled across all 50 states, NC/FL effects partially pooled; five prior/specification variants.
+- `figures_robustness.py` → `output/robustness_honestdid_bayes.png`.

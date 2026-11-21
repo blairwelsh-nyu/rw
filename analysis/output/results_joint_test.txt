@@ -1,0 +1,30 @@
+=== Baseline: all pre-law months ===
+  North Carolina  covered IRR 0.42 (z -2.40) | uncovered IRR 1.25 (z +0.98)
+     placebo states n=41
+  Florida         covered IRR 0.85 (z -0.45) | uncovered IRR 1.07 (z +0.42)
+     placebo states n=34
+  Backlash vs public bodies (cov+)           T=-2.85  one-sided RI p=0.975
+  Backlash vs whole state (cov+, unc+)       T=-1.45  one-sided RI p=0.744
+  Deterrence (cov-)                          T=+2.85  one-sided RI p=0.025
+  Deterrence + displacement (cov-, unc+)     T=+4.25  one-sided RI p=0.015
+  Omnibus: anything changed (sum z^2)        T=7.10  RI p=0.125
+
+=== Baseline: 12 months before the law only ===
+  North Carolina  covered IRR 0.96 (z -0.06) | uncovered IRR 1.32 (z +0.93)
+     placebo states n=39
+  Florida         covered IRR 0.76 (z -0.45) | uncovered IRR 1.15 (z +0.56)
+     placebo states n=22
+  Backlash vs public bodies (cov+)           T=-0.50  one-sided RI p=0.498
+  Backlash vs whole state (cov+, unc+)       T=+0.98  one-sided RI p=0.186
+  Deterrence (cov-)                          T=+0.50  one-sided RI p=0.502
+  Deterrence + displacement (cov-, unc+)     T=+1.99  one-sided RI p=0.241
+  Omnibus: anything changed (sum z^2)        T=1.38  RI p=0.853
+
+=== Auxiliary implication: ransom payments by covered public bodies ===
+  (both deterrence and compliance predict fewer payments; backlash-by-non-payment predicts
+   payments fall too, so this tests whether the law binds, not which theory holds)
+Ransom_Paid   No  Yes
+ban_cov              
+False        112   20
+True          10    0
+  One-sided Fisher (lower payment rate under ban): p=0.21
