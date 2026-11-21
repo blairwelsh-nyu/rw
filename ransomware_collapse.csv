@@ -1,0 +1,2041 @@
+year,month_n,state_name,attack
+2018,1,Florida,1
+2018,1,Indiana,2
+2018,1,Mississippi,1
+2018,1,New Mexico,1
+2018,1,North Carolina,1
+2018,1,South Carolina,2
+2018,1,South Dakota,1
+2019,1,Connecticut,1
+2019,1,Iowa,1
+2019,1,Maryland,1
+2019,1,New Jersey,1
+2019,1,Ohio,2
+2019,1,Oklahoma,1
+2019,1,Texas,2
+2019,1,Washington,2
+2020,1,California,7
+2020,1,Connecticut,1
+2020,1,Delaware,2
+2020,1,Florida,5
+2020,1,Illinois,1
+2020,1,Indiana,1
+2020,1,Louisiana,3
+2020,1,Michigan,1
+2020,1,Missouri,1
+2020,1,Nevada,1
+2020,1,New Jersey,2
+2020,1,New Mexico,1
+2020,1,New York,2
+2020,1,North Carolina,1
+2020,1,Ohio,1
+2020,1,Oregon,1
+2020,1,Texas,1
+2020,1,Virginia,1
+2020,1,Wisconsin,2
+2021,1,Arizona,1
+2021,1,California,2
+2021,1,Connecticut,1
+2021,1,District of Columbia,2
+2021,1,Georgia,5
+2021,1,Illinois,4
+2021,1,Indiana,1
+2021,1,Louisiana,1
+2021,1,Maine,1
+2021,1,Massachusetts,2
+2021,1,Michigan,2
+2021,1,Minnesota,1
+2021,1,Missouri,1
+2021,1,Nebraska,1
+2021,1,New York,6
+2021,1,Ohio,1
+2021,1,Pennsylvania,4
+2021,1,South Carolina,1
+2021,1,Tennessee,1
+2021,1,Texas,2
+2021,1,Virginia,2
+2021,1,Washington,1
+2022,1,Arizona,1
+2022,1,California,6
+2022,1,Connecticut,1
+2022,1,Florida,2
+2022,1,Illinois,1
+2022,1,Indiana,1
+2022,1,Kentucky,1
+2022,1,Maine,1
+2022,1,Maryland,1
+2022,1,Massachusetts,2
+2022,1,Michigan,1
+2022,1,Minnesota,1
+2022,1,Mississippi,1
+2022,1,Nebraska,1
+2022,1,New Mexico,3
+2022,1,North Carolina,1
+2022,1,Oregon,2
+2022,1,Pennsylvania,1
+2022,1,South Carolina,1
+2022,1,Tennessee,2
+2022,1,West Virginia,1
+2022,1,Wisconsin,1
+2023,1,Alabama,1
+2023,1,Arizona,2
+2023,1,California,6
+2023,1,Florida,2
+2023,1,Georgia,2
+2023,1,Illinois,1
+2023,1,Indiana,2
+2023,1,Iowa,3
+2023,1,Kentucky,1
+2023,1,Maryland,1
+2023,1,Massachusetts,2
+2023,1,Michigan,1
+2023,1,Minnesota,1
+2023,1,Missouri,1
+2023,1,New Jersey,2
+2023,1,New York,4
+2023,1,Ohio,4
+2023,1,Oregon,1
+2023,1,Pennsylvania,4
+2023,1,Texas,2
+2023,1,Utah,1
+2023,1,Virginia,1
+2023,1,Washington,2
+2023,1,Wisconsin,2
+2024,1,Arizona,1
+2024,1,California,5
+2024,1,Colorado,4
+2024,1,Connecticut,1
+2024,1,District of Columbia,1
+2024,1,Florida,4
+2024,1,Georgia,1
+2024,1,Hawaii,1
+2024,1,Illinois,4
+2024,1,Indiana,1
+2024,1,Iowa,1
+2024,1,Kansas,1
+2024,1,Massachusetts,2
+2024,1,Michigan,3
+2024,1,Minnesota,1
+2024,1,Missouri,2
+2024,1,Nebraska,2
+2024,1,New Hampshire,1
+2024,1,New Jersey,4
+2024,1,New York,3
+2024,1,North Carolina,3
+2024,1,Ohio,1
+2024,1,Oregon,3
+2024,1,Pennsylvania,4
+2024,1,South Carolina,1
+2024,1,Texas,3
+2024,1,Virginia,1
+2024,1,Wisconsin,4
+2024,1,Wyoming,1
+2025,1,Alabama,2
+2025,1,Arizona,1
+2025,1,Arkansas,1
+2025,1,California,4
+2025,1,Colorado,1
+2025,1,Connecticut,5
+2025,1,Florida,4
+2025,1,Illinois,5
+2025,1,Indiana,2
+2025,1,Iowa,1
+2025,1,Maine,1
+2025,1,Maryland,1
+2025,1,Massachusetts,3
+2025,1,Missouri,1
+2025,1,Nebraska,1
+2025,1,Nevada,1
+2025,1,New Dakota,1
+2025,1,New Jersey,1
+2025,1,New York,5
+2025,1,North Carolina,1
+2025,1,Ohio,1
+2025,1,Oklahoma,2
+2025,1,Pennsylvania,2
+2025,1,South Carolina,4
+2025,1,South Dakota,1
+2025,1,Texas,5
+2025,1,Vermont,1
+2025,1,West Virginia,1
+2025,1,Wisconsin,1
+2025,1,Wyoming,1
+2018,10,California,1
+2018,10,Colorado,1
+2018,10,Connecticut,1
+2018,10,Idaho,1
+2018,10,Illinois,3
+2018,10,Indiana,1
+2018,10,Iowa,1
+2018,10,North Carolina,2
+2018,10,Washington,1
+2019,10,Alabama,1
+2019,10,Arkansas,1
+2019,10,California,4
+2019,10,Connecticut,2
+2019,10,Florida,1
+2019,10,Georgia,1
+2019,10,Indiana,1
+2019,10,Maine,1
+2019,10,Montana,1
+2019,10,New Jersey,3
+2019,10,New Mexico,2
+2019,10,North Carolina,1
+2019,10,Oregon,1
+2019,10,South Carolina,1
+2019,10,Tennessee,1
+2019,10,Texas,1
+2019,10,Wisconsin,1
+2020,10,Arizona,1
+2020,10,California,8
+2020,10,Colorado,1
+2020,10,Florida,6
+2020,10,Georgia,5
+2020,10,Hawaii,1
+2020,10,Illinois,4
+2020,10,Indiana,3
+2020,10,Iowa,2
+2020,10,Louisiana,2
+2020,10,Maryland,1
+2020,10,Massachusetts,11
+2020,10,Michigan,6
+2020,10,Mississippi,3
+2020,10,Nevada,1
+2020,10,New Hampshire,1
+2020,10,New Jersey,1
+2020,10,New York,10
+2020,10,North Carolina,5
+2020,10,Ohio,3
+2020,10,Oregon,1
+2020,10,Pennsylvania,1
+2020,10,Tennessee,1
+2020,10,Texas,4
+2020,10,Utah,1
+2020,10,Vermont,1
+2020,10,Virginia,2
+2020,10,Washington,1
+2020,10,Wisconsin,2
+2021,10,Arizona,1
+2021,10,California,3
+2021,10,Colorado,2
+2021,10,District of Columbia,1
+2021,10,Florida,2
+2021,10,Georgia,1
+2021,10,Idaho,1
+2021,10,Illinois,2
+2021,10,Indiana,2
+2021,10,Iowa,1
+2021,10,Kansas,1
+2021,10,Maryland,4
+2021,10,Massachusetts,3
+2021,10,Michigan,1
+2021,10,Missouri,1
+2021,10,Nebraska,1
+2021,10,New Jersey,1
+2021,10,New York,1
+2021,10,North Carolina,2
+2021,10,Oklahoma,1
+2021,10,Pennsylvania,6
+2021,10,Tennessee,1
+2021,10,Texas,1
+2021,10,Vermont,2
+2021,10,Virginia,2
+2021,10,Washington,4
+2021,10,Wisconsin,3
+2022,10,Alabama,1
+2022,10,Arizona,1
+2022,10,California,6
+2022,10,Colorado,1
+2022,10,Connecticut,1
+2022,10,Florida,3
+2022,10,Georgia,2
+2022,10,Illinois,4
+2022,10,Indiana,1
+2022,10,Louisiana,1
+2022,10,Massachusetts,2
+2022,10,Michigan,1
+2022,10,Minnesota,1
+2022,10,Nebraska,1
+2022,10,New Jersey,1
+2022,10,New York,1
+2022,10,North Carolina,1
+2022,10,Ohio,2
+2022,10,Oklahoma,1
+2022,10,Oregon,1
+2022,10,Pennsylvania,1
+2022,10,South Dakota,1
+2022,10,Texas,2
+2022,10,Virginia,3
+2022,10,West Virginia,1
+2023,10,Alabama,2
+2023,10,California,11
+2023,10,Colorado,3
+2023,10,District of Columbia,1
+2023,10,Florida,4
+2023,10,Georgia,3
+2023,10,Illinois,4
+2023,10,Indiana,1
+2023,10,Kansas,3
+2023,10,Kentucky,1
+2023,10,Louisiana,1
+2023,10,Maine,1
+2023,10,Maryland,2
+2023,10,Massachusetts,2
+2023,10,Michigan,1
+2023,10,Minnesota,2
+2023,10,Missouri,1
+2023,10,Nevada,1
+2023,10,New Jersey,2
+2023,10,New York,8
+2023,10,North Carolina,2
+2023,10,Ohio,4
+2023,10,Oregon,1
+2023,10,Pennsylvania,4
+2023,10,Tennessee,1
+2023,10,Texas,11
+2023,10,Virginia,2
+2023,10,Washington,3
+2023,10,West Virginia,1
+2023,10,Wisconsin,2
+2024,10,Alabama,2
+2024,10,Alaska,1
+2024,10,Arizona,1
+2024,10,Arkansas,2
+2024,10,California,11
+2024,10,Colorado,2
+2024,10,Connecticut,1
+2024,10,Florida,4
+2024,10,Georgia,2
+2024,10,Illinois,7
+2024,10,Indiana,1
+2024,10,Louisiana,1
+2024,10,Maine,2
+2024,10,Maryland,1
+2024,10,Massachusetts,1
+2024,10,Michigan,1
+2024,10,Minnesota,1
+2024,10,Missouri,4
+2024,10,Nebraska,1
+2024,10,New Jersey,1
+2024,10,New York,7
+2024,10,Ohio,3
+2024,10,Oklahoma,2
+2024,10,Pennsylvania,8
+2024,10,South Carolina,1
+2024,10,Texas,7
+2024,10,Utah,2
+2024,10,Virginia,2
+2024,10,Washington,2
+2024,10,West Virginia,1
+2024,10,Wisconsin,2
+2018,11,Connecticut,1
+2018,11,Florida,1
+2018,11,Michigan,1
+2018,11,New Jersey,2
+2018,11,New York,1
+2018,11,Ohio,1
+2018,11,Pennsylvania,1
+2018,11,Rhode Island,1
+2019,11,Alaska,1
+2019,11,California,2
+2019,11,Colorado,3
+2019,11,Connecticut,2
+2019,11,Florida,1
+2019,11,Hawaii,1
+2019,11,Illinois,1
+2019,11,Indiana,1
+2019,11,Kansas,1
+2019,11,Louisiana,3
+2019,11,Massachusetts,1
+2019,11,Mississippi,3
+2019,11,Nebraska,2
+2019,11,New Jersey,3
+2019,11,New York,4
+2019,11,Pennsylvania,1
+2019,11,Texas,3
+2019,11,West Virginia,1
+2019,11,Wisconsin,1
+2020,11,Alabama,3
+2020,11,Alaska,1
+2020,11,California,1
+2020,11,Delaware,1
+2020,11,Florida,4
+2020,11,Georgia,1
+2020,11,Illinois,1
+2020,11,Louisiana,1
+2020,11,Maine,1
+2020,11,Maryland,1
+2020,11,Massachusetts,2
+2020,11,Michigan,2
+2020,11,Minnesota,2
+2020,11,Missouri,4
+2020,11,Montana,2
+2020,11,Nebraska,1
+2020,11,New Hampshire,1
+2020,11,New Jersey,2
+2020,11,New York,2
+2020,11,North Carolina,2
+2020,11,Ohio,1
+2020,11,Pennsylvania,4
+2020,11,Texas,6
+2020,11,Utah,2
+2020,11,Virginia,3
+2020,11,Washington,3
+2021,11,Arkansas,1
+2021,11,California,3
+2021,11,Colorado,1
+2021,11,Delaware,1
+2021,11,Georgia,1
+2021,11,Illinois,4
+2021,11,Iowa,2
+2021,11,Maryland,4
+2021,11,Michigan,2
+2021,11,Minnesota,1
+2021,11,Montana,1
+2021,11,New Hampshire,1
+2021,11,New Jersey,2
+2021,11,New York,5
+2021,11,North Carolina,1
+2021,11,North Dakota,1
+2021,11,Oklahoma,1
+2021,11,Oregon,1
+2021,11,Pennsylvania,2
+2021,11,Tennessee,2
+2021,11,Texas,3
+2021,11,Utah,2
+2021,11,Virginia,2
+2021,11,Washington,1
+2021,11,Wisconsin,2
+2022,11,Arkansas,3
+2022,11,California,4
+2022,11,Colorado,1
+2022,11,Florida,2
+2022,11,Georgia,1
+2022,11,Idaho,1
+2022,11,Illinois,1
+2022,11,Indiana,1
+2022,11,Iowa,2
+2022,11,Kentucky,1
+2022,11,Louisiana,1
+2022,11,Maryland,1
+2022,11,Massachusetts,2
+2022,11,Michigan,3
+2022,11,Minnesota,1
+2022,11,Missouri,1
+2022,11,Nevada,1
+2022,11,New Jersey,2
+2022,11,New York,1
+2022,11,North Dakota,1
+2022,11,Ohio,1
+2022,11,Pennsylvania,1
+2022,11,South Carolina,1
+2022,11,South Dakota,1
+2022,11,Texas,5
+2022,11,Wisconsin,1
+2023,11,Arizona,1
+2023,11,California,19
+2023,11,Colorado,1
+2023,11,Connecticut,3
+2023,11,Florida,9
+2023,11,Georgia,5
+2023,11,Idaho,3
+2023,11,Illinois,3
+2023,11,Maine,1
+2023,11,Maryland,1
+2023,11,Massachusetts,7
+2023,11,Michigan,3
+2023,11,Minnesota,1
+2023,11,Missouri,1
+2023,11,New Hampshire,2
+2023,11,New Jersey,3
+2023,11,New York,8
+2023,11,North Carolina,4
+2023,11,Ohio,3
+2023,11,Oklahoma,1
+2023,11,Oregon,1
+2023,11,Pennsylvania,1
+2023,11,Rhode Island,3
+2023,11,South Carolina,2
+2023,11,Tennessee,3
+2023,11,Texas,8
+2023,11,Virginia,5
+2023,11,Washington,3
+2023,11,West Virginia,1
+2023,11,Wisconsin,2
+2024,11,Alabama,1
+2024,11,Arizona,2
+2024,11,California,5
+2024,11,Connecticut,1
+2024,11,Florida,2
+2024,11,Georgia,5
+2024,11,Illinois,2
+2024,11,Indiana,2
+2024,11,Kansas,2
+2024,11,Kentucky,3
+2024,11,Maryland,1
+2024,11,Massachusetts,7
+2024,11,Michigan,4
+2024,11,Minnesota,3
+2024,11,Nebraska,1
+2024,11,New Hampshire,2
+2024,11,New Jersey,1
+2024,11,New York,3
+2024,11,North Carolina,3
+2024,11,Ohio,1
+2024,11,Oklahoma,1
+2024,11,Oregon,1
+2024,11,Pennsylvania,1
+2024,11,South Dakota,1
+2024,11,Tennessee,2
+2024,11,Texas,3
+2024,11,Vermont,1
+2024,11,Washington,1
+2024,11,Wisconsin,2
+2018,12,California,1
+2018,12,Delaware,1
+2018,12,Florida,1
+2018,12,Illinois,1
+2018,12,Massachusetts,1
+2018,12,Oregon,1
+2019,12,California,6
+2019,12,Colorado,1
+2019,12,District of Columbia,1
+2019,12,Florida,5
+2019,12,Georgia,2
+2019,12,Illinois,1
+2019,12,Louisiana,3
+2019,12,Maine,1
+2019,12,Michigan,1
+2019,12,Mississippi,1
+2019,12,Nevada,1
+2019,12,New Hampshire,1
+2019,12,New Jersey,3
+2019,12,New York,6
+2019,12,North Carolina,2
+2019,12,Ohio,1
+2019,12,Rhode Island,1
+2019,12,Texas,3
+2019,12,Vermont,1
+2019,12,Virginia,1
+2019,12,Washington,2
+2020,12,California,2
+2020,12,Colorado,1
+2020,12,Connecticut,2
+2020,12,Florida,1
+2020,12,Georgia,5
+2020,12,Illinois,3
+2020,12,Iowa,1
+2020,12,Kentucky,1
+2020,12,Louisiana,1
+2020,12,Maryland,2
+2020,12,Massachusetts,1
+2020,12,Michigan,2
+2020,12,Minnesota,1
+2020,12,Mississippi,1
+2020,12,Missouri,1
+2020,12,Nevada,1
+2020,12,New Jersey,1
+2020,12,New York,6
+2020,12,North Carolina,1
+2020,12,Ohio,2
+2020,12,Oklahoma,1
+2020,12,Oregon,1
+2020,12,Tennessee,1
+2020,12,Texas,6
+2020,12,"Texas, Arkansas",1
+2020,12,Utah,1
+2020,12,Virginia,2
+2020,12,Washington,5
+2021,12,Alabama,1
+2021,12,Arizona,1
+2021,12,Arkansas,2
+2021,12,California,3
+2021,12,Florida,4
+2021,12,Georgia,1
+2021,12,Hawaii,1
+2021,12,Idaho,1
+2021,12,Illinois,3
+2021,12,Maine,1
+2021,12,Maryland,1
+2021,12,Massachusetts,2
+2021,12,Michigan,2
+2021,12,Minnesota,1
+2021,12,Missouri,2
+2021,12,New Hampshire,1
+2021,12,New Jersey,2
+2021,12,New York,3
+2021,12,North Carolina,2
+2021,12,Ohio,3
+2021,12,Oklahoma,1
+2021,12,Oregon,1
+2021,12,Pennsylvania,1
+2021,12,Tennessee,2
+2021,12,Texas,4
+2021,12,Utah,1
+2021,12,Virginia,1
+2021,12,Washington,2
+2022,12,Arkansas,1
+2022,12,California,5
+2022,12,Colorado,2
+2022,12,Florida,1
+2022,12,Illinois,3
+2022,12,Kentucky,1
+2022,12,Maine,1
+2022,12,Massachusetts,3
+2022,12,Minnesota,2
+2022,12,Nebraska,1
+2022,12,New Jersey,1
+2022,12,New York,5
+2022,12,North Carolina,1
+2022,12,Ohio,4
+2022,12,Pennsylvania,2
+2022,12,Rhode Island,1
+2022,12,Texas,4
+2022,12,Washington,2
+2022,12,Wyoming,1
+2023,12,Alabama,5
+2023,12,Arizona,2
+2023,12,California,7
+2023,12,Colorado,1
+2023,12,Connecticut,1
+2023,12,Florida,1
+2023,12,Georgia,2
+2023,12,Illinois,8
+2023,12,Indiana,1
+2023,12,Kentucky,1
+2023,12,Louisiana,1
+2023,12,Maine,2
+2023,12,Maryland,1
+2023,12,Massachusetts,3
+2023,12,Michigan,2
+2023,12,Minnesota,1
+2023,12,Missouri,1
+2023,12,Nevada,2
+2023,12,New Jersey,2
+2023,12,New York,10
+2023,12,North Carolina,1
+2023,12,Ohio,4
+2023,12,Oklahoma,1
+2023,12,Pennsylvania,1
+2023,12,South Carolina,1
+2023,12,Tennessee,1
+2023,12,Texas,6
+2023,12,Vermont,2
+2023,12,Virginia,1
+2023,12,Washington,2
+2023,12,Wisconsin,1
+2023,12,Wyoming,1
+2024,12,Arizona,1
+2024,12,Arkansas,1
+2024,12,California,7
+2024,12,Colorado,3
+2024,12,Connecticut,2
+2024,12,Florida,3
+2024,12,Georgia,4
+2024,12,Illinois,4
+2024,12,Indiana,3
+2024,12,Kansas,2
+2024,12,Kentucky,1
+2024,12,Maryland,1
+2024,12,Massachusetts,3
+2024,12,Michigan,7
+2024,12,Mississippi,1
+2024,12,Montana,1
+2024,12,New Hampshire,1
+2024,12,New Jersey,1
+2024,12,New York,4
+2024,12,North Carolina,1
+2024,12,Ohio,2
+2024,12,Oklahoma,1
+2024,12,Oregon,1
+2024,12,Pennsylvania,5
+2024,12,Rhode Island,1
+2024,12,South Dakota,1
+2024,12,Tennessee,2
+2024,12,Texas,1
+2024,12,Utah,1
+2024,12,Virginia,2
+2024,12,Washington,1
+2024,12,Wisconsin,1
+2018,2,Alabama,1
+2018,2,Arkansas,1
+2018,2,California,2
+2018,2,Colorado,1
+2018,2,Connecticut,1
+2018,2,Georgia,1
+2018,2,North Carolina,2
+2019,2,California,2
+2019,2,Colorado,1
+2019,2,Connecticut,2
+2019,2,Georgia,1
+2019,2,Illinois,2
+2019,2,Maryland,2
+2019,2,Massachusetts,2
+2019,2,Minnesota,1
+2019,2,New Mexico,1
+2019,2,New York,1
+2019,2,Texas,1
+2020,2,California,1
+2020,2,Colorado,2
+2020,2,Connecticut,1
+2020,2,Delaware,1
+2020,2,District of Columbia,1
+2020,2,Florida,3
+2020,2,Georgia,2
+2020,2,Illinois,2
+2020,2,Indiana,2
+2020,2,Iowa,1
+2020,2,Kentucky,1
+2020,2,Massachusetts,1
+2020,2,Minnesota,1
+2020,2,Missouri,1
+2020,2,Montana,1
+2020,2,Nebraska,2
+2020,2,Nevada,1
+2020,2,New Jersey,1
+2020,2,New Mexico,2
+2020,2,New York,6
+2020,2,Ohio,1
+2020,2,Pennsylvania,3
+2020,2,South Carolina,1
+2020,2,Texas,4
+2020,2,Virginia,1
+2020,2,Washington,1
+2021,2,Arizona,2
+2021,2,Arkansas,1
+2021,2,California,7
+2021,2,Florida,2
+2021,2,Georgia,2
+2021,2,Hawaii,2
+2021,2,Illinois,6
+2021,2,Iowa,2
+2021,2,Kansas,1
+2021,2,Kentucky,1
+2021,2,Louisiana,2
+2021,2,Maryland,1
+2021,2,Massachusetts,6
+2021,2,Michigan,1
+2021,2,Minnesota,1
+2021,2,Missouri,2
+2021,2,Montana,1
+2021,2,Nebraska,2
+2021,2,Nevada,1
+2021,2,New Jersey,1
+2021,2,New Mexico,1
+2021,2,New York,3
+2021,2,North Carolina,3
+2021,2,Ohio,2
+2021,2,Pennsylvania,5
+2021,2,South Carolina,1
+2021,2,Tennessee,1
+2021,2,Texas,8
+2021,2,Virginia,1
+2021,2,Washington,2
+2022,2,Arizona,3
+2022,2,Arkansas,1
+2022,2,California,5
+2022,2,Colorado,1
+2022,2,Delaware,2
+2022,2,District of Columbia,1
+2022,2,Florida,1
+2022,2,Georgia,1
+2022,2,Idaho,1
+2022,2,Illinois,1
+2022,2,Indiana,1
+2022,2,Kansas,1
+2022,2,Louisiana,2
+2022,2,Maine,1
+2022,2,Maryland,1
+2022,2,Massachusetts,2
+2022,2,Michigan,1
+2022,2,New York,5
+2022,2,North Carolina,1
+2022,2,Ohio,2
+2022,2,Pennsylvania,2
+2022,2,South Carolina,2
+2022,2,Tennessee,1
+2022,2,Texas,2
+2022,2,Utah,1
+2022,2,Washington,2
+2022,2,Wisconsin,1
+2023,2,California,14
+2023,2,Colorado,2
+2023,2,Connecticut,1
+2023,2,Florida,5
+2023,2,Georgia,6
+2023,2,Illinois,2
+2023,2,Indiana,2
+2023,2,Iowa,1
+2023,2,Louisiana,1
+2023,2,Maine,1
+2023,2,Massachusetts,5
+2023,2,Michigan,3
+2023,2,Minnesota,2
+2023,2,Mississippi,1
+2023,2,Missouri,1
+2023,2,New Jersey,3
+2023,2,New York,8
+2023,2,North Carolina,1
+2023,2,Ohio,4
+2023,2,Oregon,1
+2023,2,Pennsylvania,4
+2023,2,Rhode Island,1
+2023,2,South Carolina,2
+2023,2,Tennessee,1
+2023,2,Texas,6
+2023,2,Virginia,3
+2023,2,Washington,3
+2023,2,West Virginia,2
+2024,2,Alabama,2
+2024,2,Arizona,1
+2024,2,California,9
+2024,2,Colorado,3
+2024,2,Connecticut,2
+2024,2,Florida,4
+2024,2,Georgia,1
+2024,2,Idaho,3
+2024,2,Illinois,2
+2024,2,Indiana,3
+2024,2,Iowa,1
+2024,2,Kansas,1
+2024,2,Kentucky,1
+2024,2,Maine,1
+2024,2,Maryland,1
+2024,2,Massachusetts,4
+2024,2,Michigan,2
+2024,2,Minnesota,3
+2024,2,Missouri,2
+2024,2,Nevada,1
+2024,2,New Jersey,4
+2024,2,New York,2
+2024,2,North Carolina,3
+2024,2,Ohio,3
+2024,2,Oklahoma,3
+2024,2,Oregon,1
+2024,2,Pennsylvania,6
+2024,2,South Carolina,1
+2024,2,Tennessee,4
+2024,2,Texas,2
+2024,2,Virginia,2
+2024,2,Washington,2
+2025,2,Alabama,2
+2025,2,Arizona,1
+2025,2,California,2
+2025,2,Florida,4
+2025,2,Georgia,2
+2025,2,Idaho,2
+2025,2,Illinois,3
+2025,2,Indiana,1
+2025,2,Iowa,1
+2025,2,Maryland,4
+2025,2,Massachusetts,1
+2025,2,Michigan,1
+2025,2,Minnesota,2
+2025,2,Nebraska,2
+2025,2,Nevada,1
+2025,2,New Hampshire,1
+2025,2,New Jersey,2
+2025,2,New Mexico,1
+2025,2,New York,7
+2025,2,Ohio,2
+2025,2,Oregon,1
+2025,2,Pennsylvania,1
+2025,2,South Carolina,2
+2025,2,Tennessee,1
+2025,2,Texas,3
+2025,2,Virginia,3
+2025,2,Washington,3
+2025,2,Wisconsin,2
+2018,3,Alabama,1
+2018,3,California,1
+2018,3,Connecticut,2
+2018,3,Georgia,2
+2018,3,Illinois,1
+2018,3,Maryland,1
+2018,3,Minnesota,1
+2018,3,Mississippi,1
+2018,3,New York,2
+2018,3,Virginia,1
+2019,3,Connecticut,1
+2019,3,Georgia,1
+2019,3,Indiana,1
+2019,3,Iowa,1
+2019,3,Maryland,1
+2019,3,Michigan,1
+2019,3,Minnesota,1
+2019,3,Nevada,1
+2019,3,New York,4
+2019,3,North Carolina,3
+2019,3,Ohio,2
+2019,3,Texas,1
+2019,3,Utah,1
+2019,3,Washington,1
+2020,3,Arkansas,1
+2020,3,California,4
+2020,3,Colorado,1
+2020,3,Connecticut,1
+2020,3,Florida,3
+2020,3,Georgia,1
+2020,3,Illinois,3
+2020,3,Louisiana,1
+2020,3,Massachusetts,1
+2020,3,Minnesota,1
+2020,3,New Jersey,1
+2020,3,North Carolina,3
+2020,3,Ohio,2
+2020,3,Pennsylvania,1
+2020,3,South Carolina,1
+2020,3,Texas,2
+2020,3,Wisconsin,1
+2021,3,Arizona,2
+2021,3,California,6
+2021,3,Colorado,1
+2021,3,Connecticut,1
+2021,3,Florida,3
+2021,3,Georgia,1
+2021,3,Illinois,3
+2021,3,Indiana,3
+2021,3,Iowa,1
+2021,3,Kansas,1
+2021,3,Kentucky,1
+2021,3,Louisiana,1
+2021,3,Maine,1
+2021,3,Massachusetts,6
+2021,3,Missouri,2
+2021,3,Nevada,1
+2021,3,New Jersey,3
+2021,3,New York,7
+2021,3,North Carolina,1
+2021,3,North Dakota,1
+2021,3,Ohio,2
+2021,3,Oklahoma,3
+2021,3,Oregon,1
+2021,3,Pennsylvania,1
+2021,3,South Carolina,2
+2021,3,Tennessee,1
+2021,3,Texas,4
+2021,3,Utah,1
+2021,3,Virginia,2
+2021,3,Washington,2
+2021,3,Wisconsin,2
+2022,3,Arizona,1
+2022,3,California,5
+2022,3,Connecticut,2
+2022,3,Florida,1
+2022,3,Georgia,1
+2022,3,Indiana,1
+2022,3,Iowa,2
+2022,3,Louisiana,1
+2022,3,Maryland,1
+2022,3,Massachusetts,1
+2022,3,Michigan,1
+2022,3,Minnesota,2
+2022,3,Missouri,1
+2022,3,New Hampshire,2
+2022,3,New Jersey,1
+2022,3,New Mexico,2
+2022,3,North Carolina,3
+2022,3,Ohio,1
+2022,3,Oklahoma,1
+2022,3,Oregon,1
+2022,3,Pennsylvania,1
+2022,3,Rhode Island,1
+2022,3,Tennessee,1
+2022,3,Texas,4
+2022,3,Washington,1
+2022,3,Wisconsin,1
+2022,3,Wyoming,1
+2023,3,Alabama,1
+2023,3,Alaska,1
+2023,3,Arizona,1
+2023,3,Arkansas,1
+2023,3,California,7
+2023,3,Delaware,1
+2023,3,Florida,5
+2023,3,Georgia,6
+2023,3,Illinois,3
+2023,3,Indiana,1
+2023,3,Iowa,1
+2023,3,Kentucky,1
+2023,3,Louisiana,1
+2023,3,Maine,1
+2023,3,Maryland,2
+2023,3,Massachusetts,2
+2023,3,Michigan,1
+2023,3,Minnesota,1
+2023,3,Missouri,3
+2023,3,New Jersey,3
+2023,3,New York,6
+2023,3,North Carolina,2
+2023,3,Ohio,4
+2023,3,Oklahoma,1
+2023,3,Oregon,2
+2023,3,Pennsylvania,4
+2023,3,Tennessee,3
+2023,3,Texas,4
+2023,3,Utah,2
+2023,3,Virginia,1
+2023,3,Washington,2
+2023,3,Wisconsin,1
+2024,3,Arizona,1
+2024,3,Arkansas,1
+2024,3,California,7
+2024,3,Colorado,1
+2024,3,Connecticut,3
+2024,3,Florida,6
+2024,3,Georgia,2
+2024,3,Idaho,1
+2024,3,Illinois,4
+2024,3,Indiana,1
+2024,3,Louisiana,1
+2024,3,Maine,1
+2024,3,Massachusetts,2
+2024,3,Michigan,2
+2024,3,Minnesota,1
+2024,3,Missouri,2
+2024,3,Nebraska,2
+2024,3,New Jersey,7
+2024,3,New Mexico,1
+2024,3,New York,4
+2024,3,North Carolina,5
+2024,3,North Dakota,1
+2024,3,Ohio,2
+2024,3,Oklahoma,1
+2024,3,Oregon,2
+2024,3,Pennsylvania,2
+2024,3,South Carolina,1
+2024,3,Tennessee,3
+2024,3,Texas,6
+2024,3,Virginia,1
+2024,3,Washington,1
+2024,3,Wisconsin,2
+2024,3,Wyoming,1
+2025,3,Alabama,2
+2025,3,Arizona,1
+2025,3,California,4
+2025,3,Colorado,1
+2025,3,Connecticut,2
+2025,3,Florida,3
+2025,3,Georgia,1
+2025,3,Idaho,2
+2025,3,Indiana,1
+2025,3,Maryland,1
+2025,3,Massachusetts,3
+2025,3,Minnesota,2
+2025,3,Missouri,1
+2025,3,Nebraska,1
+2025,3,New Hampshire,2
+2025,3,New Jersey,3
+2025,3,New York,2
+2025,3,North Carolina,3
+2025,3,Oklahoma,2
+2025,3,Pennsylvania,3
+2025,3,South Carolina,2
+2025,3,Texas,1
+2025,3,Virginia,2
+2025,3,Wisconsin,1
+2018,4,Alaska,1
+2018,4,California,1
+2018,4,Colorado,1
+2018,4,Georgia,1
+2018,4,Maine,1
+2018,4,Massachusetts,1
+2018,4,Ohio,1
+2018,4,Virginia,1
+2018,4,Wisconsin,2
+2019,4,California,4
+2019,4,Florida,2
+2019,4,Georgia,2
+2019,4,Idaho,1
+2019,4,Illinois,1
+2019,4,Indiana,3
+2019,4,Kentucky,1
+2019,4,Maine,1
+2019,4,Maryland,1
+2019,4,Massachusetts,1
+2019,4,Michigan,2
+2019,4,Minnesota,1
+2019,4,Nevada,1
+2019,4,New York,2
+2019,4,North Carolina,1
+2019,4,Ohio,1
+2019,4,Texas,2
+2019,4,Virginia,1
+2019,4,Washington,1
+2020,4,Arizona,1
+2020,4,California,5
+2020,4,Colorado,3
+2020,4,Florida,2
+2020,4,Illinois,2
+2020,4,Iowa,1
+2020,4,Louisiana,1
+2020,4,Massachusetts,3
+2020,4,Michigan,1
+2020,4,Missouri,3
+2020,4,Nevada,1
+2020,4,New Jersey,2
+2020,4,New York,4
+2020,4,North Carolina,1
+2020,4,Ohio,1
+2020,4,Oregon,1
+2020,4,Pennsylvania,2
+2020,4,Tennessee,2
+2020,4,Texas,1
+2021,4,Alabama,2
+2021,4,Arizona,1
+2021,4,California,10
+2021,4,California/Nevada,1
+2021,4,Connecticut,1
+2021,4,District of Columbia,1
+2021,4,Florida,3
+2021,4,Georgia,3
+2021,4,Hawaii,1
+2021,4,Illinois,5
+2021,4,Indiana,1
+2021,4,Iowa,1
+2021,4,Maine,2
+2021,4,Maryland,1
+2021,4,Massachusetts,8
+2021,4,Missouri,1
+2021,4,New Jersey,6
+2021,4,New York,3
+2021,4,North Carolina,1
+2021,4,North Dakota,1
+2021,4,Oklahoma,1
+2021,4,Oregon,2
+2021,4,Pennsylvania,1
+2021,4,Rhode Island,2
+2021,4,South Carolina,1
+2021,4,Tennessee,1
+2021,4,Texas,1
+2021,4,Utah,2
+2021,4,Virginia,2
+2021,4,Washington,2
+2022,4,Arizona,1
+2022,4,California,4
+2022,4,Colorado,1
+2022,4,Florida,1
+2022,4,Georgia,3
+2022,4,Illinois,1
+2022,4,Indiana,1
+2022,4,Kansas,1
+2022,4,Kentucky,1
+2022,4,Massachusetts,1
+2022,4,Michigan,1
+2022,4,New Jersey,1
+2022,4,New York,6
+2022,4,North Carolina,2
+2022,4,Ohio,1
+2022,4,Pennsylvania,4
+2022,4,Tennessee,1
+2022,4,Texas,3
+2022,4,Virginia,1
+2022,4,Wisconsin,1
+2023,4,Alabama,1
+2023,4,California,10
+2023,4,District of Columbia,1
+2023,4,Florida,3
+2023,4,Georgia,4
+2023,4,Illinois,5
+2023,4,Iowa,4
+2023,4,Kansas,1
+2023,4,Maine,1
+2023,4,Maryland,2
+2023,4,Massachusetts,7
+2023,4,Michigan,2
+2023,4,Minnesota,2
+2023,4,Mississippi,1
+2023,4,Missouri,2
+2023,4,Montana,1
+2023,4,Nevada,1
+2023,4,New Hampshire,1
+2023,4,New Jersey,4
+2023,4,New York,5
+2023,4,North Carolina,1
+2023,4,North Dakota,1
+2023,4,Ohio,4
+2023,4,Oklahoma,2
+2023,4,Oregon,2
+2023,4,Pennsylvania,4
+2023,4,Rhode Island,2
+2023,4,South Carolina,3
+2023,4,Tennessee,2
+2023,4,Texas,4
+2023,4,Utah,1
+2023,4,Vermont,1
+2023,4,Virginia,4
+2023,4,Washington,1
+2023,4,West Virginia,1
+2023,4,Wisconsin,2
+2024,4,Alaska,1
+2024,4,Arizona,1
+2024,4,Arkansas,1
+2024,4,California,11
+2024,4,Colorado,3
+2024,4,Connecticut,2
+2024,4,District of Columbia,1
+2024,4,Florida,4
+2024,4,Georgia,2
+2024,4,Illinois,3
+2024,4,Iowa,1
+2024,4,Kentucky,1
+2024,4,Louisiana,1
+2024,4,Maine,1
+2024,4,Maryland,3
+2024,4,Massachusetts,4
+2024,4,Minnesota,3
+2024,4,Missouri,2
+2024,4,Nebraska,2
+2024,4,New Hampshire,1
+2024,4,New Jersey,1
+2024,4,New Mexico,1
+2024,4,New York,8
+2024,4,North Carolina,4
+2024,4,Ohio,1
+2024,4,Oklahoma,1
+2024,4,Oregon,3
+2024,4,Pennsylvania,1
+2024,4,Tennessee,1
+2024,4,Texas,3
+2024,4,Virginia,1
+2024,4,Washington,1
+2024,4,Wisconsin,5
+2025,4,Arizona,1
+2025,4,California,4
+2025,4,District of Columbia,1
+2025,4,Florida,2
+2025,4,Georgia,1
+2025,4,Idaho,1
+2025,4,Illinois,1
+2025,4,Maine,1
+2025,4,Massachusetts,2
+2025,4,Michigan,1
+2025,4,Minnesota,1
+2025,4,New Mexico,1
+2025,4,New York,6
+2025,4,North Carolina,1
+2025,4,Ohio,1
+2025,4,Oregon,1
+2025,4,Tennessee,1
+2025,4,Texas,1
+2025,4,Virginia,3
+2025,4,Washington,1
+2025,4,Wisconsin,1
+2018,5,Florida,1
+2018,5,Georgia,1
+2018,5,Indiana,1
+2018,5,Mississippi,1
+2018,5,New Jersey,1
+2018,5,North Carolina,1
+2018,5,Ohio,2
+2018,5,Oregon,1
+2018,5,Texas,1
+2019,5,California,1
+2019,5,Georgia,1
+2019,5,Idaho,2
+2019,5,Kentucky,1
+2019,5,Louisiana,1
+2019,5,Maryland,1
+2019,5,Massachusetts,1
+2019,5,Nebraska,1
+2019,5,New York,2
+2019,5,Ohio,1
+2019,5,Oklahoma,1
+2019,5,Oregon,1
+2019,5,Pennsylvania,2
+2019,5,South Dakota,1
+2019,5,Tennessee,1
+2019,5,Texas,3
+2020,5,Alabama,1
+2020,5,Arizona,1
+2020,5,Arkansas,1
+2020,5,California,4
+2020,5,Colorado,1
+2020,5,Connecticut,1
+2020,5,Georgia,2
+2020,5,Idaho,1
+2020,5,Illinois,2
+2020,5,Maryland,1
+2020,5,Massachusetts,2
+2020,5,Michigan,2
+2020,5,Minnesota,1
+2020,5,Missouri,2
+2020,5,New Hampshire,1
+2020,5,New Jersey,2
+2020,5,New Mexico,2
+2020,5,New York,3
+2020,5,North Dakota,1
+2020,5,Ohio,1
+2020,5,Oklahoma,1
+2020,5,Pennsylvania,2
+2020,5,Rhode Island,1
+2020,5,South Carolina,1
+2020,5,Tennessee,1
+2020,5,Texas,5
+2020,5,Washington,2
+2020,5,Wisconsin,1
+2021,5,Alabama,2
+2021,5,Arizona,3
+2021,5,California,8
+2021,5,Colorado,2
+2021,5,District of Columbia,1
+2021,5,Florida,4
+2021,5,Georgia,1
+2021,5,Idaho,1
+2021,5,Illinois,4
+2021,5,Indiana,3
+2021,5,Kentucky,1
+2021,5,Maine,1
+2021,5,Maryland,1
+2021,5,Massachusetts,4
+2021,5,Michigan,1
+2021,5,Mississippi,3
+2021,5,Missouri,2
+2021,5,Nebraska,1
+2021,5,New Hampshire,1
+2021,5,New Jersey,2
+2021,5,New Mexico,1
+2021,5,New York,4
+2021,5,Ohio,3
+2021,5,Oklahoma,3
+2021,5,Pennsylvania,2
+2021,5,South Carolina,3
+2021,5,Tennessee,2
+2021,5,Texas,6
+2021,5,Utah,1
+2021,5,Virginia,3
+2021,5,Washington,3
+2021,5,West Virginia,2
+2021,5,Wisconsin,2
+2022,5,Arizona,2
+2022,5,California,5
+2022,5,Florida,1
+2022,5,Georgia,3
+2022,5,Illinois,1
+2022,5,Indiana,2
+2022,5,Maine,1
+2022,5,Massachusetts,1
+2022,5,Michigan,1
+2022,5,Minnesota,1
+2022,5,New Jersey,2
+2022,5,New Mexico,1
+2022,5,New York,3
+2022,5,North Carolina,3
+2022,5,Ohio,2
+2022,5,Oregon,1
+2022,5,South Carolina,1
+2022,5,Texas,3
+2022,5,Vermont,1
+2022,5,Washington,2
+2023,5,Arizona,1
+2023,5,California,7
+2023,5,District of Columbia,1
+2023,5,Florida,2
+2023,5,Georgia,3
+2023,5,Idaho,1
+2023,5,Illinois,1
+2023,5,Indiana,3
+2023,5,Iowa,1
+2023,5,Kentucky,1
+2023,5,Maryland,1
+2023,5,Massachusetts,8
+2023,5,Nebraska,1
+2023,5,New Jersey,1
+2023,5,New York,4
+2023,5,North Carolina,3
+2023,5,Ohio,4
+2023,5,Oklahoma,1
+2023,5,Pennsylvania,3
+2023,5,South Carolina,2
+2023,5,Tennessee,2
+2023,5,Texas,4
+2023,5,Virginia,5
+2023,5,Wisconsin,1
+2024,5,Alabama,1
+2024,5,Arizona,2
+2024,5,Arkansas,2
+2024,5,California,4
+2024,5,Connecticut,1
+2024,5,Florida,2
+2024,5,Georgia,1
+2024,5,Hawaii,1
+2024,5,Illinois,2
+2024,5,Indiana,2
+2024,5,Kansas,6
+2024,5,Louisiana,1
+2024,5,Maine,1
+2024,5,Massachusetts,5
+2024,5,Michigan,4
+2024,5,Minnesota,2
+2024,5,Missouri,3
+2024,5,New Hampshire,3
+2024,5,New Jersey,2
+2024,5,New York,1
+2024,5,Ohio,2
+2024,5,Pennsylvania,2
+2024,5,Tennessee,1
+2024,5,Texas,5
+2024,5,Vermont,1
+2024,5,Virginia,1
+2024,5,Washington,5
+2024,5,Wisconsin,3
+2025,5,Alabama,1
+2025,5,California,4
+2025,5,Colorado,1
+2025,5,Connecticut,4
+2025,5,Florida,3
+2025,5,Georgia,1
+2025,5,Illinois,2
+2025,5,Indiana,2
+2025,5,New Jersey,2
+2025,5,New York,3
+2025,5,North Carolina,3
+2025,5,Ohio,5
+2025,5,Oklahoma,2
+2025,5,Oregon,2
+2025,5,Rhode Island,1
+2025,5,Texas,5
+2025,5,Virginia,2
+2025,5,Washington,2
+2018,6,Colorado,1
+2018,6,Connecticut,1
+2018,6,Hawaii,1
+2018,6,Pennsylvania,2
+2019,6,California,1
+2019,6,Colorado,1
+2019,6,Connecticut,1
+2019,6,Florida,4
+2019,6,Kentucky,1
+2019,6,Nevada,1
+2019,6,New York,2
+2019,6,Ohio,2
+2019,6,Pennsylvania,1
+2019,6,Rhode Island,1
+2019,6,Texas,2
+2019,6,Washington,2
+2019,6,West Virginia,1
+2019,6,Wisconsin,1
+2020,6,Alabama,2
+2020,6,Arkansas,1
+2020,6,California,7
+2020,6,Connecticut,3
+2020,6,Florida,1
+2020,6,Georgia,1
+2020,6,Illinois,1
+2020,6,Indiana,3
+2020,6,Maryland,1
+2020,6,Michigan,1
+2020,6,Mississippi,1
+2020,6,Missouri,2
+2020,6,Nevada,1
+2020,6,New Jersey,1
+2020,6,New York,2
+2020,6,North Carolina,2
+2020,6,Ohio,3
+2020,6,Oklahoma,1
+2020,6,Oregon,1
+2020,6,Pennsylvania,2
+2020,6,Tennessee,2
+2020,6,Texas,2
+2020,6,Wisconsin,1
+2021,6,Alabama,1
+2021,6,California,10
+2021,6,Connecticut,1
+2021,6,District of Columbia,2
+2021,6,Florida,4
+2021,6,Georgia,5
+2021,6,Idaho,1
+2021,6,Illinois,2
+2021,6,Indiana,1
+2021,6,Iowa,1
+2021,6,Maine,1
+2021,6,Maryland,3
+2021,6,Massachusetts,6
+2021,6,Michigan,4
+2021,6,Minnesota,1
+2021,6,Mississippi,2
+2021,6,Missouri,2
+2021,6,Montana,1
+2021,6,Nevada,1
+2021,6,New Jersey,3
+2021,6,New Mexico,1
+2021,6,New York,6
+2021,6,North Carolina,1
+2021,6,Ohio,2
+2021,6,Oklahoma,3
+2021,6,Oregon,2
+2021,6,Pennsylvania,5
+2021,6,South Carolina,1
+2021,6,Texas,6
+2021,6,Utah,1
+2021,6,Wisconsin,2
+2022,6,Arkansas,1
+2022,6,California,6
+2022,6,Georgia,2
+2022,6,Kansas,1
+2022,6,Louisiana,3
+2022,6,Maryland,2
+2022,6,Massachusetts,2
+2022,6,Michigan,1
+2022,6,Missouri,1
+2022,6,New Jersey,2
+2022,6,New York,4
+2022,6,North Carolina,1
+2022,6,North Dakota,1
+2022,6,Oregon,2
+2022,6,Pennsylvania,3
+2022,6,Rhode Island,1
+2022,6,South Dakota,1
+2022,6,Texas,4
+2022,6,Vermont,1
+2022,6,Washington,1
+2023,6,Arkansas,2
+2023,6,California,10
+2023,6,Colorado,1
+2023,6,Connecticut,1
+2023,6,Florida,2
+2023,6,Georgia,2
+2023,6,Hawaii,1
+2023,6,Illinois,2
+2023,6,Indiana,4
+2023,6,Kansas,1
+2023,6,Louisiana,1
+2023,6,Maine,1
+2023,6,Massachusetts,1
+2023,6,Michigan,1
+2023,6,Minnesota,1
+2023,6,Missouri,2
+2023,6,New Hampshire,1
+2023,6,New Jersey,1
+2023,6,New York,1
+2023,6,North Carolina,2
+2023,6,Ohio,1
+2023,6,Pennsylvania,1
+2023,6,South Carolina,1
+2023,6,Tennessee,1
+2023,6,Texas,7
+2023,6,Utah,2
+2023,6,Vermont,1
+2023,6,Virginia,2
+2023,6,Washington,2
+2023,6,Wisconsin,2
+2024,6,Alabama,2
+2024,6,Arizona,1
+2024,6,California,6
+2024,6,Connecticut,1
+2024,6,Florida,2
+2024,6,Georgia,3
+2024,6,Hawaii,1
+2024,6,Illinois,5
+2024,6,Indiana,3
+2024,6,Iowa,1
+2024,6,Kentucky,1
+2024,6,Louisiana,1
+2024,6,Massachusetts,5
+2024,6,Michigan,4
+2024,6,Minnesota,1
+2024,6,Missouri,1
+2024,6,Nevada,2
+2024,6,New Jersey,3
+2024,6,New Mexico,1
+2024,6,New York,9
+2024,6,Ohio,3
+2024,6,Oregon,1
+2024,6,Pennsylvania,2
+2024,6,South Carolina,2
+2024,6,Tennessee,2
+2024,6,Texas,10
+2024,6,Utah,1
+2024,6,Washington,1
+2024,6,Wisconsin,3
+2025,6,California,3
+2025,6,Colorado,1
+2025,6,Florida,1
+2025,6,Massachusetts,1
+2025,6,New Hampshire,1
+2025,6,New Mexico,1
+2025,6,New York,2
+2025,6,Oklahoma,1
+2025,6,Oregon,1
+2025,6,Pennsylvania,3
+2025,6,Rhode Island,1
+2025,6,South Carolina,2
+2025,6,Virginia,2
+2025,6,Washington,2
+2018,7,Alaska,2
+2018,7,Arizona,1
+2018,7,Connecticut,1
+2018,7,Florida,2
+2018,7,Minnesota,1
+2018,7,Missouri,2
+2018,7,Pennsylvania,2
+2019,7,Alabama,4
+2019,7,Arizona,2
+2019,7,California,3
+2019,7,Connecticut,1
+2019,7,Florida,2
+2019,7,Georgia,4
+2019,7,Illinois,1
+2019,7,Indiana,2
+2019,7,Iowa,1
+2019,7,Louisiana,6
+2019,7,Massachusetts,2
+2019,7,Michigan,1
+2019,7,Missouri,1
+2019,7,New Mexico,1
+2019,7,New York,5
+2019,7,North Carolina,2
+2019,7,Ohio,2
+2019,7,Pennsylvania,3
+2019,7,Rhode Island,1
+2019,7,Tennessee,1
+2019,7,Utah,1
+2019,7,Washington,2
+2020,7,Alabama,1
+2020,7,California,3
+2020,7,Colorado,1
+2020,7,District of Columbia,1
+2020,7,Florida,1
+2020,7,Georgia,3
+2020,7,Illinois,1
+2020,7,Kansas,1
+2020,7,Kentucky,1
+2020,7,Louisiana,1
+2020,7,Massachusetts,1
+2020,7,Michigan,1
+2020,7,Minnesota,1
+2020,7,Mississippi,1
+2020,7,Nebraska,1
+2020,7,New Mexico,1
+2020,7,New York,3
+2020,7,North Carolina,1
+2020,7,South Carolina,1
+2020,7,Texas,4
+2020,7,Utah,2
+2021,7,Alabama,1
+2021,7,Arkansas,1
+2021,7,California,7
+2021,7,Colorado,1
+2021,7,Florida,7
+2021,7,Georgia,1
+2021,7,Illinois,2
+2021,7,Indiana,1
+2021,7,Maine,2
+2021,7,Maryland,1
+2021,7,Massachusetts,4
+2021,7,Missouri,2
+2021,7,New Jersey,3
+2021,7,New York,4
+2021,7,North Carolina,2
+2021,7,Ohio,2
+2021,7,Oregon,1
+2021,7,Pennsylvania,2
+2021,7,Tennessee,2
+2021,7,Texas,1
+2021,7,Utah,1
+2021,7,Virginia,4
+2021,7,Washington,1
+2022,7,California,3
+2022,7,Colorado,1
+2022,7,Florida,2
+2022,7,Illinois,1
+2022,7,Iowa,1
+2022,7,Kansas,1
+2022,7,Massachusetts,1
+2022,7,New Jersey,1
+2022,7,New York,4
+2022,7,Ohio,1
+2022,7,Oklahoma,1
+2022,7,Pennsylvania,1
+2022,7,Rhode Island,1
+2022,7,Tennessee,1
+2022,7,Texas,3
+2022,7,Washington,2
+2022,7,Wisconsin,1
+2023,7,Alabama,2
+2023,7,Alaska,1
+2023,7,Arizona,1
+2023,7,California,5
+2023,7,Colorado,4
+2023,7,Connecticut,1
+2023,7,Florida,1
+2023,7,Illinois,2
+2023,7,Indiana,1
+2023,7,Kentucky,2
+2023,7,Louisiana,2
+2023,7,Maine,1
+2023,7,Massachusetts,3
+2023,7,Michigan,1
+2023,7,Mississippi,1
+2023,7,New Jersey,1
+2023,7,New York,2
+2023,7,North Carolina,1
+2023,7,Ohio,3
+2023,7,Texas,2
+2023,7,Washington,3
+2023,7,Wisconsin,2
+2024,7,Arizona,2
+2024,7,Arkansas,1
+2024,7,California,8
+2024,7,Colorado,3
+2024,7,Delaware,1
+2024,7,Florida,6
+2024,7,Georgia,4
+2024,7,Illinois,2
+2024,7,Indiana,2
+2024,7,Kansas,3
+2024,7,Kentucky,2
+2024,7,Louisiana,1
+2024,7,Maine,1
+2024,7,Massachusetts,3
+2024,7,Michigan,1
+2024,7,Nevada,2
+2024,7,New Hampshire,1
+2024,7,New Jersey,3
+2024,7,New York,6
+2024,7,North Carolina,2
+2024,7,Ohio,3
+2024,7,Oklahoma,1
+2024,7,Pennsylvania,3
+2024,7,Rhode Island,2
+2024,7,South Carolina,3
+2024,7,Tennessee,1
+2024,7,Texas,8
+2024,7,Virginia,2
+2024,7,Washington,2
+2025,7,Arkansas,1
+2025,7,California,3
+2025,7,Connecticut,1
+2025,7,Indiana,1
+2025,7,Kansas,1
+2025,7,Michigan,1
+2025,7,Minnesota,1
+2025,7,New Jersey,1
+2025,7,North Carolina,1
+2025,7,Tennessee,1
+2025,7,Virginia,1
+2018,8,Colorado,1
+2018,8,Georgia,1
+2018,8,Iowa,1
+2018,8,Minnesota,1
+2018,8,Montana,1
+2018,8,Oregon,1
+2019,8,California,2
+2019,8,Colorado,1
+2019,8,Connecticut,1
+2019,8,Idaho,1
+2019,8,Indiana,1
+2019,8,Kansas,1
+2019,8,Louisiana,1
+2019,8,Massachusetts,1
+2019,8,Missouri,5
+2019,8,Nebraska,1
+2019,8,New Jersey,1
+2019,8,New York,1
+2019,8,North Carolina,1
+2019,8,Ohio,1
+2019,8,Oklahoma,1
+2019,8,Oregon,1
+2019,8,Tennessee,1
+2019,8,Texas,13
+2019,8,Virginia,1
+2019,8,Wisconsin,1
+2020,8,Arkansas,1
+2020,8,California,12
+2020,8,Colorado,1
+2020,8,Connecticut,1
+2020,8,Florida,6
+2020,8,Illinois,4
+2020,8,Kansas,1
+2020,8,Kentucky,1
+2020,8,Louisiana,1
+2020,8,Maryland,2
+2020,8,Massachusetts,3
+2020,8,Michigan,1
+2020,8,Minnesota,1
+2020,8,Nevada,1
+2020,8,New Jersey,2
+2020,8,New York,3
+2020,8,North Carolina,4
+2020,8,Oklahoma,1
+2020,8,Pennsylvania,5
+2020,8,South Carolina,2
+2020,8,Texas,4
+2020,8,Virginia,1
+2020,8,Washington,1
+2021,8,,1
+2021,8,California,6
+2021,8,Florida,3
+2021,8,Georgia,2
+2021,8,Idaho,1
+2021,8,Illinois,1
+2021,8,Indiana,1
+2021,8,Kansas,1
+2021,8,Kentucky,1
+2021,8,Massachusetts,2
+2021,8,Michigan,2
+2021,8,Missouri,2
+2021,8,New Hampshire,1
+2021,8,New York,7
+2021,8,North Carolina,2
+2021,8,Ohio,2
+2021,8,Rhode Island,1
+2021,8,Tennessee,1
+2021,8,Texas,5
+2021,8,Utah,1
+2021,8,Virginia,2
+2021,8,Washington,1
+2021,8,Wisconsin,1
+2022,8,Arizona,1
+2022,8,California,6
+2022,8,Colorado,2
+2022,8,Florida,2
+2022,8,Georgia,3
+2022,8,Illinois,1
+2022,8,Iowa,1
+2022,8,Maryland,1
+2022,8,New Hampshire,1
+2022,8,New Mexico,1
+2022,8,New York,4
+2022,8,North Carolina,2
+2022,8,Ohio,1
+2022,8,Pennsylvania,4
+2022,8,South Carolina,1
+2022,8,Tennessee,1
+2022,8,Texas,3
+2022,8,Utah,1
+2022,8,Virginia,2
+2022,8,Wisconsin,1
+2023,8,,1
+2023,8,Alabama,1
+2023,8,Arizona,2
+2023,8,California,6
+2023,8,Connecticut,2
+2023,8,Florida,2
+2023,8,Georgia,2
+2023,8,Hawaii,2
+2023,8,Illinois,1
+2023,8,Kentucky,1
+2023,8,Louisiana,1
+2023,8,Maryland,2
+2023,8,Massachusetts,3
+2023,8,Minnesota,3
+2023,8,Mississippi,1
+2023,8,Missouri,1
+2023,8,Nevada,1
+2023,8,New Jersey,2
+2023,8,New York,5
+2023,8,North Carolina,2
+2023,8,North Dakota,1
+2023,8,Pennsylvania,5
+2023,8,Tennessee,1
+2023,8,Texas,2
+2023,8,Vermont,1
+2023,8,Washington,4
+2023,8,West Virginia,1
+2023,8,Wisconsin,1
+2024,8,Arizona,3
+2024,8,California,10
+2024,8,Florida,3
+2024,8,Georgia,3
+2024,8,Louisiana,2
+2024,8,Maryland,1
+2024,8,Massachusetts,2
+2024,8,Michigan,4
+2024,8,Minnesota,1
+2024,8,Mississippi,1
+2024,8,Montana,3
+2024,8,New Jersey,1
+2024,8,New Mexico,1
+2024,8,New York,6
+2024,8,North Carolina,2
+2024,8,North Dakota,1
+2024,8,Ohio,3
+2024,8,Pennsylvania,1
+2024,8,Rhode Island,1
+2024,8,South Carolina,2
+2024,8,Tennessee,1
+2024,8,Texas,4
+2024,8,Utah,1
+2024,8,Washington,2
+2025,8,California,1
+2025,8,Illinois,1
+2025,8,Indiana,1
+2025,8,Nevada,1
+2025,8,Ohio,2
+2025,8,Pennsylvania,3
+2025,8,Texas,2
+2025,8,Utah,1
+2025,8,Washington,1
+2018,9,Arizona,1
+2018,9,California,3
+2018,9,Florida,1
+2018,9,Georgia,2
+2018,9,Illinois,1
+2018,9,Maine,1
+2018,9,Michigan,2
+2018,9,Ohio,1
+2018,9,Texas,1
+2019,9,Alabama,2
+2019,9,Arizona,2
+2019,9,California,1
+2019,9,Connecticut,1
+2019,9,Florida,3
+2019,9,Georgia,2
+2019,9,Illinois,1
+2019,9,Minnesota,1
+2019,9,Missouri,4
+2019,9,Montana,1
+2019,9,New Jersey,1
+2019,9,New York,2
+2019,9,North Carolina,1
+2019,9,Ohio,1
+2019,9,Oklahoma,1
+2019,9,Pennsylvania,5
+2019,9,Rhode Island,1
+2019,9,South Carolina,1
+2019,9,Texas,2
+2019,9,Virginia,1
+2019,9,Washington,1
+2019,9,Wyoming,1
+2020,9,Alabama,2
+2020,9,Arizona,4
+2020,9,Arkansas,2
+2020,9,California,14
+2020,9,Colorado,1
+2020,9,Connecticut,4
+2020,9,Florida,2
+2020,9,Georgia,2
+2020,9,Illinois,4
+2020,9,Iowa,2
+2020,9,Kansas,1
+2020,9,Kentucky,2
+2020,9,Maryland,1
+2020,9,Massachusetts,6
+2020,9,Michigan,2
+2020,9,Minnesota,4
+2020,9,Missouri,1
+2020,9,Montana,1
+2020,9,Nebraska,2
+2020,9,Nevada,1
+2020,9,New Jersey,7
+2020,9,New Mexico,1
+2020,9,New York,5
+2020,9,North Carolina,1
+2020,9,Ohio,4
+2020,9,Oklahoma,3
+2020,9,Pennsylvania,6
+2020,9,Tennessee,1
+2020,9,Texas,8
+2020,9,Virginia,3
+2020,9,Wisconsin,2
+2020,9,Wyoming,1
+2021,9,Alabama,1
+2021,9,California,4
+2021,9,Connecticut,3
+2021,9,District of Columbia,1
+2021,9,Florida,1
+2021,9,Georgia,1
+2021,9,Idaho,1
+2021,9,Illinois,2
+2021,9,Indiana,1
+2021,9,Iowa,1
+2021,9,Kansas,1
+2021,9,Maryland,1
+2021,9,Massachusetts,2
+2021,9,Minnesota,2
+2021,9,Missouri,1
+2021,9,Nebraska,1
+2021,9,Nevada,1
+2021,9,New Hampshire,1
+2021,9,New Jersey,1
+2021,9,New York,5
+2021,9,North Carolina,1
+2021,9,Ohio,2
+2021,9,Oklahoma,1
+2021,9,Pennsylvania,3
+2021,9,Tennessee,1
+2021,9,Texas,3
+2021,9,Virginia,1
+2021,9,Washington,1
+2022,9,Alabama,1
+2022,9,Arizona,1
+2022,9,California,2
+2022,9,Colorado,1
+2022,9,Connecticut,3
+2022,9,District of Columbia,1
+2022,9,Florida,3
+2022,9,Hawaii,1
+2022,9,Iowa,1
+2022,9,Kentucky,1
+2022,9,Maryland,1
+2022,9,Massachusetts,1
+2022,9,Minnesota,2
+2022,9,Mississippi,1
+2022,9,New Jersey,1
+2022,9,New Mexico,1
+2022,9,New York,2
+2022,9,Ohio,3
+2022,9,Pennsylvania,1
+2022,9,Texas,3
+2022,9,Utah,1
+2022,9,Virginia,3
+2022,9,Wisconsin,1
+2023,9,Alabama,1
+2023,9,Arizona,3
+2023,9,Arkansas,3
+2023,9,California,6
+2023,9,Connecticut,1
+2023,9,District of Columbia,1
+2023,9,Florida,3
+2023,9,Georgia,1
+2023,9,Idaho,1
+2023,9,Illinois,4
+2023,9,Indiana,2
+2023,9,Iowa,1
+2023,9,Kansas,1
+2023,9,Kentucky,1
+2023,9,Maine,1
+2023,9,Massachusetts,1
+2023,9,Michigan,1
+2023,9,Mississippi,1
+2023,9,Nebraska,1
+2023,9,Nevada,1
+2023,9,New Jersey,4
+2023,9,New Mexico,1
+2023,9,New York,8
+2023,9,Ohio,3
+2023,9,Pennsylvania,3
+2023,9,Texas,9
+2023,9,Utah,3
+2023,9,Virginia,3
+2023,9,Washington,1
+2023,9,Wisconsin,3
+2024,9,Alabama,1
+2024,9,Arizona,1
+2024,9,California,5
+2024,9,Colorado,2
+2024,9,Connecticut,1
+2024,9,Delaware,1
+2024,9,Florida,3
+2024,9,Idaho,1
+2024,9,Illinois,1
+2024,9,Indiana,1
+2024,9,Kansas,2
+2024,9,Massachusetts,4
+2024,9,Michigan,2
+2024,9,Minnesota,1
+2024,9,Missouri,1
+2024,9,Nebraska,2
+2024,9,New Jersey,1
+2024,9,New York,5
+2024,9,North Carolina,1
+2024,9,Ohio,1
+2024,9,Oklahoma,1
+2024,9,Pennsylvania,3
+2024,9,Rhode Island,1
+2024,9,South Carolina,2
+2024,9,Tennessee,1
+2024,9,Texas,6
+2024,9,Virginia,3
+2024,9,Washington,2

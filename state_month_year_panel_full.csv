@@ -1,0 +1,4601 @@
+state,state_name,year,month
+AL,Alabama,2018,1
+AL,Alabama,2018,2
+AL,Alabama,2018,3
+AL,Alabama,2018,4
+AL,Alabama,2018,5
+AL,Alabama,2018,6
+AL,Alabama,2018,7
+AL,Alabama,2018,8
+AL,Alabama,2018,9
+AL,Alabama,2018,10
+AL,Alabama,2018,11
+AL,Alabama,2018,12
+AL,Alabama,2019,1
+AL,Alabama,2019,2
+AL,Alabama,2019,3
+AL,Alabama,2019,4
+AL,Alabama,2019,5
+AL,Alabama,2019,6
+AL,Alabama,2019,7
+AL,Alabama,2019,8
+AL,Alabama,2019,9
+AL,Alabama,2019,10
+AL,Alabama,2019,11
+AL,Alabama,2019,12
+AL,Alabama,2020,1
+AL,Alabama,2020,2
+AL,Alabama,2020,3
+AL,Alabama,2020,4
+AL,Alabama,2020,5
+AL,Alabama,2020,6
+AL,Alabama,2020,7
+AL,Alabama,2020,8
+AL,Alabama,2020,9
+AL,Alabama,2020,10
+AL,Alabama,2020,11
+AL,Alabama,2020,12
+AL,Alabama,2021,1
+AL,Alabama,2021,2
+AL,Alabama,2021,3
+AL,Alabama,2021,4
+AL,Alabama,2021,5
+AL,Alabama,2021,6
+AL,Alabama,2021,7
+AL,Alabama,2021,8
+AL,Alabama,2021,9
+AL,Alabama,2021,10
+AL,Alabama,2021,11
+AL,Alabama,2021,12
+AL,Alabama,2022,1
+AL,Alabama,2022,2
+AL,Alabama,2022,3
+AL,Alabama,2022,4
+AL,Alabama,2022,5
+AL,Alabama,2022,6
+AL,Alabama,2022,7
+AL,Alabama,2022,8
+AL,Alabama,2022,9
+AL,Alabama,2022,10
+AL,Alabama,2022,11
+AL,Alabama,2022,12
+AL,Alabama,2023,1
+AL,Alabama,2023,2
+AL,Alabama,2023,3
+AL,Alabama,2023,4
+AL,Alabama,2023,5
+AL,Alabama,2023,6
+AL,Alabama,2023,7
+AL,Alabama,2023,8
+AL,Alabama,2023,9
+AL,Alabama,2023,10
+AL,Alabama,2023,11
+AL,Alabama,2023,12
+AL,Alabama,2024,1
+AL,Alabama,2024,2
+AL,Alabama,2024,3
+AL,Alabama,2024,4
+AL,Alabama,2024,5
+AL,Alabama,2024,6
+AL,Alabama,2024,7
+AL,Alabama,2024,8
+AL,Alabama,2024,9
+AL,Alabama,2024,10
+AL,Alabama,2024,11
+AL,Alabama,2024,12
+AL,Alabama,2025,1
+AL,Alabama,2025,2
+AL,Alabama,2025,3
+AL,Alabama,2025,4
+AL,Alabama,2025,5
+AL,Alabama,2025,6
+AL,Alabama,2025,7
+AL,Alabama,2025,8
+AK,Alaska,2018,1
+AK,Alaska,2018,2
+AK,Alaska,2018,3
+AK,Alaska,2018,4
+AK,Alaska,2018,5
+AK,Alaska,2018,6
+AK,Alaska,2018,7
+AK,Alaska,2018,8
+AK,Alaska,2018,9
+AK,Alaska,2018,10
+AK,Alaska,2018,11
+AK,Alaska,2018,12
+AK,Alaska,2019,1
+AK,Alaska,2019,2
+AK,Alaska,2019,3
+AK,Alaska,2019,4
+AK,Alaska,2019,5
+AK,Alaska,2019,6
+AK,Alaska,2019,7
+AK,Alaska,2019,8
+AK,Alaska,2019,9
+AK,Alaska,2019,10
+AK,Alaska,2019,11
+AK,Alaska,2019,12
+AK,Alaska,2020,1
+AK,Alaska,2020,2
+AK,Alaska,2020,3
+AK,Alaska,2020,4
+AK,Alaska,2020,5
+AK,Alaska,2020,6
+AK,Alaska,2020,7
+AK,Alaska,2020,8
+AK,Alaska,2020,9
+AK,Alaska,2020,10
+AK,Alaska,2020,11
+AK,Alaska,2020,12
+AK,Alaska,2021,1
+AK,Alaska,2021,2
+AK,Alaska,2021,3
+AK,Alaska,2021,4
+AK,Alaska,2021,5
+AK,Alaska,2021,6
+AK,Alaska,2021,7
+AK,Alaska,2021,8
+AK,Alaska,2021,9
+AK,Alaska,2021,10
+AK,Alaska,2021,11
+AK,Alaska,2021,12
+AK,Alaska,2022,1
+AK,Alaska,2022,2
+AK,Alaska,2022,3
+AK,Alaska,2022,4
+AK,Alaska,2022,5
+AK,Alaska,2022,6
+AK,Alaska,2022,7
+AK,Alaska,2022,8
+AK,Alaska,2022,9
+AK,Alaska,2022,10
+AK,Alaska,2022,11
+AK,Alaska,2022,12
+AK,Alaska,2023,1
+AK,Alaska,2023,2
+AK,Alaska,2023,3
+AK,Alaska,2023,4
+AK,Alaska,2023,5
+AK,Alaska,2023,6
+AK,Alaska,2023,7
+AK,Alaska,2023,8
+AK,Alaska,2023,9
+AK,Alaska,2023,10
+AK,Alaska,2023,11
+AK,Alaska,2023,12
+AK,Alaska,2024,1
+AK,Alaska,2024,2
+AK,Alaska,2024,3
+AK,Alaska,2024,4
+AK,Alaska,2024,5
+AK,Alaska,2024,6
+AK,Alaska,2024,7
+AK,Alaska,2024,8
+AK,Alaska,2024,9
+AK,Alaska,2024,10
+AK,Alaska,2024,11
+AK,Alaska,2024,12
+AK,Alaska,2025,1
+AK,Alaska,2025,2
+AK,Alaska,2025,3
+AK,Alaska,2025,4
+AK,Alaska,2025,5
+AK,Alaska,2025,6
+AK,Alaska,2025,7
+AK,Alaska,2025,8
+AZ,Arizona,2018,1
+AZ,Arizona,2018,2
+AZ,Arizona,2018,3
+AZ,Arizona,2018,4
+AZ,Arizona,2018,5
+AZ,Arizona,2018,6
+AZ,Arizona,2018,7
+AZ,Arizona,2018,8
+AZ,Arizona,2018,9
+AZ,Arizona,2018,10
+AZ,Arizona,2018,11
+AZ,Arizona,2018,12
+AZ,Arizona,2019,1
+AZ,Arizona,2019,2
+AZ,Arizona,2019,3
+AZ,Arizona,2019,4
+AZ,Arizona,2019,5
+AZ,Arizona,2019,6
+AZ,Arizona,2019,7
+AZ,Arizona,2019,8
+AZ,Arizona,2019,9
+AZ,Arizona,2019,10
+AZ,Arizona,2019,11
+AZ,Arizona,2019,12
+AZ,Arizona,2020,1
+AZ,Arizona,2020,2
+AZ,Arizona,2020,3
+AZ,Arizona,2020,4
+AZ,Arizona,2020,5
+AZ,Arizona,2020,6
+AZ,Arizona,2020,7
+AZ,Arizona,2020,8
+AZ,Arizona,2020,9
+AZ,Arizona,2020,10
+AZ,Arizona,2020,11
+AZ,Arizona,2020,12
+AZ,Arizona,2021,1
+AZ,Arizona,2021,2
+AZ,Arizona,2021,3
+AZ,Arizona,2021,4
+AZ,Arizona,2021,5
+AZ,Arizona,2021,6
+AZ,Arizona,2021,7
+AZ,Arizona,2021,8
+AZ,Arizona,2021,9
+AZ,Arizona,2021,10
+AZ,Arizona,2021,11
+AZ,Arizona,2021,12
+AZ,Arizona,2022,1
+AZ,Arizona,2022,2
+AZ,Arizona,2022,3
+AZ,Arizona,2022,4
+AZ,Arizona,2022,5
+AZ,Arizona,2022,6
+AZ,Arizona,2022,7
+AZ,Arizona,2022,8
+AZ,Arizona,2022,9
+AZ,Arizona,2022,10
+AZ,Arizona,2022,11
+AZ,Arizona,2022,12
+AZ,Arizona,2023,1
+AZ,Arizona,2023,2
+AZ,Arizona,2023,3
+AZ,Arizona,2023,4
+AZ,Arizona,2023,5
+AZ,Arizona,2023,6
+AZ,Arizona,2023,7
+AZ,Arizona,2023,8
+AZ,Arizona,2023,9
+AZ,Arizona,2023,10
+AZ,Arizona,2023,11
+AZ,Arizona,2023,12
+AZ,Arizona,2024,1
+AZ,Arizona,2024,2
+AZ,Arizona,2024,3
+AZ,Arizona,2024,4
+AZ,Arizona,2024,5
+AZ,Arizona,2024,6
+AZ,Arizona,2024,7
+AZ,Arizona,2024,8
+AZ,Arizona,2024,9
+AZ,Arizona,2024,10
+AZ,Arizona,2024,11
+AZ,Arizona,2024,12
+AZ,Arizona,2025,1
+AZ,Arizona,2025,2
+AZ,Arizona,2025,3
+AZ,Arizona,2025,4
+AZ,Arizona,2025,5
+AZ,Arizona,2025,6
+AZ,Arizona,2025,7
+AZ,Arizona,2025,8
+AR,Arkansas,2018,1
+AR,Arkansas,2018,2
+AR,Arkansas,2018,3
+AR,Arkansas,2018,4
+AR,Arkansas,2018,5
+AR,Arkansas,2018,6
+AR,Arkansas,2018,7
+AR,Arkansas,2018,8
+AR,Arkansas,2018,9
+AR,Arkansas,2018,10
+AR,Arkansas,2018,11
+AR,Arkansas,2018,12
+AR,Arkansas,2019,1
+AR,Arkansas,2019,2
+AR,Arkansas,2019,3
+AR,Arkansas,2019,4
+AR,Arkansas,2019,5
+AR,Arkansas,2019,6
+AR,Arkansas,2019,7
+AR,Arkansas,2019,8
+AR,Arkansas,2019,9
+AR,Arkansas,2019,10
+AR,Arkansas,2019,11
+AR,Arkansas,2019,12
+AR,Arkansas,2020,1
+AR,Arkansas,2020,2
+AR,Arkansas,2020,3
+AR,Arkansas,2020,4
+AR,Arkansas,2020,5
+AR,Arkansas,2020,6
+AR,Arkansas,2020,7
+AR,Arkansas,2020,8
+AR,Arkansas,2020,9
+AR,Arkansas,2020,10
+AR,Arkansas,2020,11
+AR,Arkansas,2020,12
+AR,Arkansas,2021,1
+AR,Arkansas,2021,2
+AR,Arkansas,2021,3
+AR,Arkansas,2021,4
+AR,Arkansas,2021,5
+AR,Arkansas,2021,6
+AR,Arkansas,2021,7
+AR,Arkansas,2021,8
+AR,Arkansas,2021,9
+AR,Arkansas,2021,10
+AR,Arkansas,2021,11
+AR,Arkansas,2021,12
+AR,Arkansas,2022,1
+AR,Arkansas,2022,2
+AR,Arkansas,2022,3
+AR,Arkansas,2022,4
+AR,Arkansas,2022,5
+AR,Arkansas,2022,6
+AR,Arkansas,2022,7
+AR,Arkansas,2022,8
+AR,Arkansas,2022,9
+AR,Arkansas,2022,10
+AR,Arkansas,2022,11
+AR,Arkansas,2022,12
+AR,Arkansas,2023,1
+AR,Arkansas,2023,2
+AR,Arkansas,2023,3
+AR,Arkansas,2023,4
+AR,Arkansas,2023,5
+AR,Arkansas,2023,6
+AR,Arkansas,2023,7
+AR,Arkansas,2023,8
+AR,Arkansas,2023,9
+AR,Arkansas,2023,10
+AR,Arkansas,2023,11
+AR,Arkansas,2023,12
+AR,Arkansas,2024,1
+AR,Arkansas,2024,2
+AR,Arkansas,2024,3
+AR,Arkansas,2024,4
+AR,Arkansas,2024,5
+AR,Arkansas,2024,6
+AR,Arkansas,2024,7
+AR,Arkansas,2024,8
+AR,Arkansas,2024,9
+AR,Arkansas,2024,10
+AR,Arkansas,2024,11
+AR,Arkansas,2024,12
+AR,Arkansas,2025,1
+AR,Arkansas,2025,2
+AR,Arkansas,2025,3
+AR,Arkansas,2025,4
+AR,Arkansas,2025,5
+AR,Arkansas,2025,6
+AR,Arkansas,2025,7
+AR,Arkansas,2025,8
+CA,California,2018,1
+CA,California,2018,2
+CA,California,2018,3
+CA,California,2018,4
+CA,California,2018,5
+CA,California,2018,6
+CA,California,2018,7
+CA,California,2018,8
+CA,California,2018,9
+CA,California,2018,10
+CA,California,2018,11
+CA,California,2018,12
+CA,California,2019,1
+CA,California,2019,2
+CA,California,2019,3
+CA,California,2019,4
+CA,California,2019,5
+CA,California,2019,6
+CA,California,2019,7
+CA,California,2019,8
+CA,California,2019,9
+CA,California,2019,10
+CA,California,2019,11
+CA,California,2019,12
+CA,California,2020,1
+CA,California,2020,2
+CA,California,2020,3
+CA,California,2020,4
+CA,California,2020,5
+CA,California,2020,6
+CA,California,2020,7
+CA,California,2020,8
+CA,California,2020,9
+CA,California,2020,10
+CA,California,2020,11
+CA,California,2020,12
+CA,California,2021,1
+CA,California,2021,2
+CA,California,2021,3
+CA,California,2021,4
+CA,California,2021,5
+CA,California,2021,6
+CA,California,2021,7
+CA,California,2021,8
+CA,California,2021,9
+CA,California,2021,10
+CA,California,2021,11
+CA,California,2021,12
+CA,California,2022,1
+CA,California,2022,2
+CA,California,2022,3
+CA,California,2022,4
+CA,California,2022,5
+CA,California,2022,6
+CA,California,2022,7
+CA,California,2022,8
+CA,California,2022,9
+CA,California,2022,10
+CA,California,2022,11
+CA,California,2022,12
+CA,California,2023,1
+CA,California,2023,2
+CA,California,2023,3
+CA,California,2023,4
+CA,California,2023,5
+CA,California,2023,6
+CA,California,2023,7
+CA,California,2023,8
+CA,California,2023,9
+CA,California,2023,10
+CA,California,2023,11
+CA,California,2023,12
+CA,California,2024,1
+CA,California,2024,2
+CA,California,2024,3
+CA,California,2024,4
+CA,California,2024,5
+CA,California,2024,6
+CA,California,2024,7
+CA,California,2024,8
+CA,California,2024,9
+CA,California,2024,10
+CA,California,2024,11
+CA,California,2024,12
+CA,California,2025,1
+CA,California,2025,2
+CA,California,2025,3
+CA,California,2025,4
+CA,California,2025,5
+CA,California,2025,6
+CA,California,2025,7
+CA,California,2025,8
+CO,Colorado,2018,1
+CO,Colorado,2018,2
+CO,Colorado,2018,3
+CO,Colorado,2018,4
+CO,Colorado,2018,5
+CO,Colorado,2018,6
+CO,Colorado,2018,7
+CO,Colorado,2018,8
+CO,Colorado,2018,9
+CO,Colorado,2018,10
+CO,Colorado,2018,11
+CO,Colorado,2018,12
+CO,Colorado,2019,1
+CO,Colorado,2019,2
+CO,Colorado,2019,3
+CO,Colorado,2019,4
+CO,Colorado,2019,5
+CO,Colorado,2019,6
+CO,Colorado,2019,7
+CO,Colorado,2019,8
+CO,Colorado,2019,9
+CO,Colorado,2019,10
+CO,Colorado,2019,11
+CO,Colorado,2019,12
+CO,Colorado,2020,1
+CO,Colorado,2020,2
+CO,Colorado,2020,3
+CO,Colorado,2020,4
+CO,Colorado,2020,5
+CO,Colorado,2020,6
+CO,Colorado,2020,7
+CO,Colorado,2020,8
+CO,Colorado,2020,9
+CO,Colorado,2020,10
+CO,Colorado,2020,11
+CO,Colorado,2020,12
+CO,Colorado,2021,1
+CO,Colorado,2021,2
+CO,Colorado,2021,3
+CO,Colorado,2021,4
+CO,Colorado,2021,5
+CO,Colorado,2021,6
+CO,Colorado,2021,7
+CO,Colorado,2021,8
+CO,Colorado,2021,9
+CO,Colorado,2021,10
+CO,Colorado,2021,11
+CO,Colorado,2021,12
+CO,Colorado,2022,1
+CO,Colorado,2022,2
+CO,Colorado,2022,3
+CO,Colorado,2022,4
+CO,Colorado,2022,5
+CO,Colorado,2022,6
+CO,Colorado,2022,7
+CO,Colorado,2022,8
+CO,Colorado,2022,9
+CO,Colorado,2022,10
+CO,Colorado,2022,11
+CO,Colorado,2022,12
+CO,Colorado,2023,1
+CO,Colorado,2023,2
+CO,Colorado,2023,3
+CO,Colorado,2023,4
+CO,Colorado,2023,5
+CO,Colorado,2023,6
+CO,Colorado,2023,7
+CO,Colorado,2023,8
+CO,Colorado,2023,9
+CO,Colorado,2023,10
+CO,Colorado,2023,11
+CO,Colorado,2023,12
+CO,Colorado,2024,1
+CO,Colorado,2024,2
+CO,Colorado,2024,3
+CO,Colorado,2024,4
+CO,Colorado,2024,5
+CO,Colorado,2024,6
+CO,Colorado,2024,7
+CO,Colorado,2024,8
+CO,Colorado,2024,9
+CO,Colorado,2024,10
+CO,Colorado,2024,11
+CO,Colorado,2024,12
+CO,Colorado,2025,1
+CO,Colorado,2025,2
+CO,Colorado,2025,3
+CO,Colorado,2025,4
+CO,Colorado,2025,5
+CO,Colorado,2025,6
+CO,Colorado,2025,7
+CO,Colorado,2025,8
+CT,Connecticut,2018,1
+CT,Connecticut,2018,2
+CT,Connecticut,2018,3
+CT,Connecticut,2018,4
+CT,Connecticut,2018,5
+CT,Connecticut,2018,6
+CT,Connecticut,2018,7
+CT,Connecticut,2018,8
+CT,Connecticut,2018,9
+CT,Connecticut,2018,10
+CT,Connecticut,2018,11
+CT,Connecticut,2018,12
+CT,Connecticut,2019,1
+CT,Connecticut,2019,2
+CT,Connecticut,2019,3
+CT,Connecticut,2019,4
+CT,Connecticut,2019,5
+CT,Connecticut,2019,6
+CT,Connecticut,2019,7
+CT,Connecticut,2019,8
+CT,Connecticut,2019,9
+CT,Connecticut,2019,10
+CT,Connecticut,2019,11
+CT,Connecticut,2019,12
+CT,Connecticut,2020,1
+CT,Connecticut,2020,2
+CT,Connecticut,2020,3
+CT,Connecticut,2020,4
+CT,Connecticut,2020,5
+CT,Connecticut,2020,6
+CT,Connecticut,2020,7
+CT,Connecticut,2020,8
+CT,Connecticut,2020,9
+CT,Connecticut,2020,10
+CT,Connecticut,2020,11
+CT,Connecticut,2020,12
+CT,Connecticut,2021,1
+CT,Connecticut,2021,2
+CT,Connecticut,2021,3
+CT,Connecticut,2021,4
+CT,Connecticut,2021,5
+CT,Connecticut,2021,6
+CT,Connecticut,2021,7
+CT,Connecticut,2021,8
+CT,Connecticut,2021,9
+CT,Connecticut,2021,10
+CT,Connecticut,2021,11
+CT,Connecticut,2021,12
+CT,Connecticut,2022,1
+CT,Connecticut,2022,2
+CT,Connecticut,2022,3
+CT,Connecticut,2022,4
+CT,Connecticut,2022,5
+CT,Connecticut,2022,6
+CT,Connecticut,2022,7
+CT,Connecticut,2022,8
+CT,Connecticut,2022,9
+CT,Connecticut,2022,10
+CT,Connecticut,2022,11
+CT,Connecticut,2022,12
+CT,Connecticut,2023,1
+CT,Connecticut,2023,2
+CT,Connecticut,2023,3
+CT,Connecticut,2023,4
+CT,Connecticut,2023,5
+CT,Connecticut,2023,6
+CT,Connecticut,2023,7
+CT,Connecticut,2023,8
+CT,Connecticut,2023,9
+CT,Connecticut,2023,10
+CT,Connecticut,2023,11
+CT,Connecticut,2023,12
+CT,Connecticut,2024,1
+CT,Connecticut,2024,2
+CT,Connecticut,2024,3
+CT,Connecticut,2024,4
+CT,Connecticut,2024,5
+CT,Connecticut,2024,6
+CT,Connecticut,2024,7
+CT,Connecticut,2024,8
+CT,Connecticut,2024,9
+CT,Connecticut,2024,10
+CT,Connecticut,2024,11
+CT,Connecticut,2024,12
+CT,Connecticut,2025,1
+CT,Connecticut,2025,2
+CT,Connecticut,2025,3
+CT,Connecticut,2025,4
+CT,Connecticut,2025,5
+CT,Connecticut,2025,6
+CT,Connecticut,2025,7
+CT,Connecticut,2025,8
+DE,Delaware,2018,1
+DE,Delaware,2018,2
+DE,Delaware,2018,3
+DE,Delaware,2018,4
+DE,Delaware,2018,5
+DE,Delaware,2018,6
+DE,Delaware,2018,7
+DE,Delaware,2018,8
+DE,Delaware,2018,9
+DE,Delaware,2018,10
+DE,Delaware,2018,11
+DE,Delaware,2018,12
+DE,Delaware,2019,1
+DE,Delaware,2019,2
+DE,Delaware,2019,3
+DE,Delaware,2019,4
+DE,Delaware,2019,5
+DE,Delaware,2019,6
+DE,Delaware,2019,7
+DE,Delaware,2019,8
+DE,Delaware,2019,9
+DE,Delaware,2019,10
+DE,Delaware,2019,11
+DE,Delaware,2019,12
+DE,Delaware,2020,1
+DE,Delaware,2020,2
+DE,Delaware,2020,3
+DE,Delaware,2020,4
+DE,Delaware,2020,5
+DE,Delaware,2020,6
+DE,Delaware,2020,7
+DE,Delaware,2020,8
+DE,Delaware,2020,9
+DE,Delaware,2020,10
+DE,Delaware,2020,11
+DE,Delaware,2020,12
+DE,Delaware,2021,1
+DE,Delaware,2021,2
+DE,Delaware,2021,3
+DE,Delaware,2021,4
+DE,Delaware,2021,5
+DE,Delaware,2021,6
+DE,Delaware,2021,7
+DE,Delaware,2021,8
+DE,Delaware,2021,9
+DE,Delaware,2021,10
+DE,Delaware,2021,11
+DE,Delaware,2021,12
+DE,Delaware,2022,1
+DE,Delaware,2022,2
+DE,Delaware,2022,3
+DE,Delaware,2022,4
+DE,Delaware,2022,5
+DE,Delaware,2022,6
+DE,Delaware,2022,7
+DE,Delaware,2022,8
+DE,Delaware,2022,9
+DE,Delaware,2022,10
+DE,Delaware,2022,11
+DE,Delaware,2022,12
+DE,Delaware,2023,1
+DE,Delaware,2023,2
+DE,Delaware,2023,3
+DE,Delaware,2023,4
+DE,Delaware,2023,5
+DE,Delaware,2023,6
+DE,Delaware,2023,7
+DE,Delaware,2023,8
+DE,Delaware,2023,9
+DE,Delaware,2023,10
+DE,Delaware,2023,11
+DE,Delaware,2023,12
+DE,Delaware,2024,1
+DE,Delaware,2024,2
+DE,Delaware,2024,3
+DE,Delaware,2024,4
+DE,Delaware,2024,5
+DE,Delaware,2024,6
+DE,Delaware,2024,7
+DE,Delaware,2024,8
+DE,Delaware,2024,9
+DE,Delaware,2024,10
+DE,Delaware,2024,11
+DE,Delaware,2024,12
+DE,Delaware,2025,1
+DE,Delaware,2025,2
+DE,Delaware,2025,3
+DE,Delaware,2025,4
+DE,Delaware,2025,5
+DE,Delaware,2025,6
+DE,Delaware,2025,7
+DE,Delaware,2025,8
+FL,Florida,2018,1
+FL,Florida,2018,2
+FL,Florida,2018,3
+FL,Florida,2018,4
+FL,Florida,2018,5
+FL,Florida,2018,6
+FL,Florida,2018,7
+FL,Florida,2018,8
+FL,Florida,2018,9
+FL,Florida,2018,10
+FL,Florida,2018,11
+FL,Florida,2018,12
+FL,Florida,2019,1
+FL,Florida,2019,2
+FL,Florida,2019,3
+FL,Florida,2019,4
+FL,Florida,2019,5
+FL,Florida,2019,6
+FL,Florida,2019,7
+FL,Florida,2019,8
+FL,Florida,2019,9
+FL,Florida,2019,10
+FL,Florida,2019,11
+FL,Florida,2019,12
+FL,Florida,2020,1
+FL,Florida,2020,2
+FL,Florida,2020,3
+FL,Florida,2020,4
+FL,Florida,2020,5
+FL,Florida,2020,6
+FL,Florida,2020,7
+FL,Florida,2020,8
+FL,Florida,2020,9
+FL,Florida,2020,10
+FL,Florida,2020,11
+FL,Florida,2020,12
+FL,Florida,2021,1
+FL,Florida,2021,2
+FL,Florida,2021,3
+FL,Florida,2021,4
+FL,Florida,2021,5
+FL,Florida,2021,6
+FL,Florida,2021,7
+FL,Florida,2021,8
+FL,Florida,2021,9
+FL,Florida,2021,10
+FL,Florida,2021,11
+FL,Florida,2021,12
+FL,Florida,2022,1
+FL,Florida,2022,2
+FL,Florida,2022,3
+FL,Florida,2022,4
+FL,Florida,2022,5
+FL,Florida,2022,6
+FL,Florida,2022,7
+FL,Florida,2022,8
+FL,Florida,2022,9
+FL,Florida,2022,10
+FL,Florida,2022,11
+FL,Florida,2022,12
+FL,Florida,2023,1
+FL,Florida,2023,2
+FL,Florida,2023,3
+FL,Florida,2023,4
+FL,Florida,2023,5
+FL,Florida,2023,6
+FL,Florida,2023,7
+FL,Florida,2023,8
+FL,Florida,2023,9
+FL,Florida,2023,10
+FL,Florida,2023,11
+FL,Florida,2023,12
+FL,Florida,2024,1
+FL,Florida,2024,2
+FL,Florida,2024,3
+FL,Florida,2024,4
+FL,Florida,2024,5
+FL,Florida,2024,6
+FL,Florida,2024,7
+FL,Florida,2024,8
+FL,Florida,2024,9
+FL,Florida,2024,10
+FL,Florida,2024,11
+FL,Florida,2024,12
+FL,Florida,2025,1
+FL,Florida,2025,2
+FL,Florida,2025,3
+FL,Florida,2025,4
+FL,Florida,2025,5
+FL,Florida,2025,6
+FL,Florida,2025,7
+FL,Florida,2025,8
+GA,Georgia,2018,1
+GA,Georgia,2018,2
+GA,Georgia,2018,3
+GA,Georgia,2018,4
+GA,Georgia,2018,5
+GA,Georgia,2018,6
+GA,Georgia,2018,7
+GA,Georgia,2018,8
+GA,Georgia,2018,9
+GA,Georgia,2018,10
+GA,Georgia,2018,11
+GA,Georgia,2018,12
+GA,Georgia,2019,1
+GA,Georgia,2019,2
+GA,Georgia,2019,3
+GA,Georgia,2019,4
+GA,Georgia,2019,5
+GA,Georgia,2019,6
+GA,Georgia,2019,7
+GA,Georgia,2019,8
+GA,Georgia,2019,9
+GA,Georgia,2019,10
+GA,Georgia,2019,11
+GA,Georgia,2019,12
+GA,Georgia,2020,1
+GA,Georgia,2020,2
+GA,Georgia,2020,3
+GA,Georgia,2020,4
+GA,Georgia,2020,5
+GA,Georgia,2020,6
+GA,Georgia,2020,7
+GA,Georgia,2020,8
+GA,Georgia,2020,9
+GA,Georgia,2020,10
+GA,Georgia,2020,11
+GA,Georgia,2020,12
+GA,Georgia,2021,1
+GA,Georgia,2021,2
+GA,Georgia,2021,3
+GA,Georgia,2021,4
+GA,Georgia,2021,5
+GA,Georgia,2021,6
+GA,Georgia,2021,7
+GA,Georgia,2021,8
+GA,Georgia,2021,9
+GA,Georgia,2021,10
+GA,Georgia,2021,11
+GA,Georgia,2021,12
+GA,Georgia,2022,1
+GA,Georgia,2022,2
+GA,Georgia,2022,3
+GA,Georgia,2022,4
+GA,Georgia,2022,5
+GA,Georgia,2022,6
+GA,Georgia,2022,7
+GA,Georgia,2022,8
+GA,Georgia,2022,9
+GA,Georgia,2022,10
+GA,Georgia,2022,11
+GA,Georgia,2022,12
+GA,Georgia,2023,1
+GA,Georgia,2023,2
+GA,Georgia,2023,3
+GA,Georgia,2023,4
+GA,Georgia,2023,5
+GA,Georgia,2023,6
+GA,Georgia,2023,7
+GA,Georgia,2023,8
+GA,Georgia,2023,9
+GA,Georgia,2023,10
+GA,Georgia,2023,11
+GA,Georgia,2023,12
+GA,Georgia,2024,1
+GA,Georgia,2024,2
+GA,Georgia,2024,3
+GA,Georgia,2024,4
+GA,Georgia,2024,5
+GA,Georgia,2024,6
+GA,Georgia,2024,7
+GA,Georgia,2024,8
+GA,Georgia,2024,9
+GA,Georgia,2024,10
+GA,Georgia,2024,11
+GA,Georgia,2024,12
+GA,Georgia,2025,1
+GA,Georgia,2025,2
+GA,Georgia,2025,3
+GA,Georgia,2025,4
+GA,Georgia,2025,5
+GA,Georgia,2025,6
+GA,Georgia,2025,7
+GA,Georgia,2025,8
+HI,Hawaii,2018,1
+HI,Hawaii,2018,2
+HI,Hawaii,2018,3
+HI,Hawaii,2018,4
+HI,Hawaii,2018,5
+HI,Hawaii,2018,6
+HI,Hawaii,2018,7
+HI,Hawaii,2018,8
+HI,Hawaii,2018,9
+HI,Hawaii,2018,10
+HI,Hawaii,2018,11
+HI,Hawaii,2018,12
+HI,Hawaii,2019,1
+HI,Hawaii,2019,2
+HI,Hawaii,2019,3
+HI,Hawaii,2019,4
+HI,Hawaii,2019,5
+HI,Hawaii,2019,6
+HI,Hawaii,2019,7
+HI,Hawaii,2019,8
+HI,Hawaii,2019,9
+HI,Hawaii,2019,10
+HI,Hawaii,2019,11
+HI,Hawaii,2019,12
+HI,Hawaii,2020,1
+HI,Hawaii,2020,2
+HI,Hawaii,2020,3
+HI,Hawaii,2020,4
+HI,Hawaii,2020,5
+HI,Hawaii,2020,6
+HI,Hawaii,2020,7
+HI,Hawaii,2020,8
+HI,Hawaii,2020,9
+HI,Hawaii,2020,10
+HI,Hawaii,2020,11
+HI,Hawaii,2020,12
+HI,Hawaii,2021,1
+HI,Hawaii,2021,2
+HI,Hawaii,2021,3
+HI,Hawaii,2021,4
+HI,Hawaii,2021,5
+HI,Hawaii,2021,6
+HI,Hawaii,2021,7
+HI,Hawaii,2021,8
+HI,Hawaii,2021,9
+HI,Hawaii,2021,10
+HI,Hawaii,2021,11
+HI,Hawaii,2021,12
+HI,Hawaii,2022,1
+HI,Hawaii,2022,2
+HI,Hawaii,2022,3
+HI,Hawaii,2022,4
+HI,Hawaii,2022,5
+HI,Hawaii,2022,6
+HI,Hawaii,2022,7
+HI,Hawaii,2022,8
+HI,Hawaii,2022,9
+HI,Hawaii,2022,10
+HI,Hawaii,2022,11
+HI,Hawaii,2022,12
+HI,Hawaii,2023,1
+HI,Hawaii,2023,2
+HI,Hawaii,2023,3
+HI,Hawaii,2023,4
+HI,Hawaii,2023,5
+HI,Hawaii,2023,6
+HI,Hawaii,2023,7
+HI,Hawaii,2023,8
+HI,Hawaii,2023,9
+HI,Hawaii,2023,10
+HI,Hawaii,2023,11
+HI,Hawaii,2023,12
+HI,Hawaii,2024,1
+HI,Hawaii,2024,2
+HI,Hawaii,2024,3
+HI,Hawaii,2024,4
+HI,Hawaii,2024,5
+HI,Hawaii,2024,6
+HI,Hawaii,2024,7
+HI,Hawaii,2024,8
+HI,Hawaii,2024,9
+HI,Hawaii,2024,10
+HI,Hawaii,2024,11
+HI,Hawaii,2024,12
+HI,Hawaii,2025,1
+HI,Hawaii,2025,2
+HI,Hawaii,2025,3
+HI,Hawaii,2025,4
+HI,Hawaii,2025,5
+HI,Hawaii,2025,6
+HI,Hawaii,2025,7
+HI,Hawaii,2025,8
+ID,Idaho,2018,1
+ID,Idaho,2018,2
+ID,Idaho,2018,3
+ID,Idaho,2018,4
+ID,Idaho,2018,5
+ID,Idaho,2018,6
+ID,Idaho,2018,7
+ID,Idaho,2018,8
+ID,Idaho,2018,9
+ID,Idaho,2018,10
+ID,Idaho,2018,11
+ID,Idaho,2018,12
+ID,Idaho,2019,1
+ID,Idaho,2019,2
+ID,Idaho,2019,3
+ID,Idaho,2019,4
+ID,Idaho,2019,5
+ID,Idaho,2019,6
+ID,Idaho,2019,7
+ID,Idaho,2019,8
+ID,Idaho,2019,9
+ID,Idaho,2019,10
+ID,Idaho,2019,11
+ID,Idaho,2019,12
+ID,Idaho,2020,1
+ID,Idaho,2020,2
+ID,Idaho,2020,3
+ID,Idaho,2020,4
+ID,Idaho,2020,5
+ID,Idaho,2020,6
+ID,Idaho,2020,7
+ID,Idaho,2020,8
+ID,Idaho,2020,9
+ID,Idaho,2020,10
+ID,Idaho,2020,11
+ID,Idaho,2020,12
+ID,Idaho,2021,1
+ID,Idaho,2021,2
+ID,Idaho,2021,3
+ID,Idaho,2021,4
+ID,Idaho,2021,5
+ID,Idaho,2021,6
+ID,Idaho,2021,7
+ID,Idaho,2021,8
+ID,Idaho,2021,9
+ID,Idaho,2021,10
+ID,Idaho,2021,11
+ID,Idaho,2021,12
+ID,Idaho,2022,1
+ID,Idaho,2022,2
+ID,Idaho,2022,3
+ID,Idaho,2022,4
+ID,Idaho,2022,5
+ID,Idaho,2022,6
+ID,Idaho,2022,7
+ID,Idaho,2022,8
+ID,Idaho,2022,9
+ID,Idaho,2022,10
+ID,Idaho,2022,11
+ID,Idaho,2022,12
+ID,Idaho,2023,1
+ID,Idaho,2023,2
+ID,Idaho,2023,3
+ID,Idaho,2023,4
+ID,Idaho,2023,5
+ID,Idaho,2023,6
+ID,Idaho,2023,7
+ID,Idaho,2023,8
+ID,Idaho,2023,9
+ID,Idaho,2023,10
+ID,Idaho,2023,11
+ID,Idaho,2023,12
+ID,Idaho,2024,1
+ID,Idaho,2024,2
+ID,Idaho,2024,3
+ID,Idaho,2024,4
+ID,Idaho,2024,5
+ID,Idaho,2024,6
+ID,Idaho,2024,7
+ID,Idaho,2024,8
+ID,Idaho,2024,9
+ID,Idaho,2024,10
+ID,Idaho,2024,11
+ID,Idaho,2024,12
+ID,Idaho,2025,1
+ID,Idaho,2025,2
+ID,Idaho,2025,3
+ID,Idaho,2025,4
+ID,Idaho,2025,5
+ID,Idaho,2025,6
+ID,Idaho,2025,7
+ID,Idaho,2025,8
+IL,Illinois,2018,1
+IL,Illinois,2018,2
+IL,Illinois,2018,3
+IL,Illinois,2018,4
+IL,Illinois,2018,5
+IL,Illinois,2018,6
+IL,Illinois,2018,7
+IL,Illinois,2018,8
+IL,Illinois,2018,9
+IL,Illinois,2018,10
+IL,Illinois,2018,11
+IL,Illinois,2018,12
+IL,Illinois,2019,1
+IL,Illinois,2019,2
+IL,Illinois,2019,3
+IL,Illinois,2019,4
+IL,Illinois,2019,5
+IL,Illinois,2019,6
+IL,Illinois,2019,7
+IL,Illinois,2019,8
+IL,Illinois,2019,9
+IL,Illinois,2019,10
+IL,Illinois,2019,11
+IL,Illinois,2019,12
+IL,Illinois,2020,1
+IL,Illinois,2020,2
+IL,Illinois,2020,3
+IL,Illinois,2020,4
+IL,Illinois,2020,5
+IL,Illinois,2020,6
+IL,Illinois,2020,7
+IL,Illinois,2020,8
+IL,Illinois,2020,9
+IL,Illinois,2020,10
+IL,Illinois,2020,11
+IL,Illinois,2020,12
+IL,Illinois,2021,1
+IL,Illinois,2021,2
+IL,Illinois,2021,3
+IL,Illinois,2021,4
+IL,Illinois,2021,5
+IL,Illinois,2021,6
+IL,Illinois,2021,7
+IL,Illinois,2021,8
+IL,Illinois,2021,9
+IL,Illinois,2021,10
+IL,Illinois,2021,11
+IL,Illinois,2021,12
+IL,Illinois,2022,1
+IL,Illinois,2022,2
+IL,Illinois,2022,3
+IL,Illinois,2022,4
+IL,Illinois,2022,5
+IL,Illinois,2022,6
+IL,Illinois,2022,7
+IL,Illinois,2022,8
+IL,Illinois,2022,9
+IL,Illinois,2022,10
+IL,Illinois,2022,11
+IL,Illinois,2022,12
+IL,Illinois,2023,1
+IL,Illinois,2023,2
+IL,Illinois,2023,3
+IL,Illinois,2023,4
+IL,Illinois,2023,5
+IL,Illinois,2023,6
+IL,Illinois,2023,7
+IL,Illinois,2023,8
+IL,Illinois,2023,9
+IL,Illinois,2023,10
+IL,Illinois,2023,11
+IL,Illinois,2023,12
+IL,Illinois,2024,1
+IL,Illinois,2024,2
+IL,Illinois,2024,3
+IL,Illinois,2024,4
+IL,Illinois,2024,5
+IL,Illinois,2024,6
+IL,Illinois,2024,7
+IL,Illinois,2024,8
+IL,Illinois,2024,9
+IL,Illinois,2024,10
+IL,Illinois,2024,11
+IL,Illinois,2024,12
+IL,Illinois,2025,1
+IL,Illinois,2025,2
+IL,Illinois,2025,3
+IL,Illinois,2025,4
+IL,Illinois,2025,5
+IL,Illinois,2025,6
+IL,Illinois,2025,7
+IL,Illinois,2025,8
+IN,Indiana,2018,1
+IN,Indiana,2018,2
+IN,Indiana,2018,3
+IN,Indiana,2018,4
+IN,Indiana,2018,5
+IN,Indiana,2018,6
+IN,Indiana,2018,7
+IN,Indiana,2018,8
+IN,Indiana,2018,9
+IN,Indiana,2018,10
+IN,Indiana,2018,11
+IN,Indiana,2018,12
+IN,Indiana,2019,1
+IN,Indiana,2019,2
+IN,Indiana,2019,3
+IN,Indiana,2019,4
+IN,Indiana,2019,5
+IN,Indiana,2019,6
+IN,Indiana,2019,7
+IN,Indiana,2019,8
+IN,Indiana,2019,9
+IN,Indiana,2019,10
+IN,Indiana,2019,11
+IN,Indiana,2019,12
+IN,Indiana,2020,1
+IN,Indiana,2020,2
+IN,Indiana,2020,3
+IN,Indiana,2020,4
+IN,Indiana,2020,5
+IN,Indiana,2020,6
+IN,Indiana,2020,7
+IN,Indiana,2020,8
+IN,Indiana,2020,9
+IN,Indiana,2020,10
+IN,Indiana,2020,11
+IN,Indiana,2020,12
+IN,Indiana,2021,1
+IN,Indiana,2021,2
+IN,Indiana,2021,3
+IN,Indiana,2021,4
+IN,Indiana,2021,5
+IN,Indiana,2021,6
+IN,Indiana,2021,7
+IN,Indiana,2021,8
+IN,Indiana,2021,9
+IN,Indiana,2021,10
+IN,Indiana,2021,11
+IN,Indiana,2021,12
+IN,Indiana,2022,1
+IN,Indiana,2022,2
+IN,Indiana,2022,3
+IN,Indiana,2022,4
+IN,Indiana,2022,5
+IN,Indiana,2022,6
+IN,Indiana,2022,7
+IN,Indiana,2022,8
+IN,Indiana,2022,9
+IN,Indiana,2022,10
+IN,Indiana,2022,11
+IN,Indiana,2022,12
+IN,Indiana,2023,1
+IN,Indiana,2023,2
+IN,Indiana,2023,3
+IN,Indiana,2023,4
+IN,Indiana,2023,5
+IN,Indiana,2023,6
+IN,Indiana,2023,7
+IN,Indiana,2023,8
+IN,Indiana,2023,9
+IN,Indiana,2023,10
+IN,Indiana,2023,11
+IN,Indiana,2023,12
+IN,Indiana,2024,1
+IN,Indiana,2024,2
+IN,Indiana,2024,3
+IN,Indiana,2024,4
+IN,Indiana,2024,5
+IN,Indiana,2024,6
+IN,Indiana,2024,7
+IN,Indiana,2024,8
+IN,Indiana,2024,9
+IN,Indiana,2024,10
+IN,Indiana,2024,11
+IN,Indiana,2024,12
+IN,Indiana,2025,1
+IN,Indiana,2025,2
+IN,Indiana,2025,3
+IN,Indiana,2025,4
+IN,Indiana,2025,5
+IN,Indiana,2025,6
+IN,Indiana,2025,7
+IN,Indiana,2025,8
+IA,Iowa,2018,1
+IA,Iowa,2018,2
+IA,Iowa,2018,3
+IA,Iowa,2018,4
+IA,Iowa,2018,5
+IA,Iowa,2018,6
+IA,Iowa,2018,7
+IA,Iowa,2018,8
+IA,Iowa,2018,9
+IA,Iowa,2018,10
+IA,Iowa,2018,11
+IA,Iowa,2018,12
+IA,Iowa,2019,1
+IA,Iowa,2019,2
+IA,Iowa,2019,3
+IA,Iowa,2019,4
+IA,Iowa,2019,5
+IA,Iowa,2019,6
+IA,Iowa,2019,7
+IA,Iowa,2019,8
+IA,Iowa,2019,9
+IA,Iowa,2019,10
+IA,Iowa,2019,11
+IA,Iowa,2019,12
+IA,Iowa,2020,1
+IA,Iowa,2020,2
+IA,Iowa,2020,3
+IA,Iowa,2020,4
+IA,Iowa,2020,5
+IA,Iowa,2020,6
+IA,Iowa,2020,7
+IA,Iowa,2020,8
+IA,Iowa,2020,9
+IA,Iowa,2020,10
+IA,Iowa,2020,11
+IA,Iowa,2020,12
+IA,Iowa,2021,1
+IA,Iowa,2021,2
+IA,Iowa,2021,3
+IA,Iowa,2021,4
+IA,Iowa,2021,5
+IA,Iowa,2021,6
+IA,Iowa,2021,7
+IA,Iowa,2021,8
+IA,Iowa,2021,9
+IA,Iowa,2021,10
+IA,Iowa,2021,11
+IA,Iowa,2021,12
+IA,Iowa,2022,1
+IA,Iowa,2022,2
+IA,Iowa,2022,3
+IA,Iowa,2022,4
+IA,Iowa,2022,5
+IA,Iowa,2022,6
+IA,Iowa,2022,7
+IA,Iowa,2022,8
+IA,Iowa,2022,9
+IA,Iowa,2022,10
+IA,Iowa,2022,11
+IA,Iowa,2022,12
+IA,Iowa,2023,1
+IA,Iowa,2023,2
+IA,Iowa,2023,3
+IA,Iowa,2023,4
+IA,Iowa,2023,5
+IA,Iowa,2023,6
+IA,Iowa,2023,7
+IA,Iowa,2023,8
+IA,Iowa,2023,9
+IA,Iowa,2023,10
+IA,Iowa,2023,11
+IA,Iowa,2023,12
+IA,Iowa,2024,1
+IA,Iowa,2024,2
+IA,Iowa,2024,3
+IA,Iowa,2024,4
+IA,Iowa,2024,5
+IA,Iowa,2024,6
+IA,Iowa,2024,7
+IA,Iowa,2024,8
+IA,Iowa,2024,9
+IA,Iowa,2024,10
+IA,Iowa,2024,11
+IA,Iowa,2024,12
+IA,Iowa,2025,1
+IA,Iowa,2025,2
+IA,Iowa,2025,3
+IA,Iowa,2025,4
+IA,Iowa,2025,5
+IA,Iowa,2025,6
+IA,Iowa,2025,7
+IA,Iowa,2025,8
+KS,Kansas,2018,1
+KS,Kansas,2018,2
+KS,Kansas,2018,3
+KS,Kansas,2018,4
+KS,Kansas,2018,5
+KS,Kansas,2018,6
+KS,Kansas,2018,7
+KS,Kansas,2018,8
+KS,Kansas,2018,9
+KS,Kansas,2018,10
+KS,Kansas,2018,11
+KS,Kansas,2018,12
+KS,Kansas,2019,1
+KS,Kansas,2019,2
+KS,Kansas,2019,3
+KS,Kansas,2019,4
+KS,Kansas,2019,5
+KS,Kansas,2019,6
+KS,Kansas,2019,7
+KS,Kansas,2019,8
+KS,Kansas,2019,9
+KS,Kansas,2019,10
+KS,Kansas,2019,11
+KS,Kansas,2019,12
+KS,Kansas,2020,1
+KS,Kansas,2020,2
+KS,Kansas,2020,3
+KS,Kansas,2020,4
+KS,Kansas,2020,5
+KS,Kansas,2020,6
+KS,Kansas,2020,7
+KS,Kansas,2020,8
+KS,Kansas,2020,9
+KS,Kansas,2020,10
+KS,Kansas,2020,11
+KS,Kansas,2020,12
+KS,Kansas,2021,1
+KS,Kansas,2021,2
+KS,Kansas,2021,3
+KS,Kansas,2021,4
+KS,Kansas,2021,5
+KS,Kansas,2021,6
+KS,Kansas,2021,7
+KS,Kansas,2021,8
+KS,Kansas,2021,9
+KS,Kansas,2021,10
+KS,Kansas,2021,11
+KS,Kansas,2021,12
+KS,Kansas,2022,1
+KS,Kansas,2022,2
+KS,Kansas,2022,3
+KS,Kansas,2022,4
+KS,Kansas,2022,5
+KS,Kansas,2022,6
+KS,Kansas,2022,7
+KS,Kansas,2022,8
+KS,Kansas,2022,9
+KS,Kansas,2022,10
+KS,Kansas,2022,11
+KS,Kansas,2022,12
+KS,Kansas,2023,1
+KS,Kansas,2023,2
+KS,Kansas,2023,3
+KS,Kansas,2023,4
+KS,Kansas,2023,5
+KS,Kansas,2023,6
+KS,Kansas,2023,7
+KS,Kansas,2023,8
+KS,Kansas,2023,9
+KS,Kansas,2023,10
+KS,Kansas,2023,11
+KS,Kansas,2023,12
+KS,Kansas,2024,1
+KS,Kansas,2024,2
+KS,Kansas,2024,3
+KS,Kansas,2024,4
+KS,Kansas,2024,5
+KS,Kansas,2024,6
+KS,Kansas,2024,7
+KS,Kansas,2024,8
+KS,Kansas,2024,9
+KS,Kansas,2024,10
+KS,Kansas,2024,11
+KS,Kansas,2024,12
+KS,Kansas,2025,1
+KS,Kansas,2025,2
+KS,Kansas,2025,3
+KS,Kansas,2025,4
+KS,Kansas,2025,5
+KS,Kansas,2025,6
+KS,Kansas,2025,7
+KS,Kansas,2025,8
+KY,Kentucky,2018,1
+KY,Kentucky,2018,2
+KY,Kentucky,2018,3
+KY,Kentucky,2018,4
+KY,Kentucky,2018,5
+KY,Kentucky,2018,6
+KY,Kentucky,2018,7
+KY,Kentucky,2018,8
+KY,Kentucky,2018,9
+KY,Kentucky,2018,10
+KY,Kentucky,2018,11
+KY,Kentucky,2018,12
+KY,Kentucky,2019,1
+KY,Kentucky,2019,2
+KY,Kentucky,2019,3
+KY,Kentucky,2019,4
+KY,Kentucky,2019,5
+KY,Kentucky,2019,6
+KY,Kentucky,2019,7
+KY,Kentucky,2019,8
+KY,Kentucky,2019,9
+KY,Kentucky,2019,10
+KY,Kentucky,2019,11
+KY,Kentucky,2019,12
+KY,Kentucky,2020,1
+KY,Kentucky,2020,2
+KY,Kentucky,2020,3
+KY,Kentucky,2020,4
+KY,Kentucky,2020,5
+KY,Kentucky,2020,6
+KY,Kentucky,2020,7
+KY,Kentucky,2020,8
+KY,Kentucky,2020,9
+KY,Kentucky,2020,10
+KY,Kentucky,2020,11
+KY,Kentucky,2020,12
+KY,Kentucky,2021,1
+KY,Kentucky,2021,2
+KY,Kentucky,2021,3
+KY,Kentucky,2021,4
+KY,Kentucky,2021,5
+KY,Kentucky,2021,6
+KY,Kentucky,2021,7
+KY,Kentucky,2021,8
+KY,Kentucky,2021,9
+KY,Kentucky,2021,10
+KY,Kentucky,2021,11
+KY,Kentucky,2021,12
+KY,Kentucky,2022,1
+KY,Kentucky,2022,2
+KY,Kentucky,2022,3
+KY,Kentucky,2022,4
+KY,Kentucky,2022,5
+KY,Kentucky,2022,6
+KY,Kentucky,2022,7
+KY,Kentucky,2022,8
+KY,Kentucky,2022,9
+KY,Kentucky,2022,10
+KY,Kentucky,2022,11
+KY,Kentucky,2022,12
+KY,Kentucky,2023,1
+KY,Kentucky,2023,2
+KY,Kentucky,2023,3
+KY,Kentucky,2023,4
+KY,Kentucky,2023,5
+KY,Kentucky,2023,6
+KY,Kentucky,2023,7
+KY,Kentucky,2023,8
+KY,Kentucky,2023,9
+KY,Kentucky,2023,10
+KY,Kentucky,2023,11
+KY,Kentucky,2023,12
+KY,Kentucky,2024,1
+KY,Kentucky,2024,2
+KY,Kentucky,2024,3
+KY,Kentucky,2024,4
+KY,Kentucky,2024,5
+KY,Kentucky,2024,6
+KY,Kentucky,2024,7
+KY,Kentucky,2024,8
+KY,Kentucky,2024,9
+KY,Kentucky,2024,10
+KY,Kentucky,2024,11
+KY,Kentucky,2024,12
+KY,Kentucky,2025,1
+KY,Kentucky,2025,2
+KY,Kentucky,2025,3
+KY,Kentucky,2025,4
+KY,Kentucky,2025,5
+KY,Kentucky,2025,6
+KY,Kentucky,2025,7
+KY,Kentucky,2025,8
+LA,Louisiana,2018,1
+LA,Louisiana,2018,2
+LA,Louisiana,2018,3
+LA,Louisiana,2018,4
+LA,Louisiana,2018,5
+LA,Louisiana,2018,6
+LA,Louisiana,2018,7
+LA,Louisiana,2018,8
+LA,Louisiana,2018,9
+LA,Louisiana,2018,10
+LA,Louisiana,2018,11
+LA,Louisiana,2018,12
+LA,Louisiana,2019,1
+LA,Louisiana,2019,2
+LA,Louisiana,2019,3
+LA,Louisiana,2019,4
+LA,Louisiana,2019,5
+LA,Louisiana,2019,6
+LA,Louisiana,2019,7
+LA,Louisiana,2019,8
+LA,Louisiana,2019,9
+LA,Louisiana,2019,10
+LA,Louisiana,2019,11
+LA,Louisiana,2019,12
+LA,Louisiana,2020,1
+LA,Louisiana,2020,2
+LA,Louisiana,2020,3
+LA,Louisiana,2020,4
+LA,Louisiana,2020,5
+LA,Louisiana,2020,6
+LA,Louisiana,2020,7
+LA,Louisiana,2020,8
+LA,Louisiana,2020,9
+LA,Louisiana,2020,10
+LA,Louisiana,2020,11
+LA,Louisiana,2020,12
+LA,Louisiana,2021,1
+LA,Louisiana,2021,2
+LA,Louisiana,2021,3
+LA,Louisiana,2021,4
+LA,Louisiana,2021,5
+LA,Louisiana,2021,6
+LA,Louisiana,2021,7
+LA,Louisiana,2021,8
+LA,Louisiana,2021,9
+LA,Louisiana,2021,10
+LA,Louisiana,2021,11
+LA,Louisiana,2021,12
+LA,Louisiana,2022,1
+LA,Louisiana,2022,2
+LA,Louisiana,2022,3
+LA,Louisiana,2022,4
+LA,Louisiana,2022,5
+LA,Louisiana,2022,6
+LA,Louisiana,2022,7
+LA,Louisiana,2022,8
+LA,Louisiana,2022,9
+LA,Louisiana,2022,10
+LA,Louisiana,2022,11
+LA,Louisiana,2022,12
+LA,Louisiana,2023,1
+LA,Louisiana,2023,2
+LA,Louisiana,2023,3
+LA,Louisiana,2023,4
+LA,Louisiana,2023,5
+LA,Louisiana,2023,6
+LA,Louisiana,2023,7
+LA,Louisiana,2023,8
+LA,Louisiana,2023,9
+LA,Louisiana,2023,10
+LA,Louisiana,2023,11
+LA,Louisiana,2023,12
+LA,Louisiana,2024,1
+LA,Louisiana,2024,2
+LA,Louisiana,2024,3
+LA,Louisiana,2024,4
+LA,Louisiana,2024,5
+LA,Louisiana,2024,6
+LA,Louisiana,2024,7
+LA,Louisiana,2024,8
+LA,Louisiana,2024,9
+LA,Louisiana,2024,10
+LA,Louisiana,2024,11
+LA,Louisiana,2024,12
+LA,Louisiana,2025,1
+LA,Louisiana,2025,2
+LA,Louisiana,2025,3
+LA,Louisiana,2025,4
+LA,Louisiana,2025,5
+LA,Louisiana,2025,6
+LA,Louisiana,2025,7
+LA,Louisiana,2025,8
+ME,Maine,2018,1
+ME,Maine,2018,2
+ME,Maine,2018,3
+ME,Maine,2018,4
+ME,Maine,2018,5
+ME,Maine,2018,6
+ME,Maine,2018,7
+ME,Maine,2018,8
+ME,Maine,2018,9
+ME,Maine,2018,10
+ME,Maine,2018,11
+ME,Maine,2018,12
+ME,Maine,2019,1
+ME,Maine,2019,2
+ME,Maine,2019,3
+ME,Maine,2019,4
+ME,Maine,2019,5
+ME,Maine,2019,6
+ME,Maine,2019,7
+ME,Maine,2019,8
+ME,Maine,2019,9
+ME,Maine,2019,10
+ME,Maine,2019,11
+ME,Maine,2019,12
+ME,Maine,2020,1
+ME,Maine,2020,2
+ME,Maine,2020,3
+ME,Maine,2020,4
+ME,Maine,2020,5
+ME,Maine,2020,6
+ME,Maine,2020,7
+ME,Maine,2020,8
+ME,Maine,2020,9
+ME,Maine,2020,10
+ME,Maine,2020,11
+ME,Maine,2020,12
+ME,Maine,2021,1
+ME,Maine,2021,2
+ME,Maine,2021,3
+ME,Maine,2021,4
+ME,Maine,2021,5
+ME,Maine,2021,6
+ME,Maine,2021,7
+ME,Maine,2021,8
+ME,Maine,2021,9
+ME,Maine,2021,10
+ME,Maine,2021,11
+ME,Maine,2021,12
+ME,Maine,2022,1
+ME,Maine,2022,2
+ME,Maine,2022,3
+ME,Maine,2022,4
+ME,Maine,2022,5
+ME,Maine,2022,6
+ME,Maine,2022,7
+ME,Maine,2022,8
+ME,Maine,2022,9
+ME,Maine,2022,10
+ME,Maine,2022,11
+ME,Maine,2022,12
+ME,Maine,2023,1
+ME,Maine,2023,2
+ME,Maine,2023,3
+ME,Maine,2023,4
+ME,Maine,2023,5
+ME,Maine,2023,6
+ME,Maine,2023,7
+ME,Maine,2023,8
+ME,Maine,2023,9
+ME,Maine,2023,10
+ME,Maine,2023,11
+ME,Maine,2023,12
+ME,Maine,2024,1
+ME,Maine,2024,2
+ME,Maine,2024,3
+ME,Maine,2024,4
+ME,Maine,2024,5
+ME,Maine,2024,6
+ME,Maine,2024,7
+ME,Maine,2024,8
+ME,Maine,2024,9
+ME,Maine,2024,10
+ME,Maine,2024,11
+ME,Maine,2024,12
+ME,Maine,2025,1
+ME,Maine,2025,2
+ME,Maine,2025,3
+ME,Maine,2025,4
+ME,Maine,2025,5
+ME,Maine,2025,6
+ME,Maine,2025,7
+ME,Maine,2025,8
+MD,Maryland,2018,1
+MD,Maryland,2018,2
+MD,Maryland,2018,3
+MD,Maryland,2018,4
+MD,Maryland,2018,5
+MD,Maryland,2018,6
+MD,Maryland,2018,7
+MD,Maryland,2018,8
+MD,Maryland,2018,9
+MD,Maryland,2018,10
+MD,Maryland,2018,11
+MD,Maryland,2018,12
+MD,Maryland,2019,1
+MD,Maryland,2019,2
+MD,Maryland,2019,3
+MD,Maryland,2019,4
+MD,Maryland,2019,5
+MD,Maryland,2019,6
+MD,Maryland,2019,7
+MD,Maryland,2019,8
+MD,Maryland,2019,9
+MD,Maryland,2019,10
+MD,Maryland,2019,11
+MD,Maryland,2019,12
+MD,Maryland,2020,1
+MD,Maryland,2020,2
+MD,Maryland,2020,3
+MD,Maryland,2020,4
+MD,Maryland,2020,5
+MD,Maryland,2020,6
+MD,Maryland,2020,7
+MD,Maryland,2020,8
+MD,Maryland,2020,9
+MD,Maryland,2020,10
+MD,Maryland,2020,11
+MD,Maryland,2020,12
+MD,Maryland,2021,1
+MD,Maryland,2021,2
+MD,Maryland,2021,3
+MD,Maryland,2021,4
+MD,Maryland,2021,5
+MD,Maryland,2021,6
+MD,Maryland,2021,7
+MD,Maryland,2021,8
+MD,Maryland,2021,9
+MD,Maryland,2021,10
+MD,Maryland,2021,11
+MD,Maryland,2021,12
+MD,Maryland,2022,1
+MD,Maryland,2022,2
+MD,Maryland,2022,3
+MD,Maryland,2022,4
+MD,Maryland,2022,5
+MD,Maryland,2022,6
+MD,Maryland,2022,7
+MD,Maryland,2022,8
+MD,Maryland,2022,9
+MD,Maryland,2022,10
+MD,Maryland,2022,11
+MD,Maryland,2022,12
+MD,Maryland,2023,1
+MD,Maryland,2023,2
+MD,Maryland,2023,3
+MD,Maryland,2023,4
+MD,Maryland,2023,5
+MD,Maryland,2023,6
+MD,Maryland,2023,7
+MD,Maryland,2023,8
+MD,Maryland,2023,9
+MD,Maryland,2023,10
+MD,Maryland,2023,11
+MD,Maryland,2023,12
+MD,Maryland,2024,1
+MD,Maryland,2024,2
+MD,Maryland,2024,3
+MD,Maryland,2024,4
+MD,Maryland,2024,5
+MD,Maryland,2024,6
+MD,Maryland,2024,7
+MD,Maryland,2024,8
+MD,Maryland,2024,9
+MD,Maryland,2024,10
+MD,Maryland,2024,11
+MD,Maryland,2024,12
+MD,Maryland,2025,1
+MD,Maryland,2025,2
+MD,Maryland,2025,3
+MD,Maryland,2025,4
+MD,Maryland,2025,5
+MD,Maryland,2025,6
+MD,Maryland,2025,7
+MD,Maryland,2025,8
+MA,Massachusetts,2018,1
+MA,Massachusetts,2018,2
+MA,Massachusetts,2018,3
+MA,Massachusetts,2018,4
+MA,Massachusetts,2018,5
+MA,Massachusetts,2018,6
+MA,Massachusetts,2018,7
+MA,Massachusetts,2018,8
+MA,Massachusetts,2018,9
+MA,Massachusetts,2018,10
+MA,Massachusetts,2018,11
+MA,Massachusetts,2018,12
+MA,Massachusetts,2019,1
+MA,Massachusetts,2019,2
+MA,Massachusetts,2019,3
+MA,Massachusetts,2019,4
+MA,Massachusetts,2019,5
+MA,Massachusetts,2019,6
+MA,Massachusetts,2019,7
+MA,Massachusetts,2019,8
+MA,Massachusetts,2019,9
+MA,Massachusetts,2019,10
+MA,Massachusetts,2019,11
+MA,Massachusetts,2019,12
+MA,Massachusetts,2020,1
+MA,Massachusetts,2020,2
+MA,Massachusetts,2020,3
+MA,Massachusetts,2020,4
+MA,Massachusetts,2020,5
+MA,Massachusetts,2020,6
+MA,Massachusetts,2020,7
+MA,Massachusetts,2020,8
+MA,Massachusetts,2020,9
+MA,Massachusetts,2020,10
+MA,Massachusetts,2020,11
+MA,Massachusetts,2020,12
+MA,Massachusetts,2021,1
+MA,Massachusetts,2021,2
+MA,Massachusetts,2021,3
+MA,Massachusetts,2021,4
+MA,Massachusetts,2021,5
+MA,Massachusetts,2021,6
+MA,Massachusetts,2021,7
+MA,Massachusetts,2021,8
+MA,Massachusetts,2021,9
+MA,Massachusetts,2021,10
+MA,Massachusetts,2021,11
+MA,Massachusetts,2021,12
+MA,Massachusetts,2022,1
+MA,Massachusetts,2022,2
+MA,Massachusetts,2022,3
+MA,Massachusetts,2022,4
+MA,Massachusetts,2022,5
+MA,Massachusetts,2022,6
+MA,Massachusetts,2022,7
+MA,Massachusetts,2022,8
+MA,Massachusetts,2022,9
+MA,Massachusetts,2022,10
+MA,Massachusetts,2022,11
+MA,Massachusetts,2022,12
+MA,Massachusetts,2023,1
+MA,Massachusetts,2023,2
+MA,Massachusetts,2023,3
+MA,Massachusetts,2023,4
+MA,Massachusetts,2023,5
+MA,Massachusetts,2023,6
+MA,Massachusetts,2023,7
+MA,Massachusetts,2023,8
+MA,Massachusetts,2023,9
+MA,Massachusetts,2023,10
+MA,Massachusetts,2023,11
+MA,Massachusetts,2023,12
+MA,Massachusetts,2024,1
+MA,Massachusetts,2024,2
+MA,Massachusetts,2024,3
+MA,Massachusetts,2024,4
+MA,Massachusetts,2024,5
+MA,Massachusetts,2024,6
+MA,Massachusetts,2024,7
+MA,Massachusetts,2024,8
+MA,Massachusetts,2024,9
+MA,Massachusetts,2024,10
+MA,Massachusetts,2024,11
+MA,Massachusetts,2024,12
+MA,Massachusetts,2025,1
+MA,Massachusetts,2025,2
+MA,Massachusetts,2025,3
+MA,Massachusetts,2025,4
+MA,Massachusetts,2025,5
+MA,Massachusetts,2025,6
+MA,Massachusetts,2025,7
+MA,Massachusetts,2025,8
+MI,Michigan,2018,1
+MI,Michigan,2018,2
+MI,Michigan,2018,3
+MI,Michigan,2018,4
+MI,Michigan,2018,5
+MI,Michigan,2018,6
+MI,Michigan,2018,7
+MI,Michigan,2018,8
+MI,Michigan,2018,9
+MI,Michigan,2018,10
+MI,Michigan,2018,11
+MI,Michigan,2018,12
+MI,Michigan,2019,1
+MI,Michigan,2019,2
+MI,Michigan,2019,3
+MI,Michigan,2019,4
+MI,Michigan,2019,5
+MI,Michigan,2019,6
+MI,Michigan,2019,7
+MI,Michigan,2019,8
+MI,Michigan,2019,9
+MI,Michigan,2019,10
+MI,Michigan,2019,11
+MI,Michigan,2019,12
+MI,Michigan,2020,1
+MI,Michigan,2020,2
+MI,Michigan,2020,3
+MI,Michigan,2020,4
+MI,Michigan,2020,5
+MI,Michigan,2020,6
+MI,Michigan,2020,7
+MI,Michigan,2020,8
+MI,Michigan,2020,9
+MI,Michigan,2020,10
+MI,Michigan,2020,11
+MI,Michigan,2020,12
+MI,Michigan,2021,1
+MI,Michigan,2021,2
+MI,Michigan,2021,3
+MI,Michigan,2021,4
+MI,Michigan,2021,5
+MI,Michigan,2021,6
+MI,Michigan,2021,7
+MI,Michigan,2021,8
+MI,Michigan,2021,9
+MI,Michigan,2021,10
+MI,Michigan,2021,11
+MI,Michigan,2021,12
+MI,Michigan,2022,1
+MI,Michigan,2022,2
+MI,Michigan,2022,3
+MI,Michigan,2022,4
+MI,Michigan,2022,5
+MI,Michigan,2022,6
+MI,Michigan,2022,7
+MI,Michigan,2022,8
+MI,Michigan,2022,9
+MI,Michigan,2022,10
+MI,Michigan,2022,11
+MI,Michigan,2022,12
+MI,Michigan,2023,1
+MI,Michigan,2023,2
+MI,Michigan,2023,3
+MI,Michigan,2023,4
+MI,Michigan,2023,5
+MI,Michigan,2023,6
+MI,Michigan,2023,7
+MI,Michigan,2023,8
+MI,Michigan,2023,9
+MI,Michigan,2023,10
+MI,Michigan,2023,11
+MI,Michigan,2023,12
+MI,Michigan,2024,1
+MI,Michigan,2024,2
+MI,Michigan,2024,3
+MI,Michigan,2024,4
+MI,Michigan,2024,5
+MI,Michigan,2024,6
+MI,Michigan,2024,7
+MI,Michigan,2024,8
+MI,Michigan,2024,9
+MI,Michigan,2024,10
+MI,Michigan,2024,11
+MI,Michigan,2024,12
+MI,Michigan,2025,1
+MI,Michigan,2025,2
+MI,Michigan,2025,3
+MI,Michigan,2025,4
+MI,Michigan,2025,5
+MI,Michigan,2025,6
+MI,Michigan,2025,7
+MI,Michigan,2025,8
+MN,Minnesota,2018,1
+MN,Minnesota,2018,2
+MN,Minnesota,2018,3
+MN,Minnesota,2018,4
+MN,Minnesota,2018,5
+MN,Minnesota,2018,6
+MN,Minnesota,2018,7
+MN,Minnesota,2018,8
+MN,Minnesota,2018,9
+MN,Minnesota,2018,10
+MN,Minnesota,2018,11
+MN,Minnesota,2018,12
+MN,Minnesota,2019,1
+MN,Minnesota,2019,2
+MN,Minnesota,2019,3
+MN,Minnesota,2019,4
+MN,Minnesota,2019,5
+MN,Minnesota,2019,6
+MN,Minnesota,2019,7
+MN,Minnesota,2019,8
+MN,Minnesota,2019,9
+MN,Minnesota,2019,10
+MN,Minnesota,2019,11
+MN,Minnesota,2019,12
+MN,Minnesota,2020,1
+MN,Minnesota,2020,2
+MN,Minnesota,2020,3
+MN,Minnesota,2020,4
+MN,Minnesota,2020,5
+MN,Minnesota,2020,6
+MN,Minnesota,2020,7
+MN,Minnesota,2020,8
+MN,Minnesota,2020,9
+MN,Minnesota,2020,10
+MN,Minnesota,2020,11
+MN,Minnesota,2020,12
+MN,Minnesota,2021,1
+MN,Minnesota,2021,2
+MN,Minnesota,2021,3
+MN,Minnesota,2021,4
+MN,Minnesota,2021,5
+MN,Minnesota,2021,6
+MN,Minnesota,2021,7
+MN,Minnesota,2021,8
+MN,Minnesota,2021,9
+MN,Minnesota,2021,10
+MN,Minnesota,2021,11
+MN,Minnesota,2021,12
+MN,Minnesota,2022,1
+MN,Minnesota,2022,2
+MN,Minnesota,2022,3
+MN,Minnesota,2022,4
+MN,Minnesota,2022,5
+MN,Minnesota,2022,6
+MN,Minnesota,2022,7
+MN,Minnesota,2022,8
+MN,Minnesota,2022,9
+MN,Minnesota,2022,10
+MN,Minnesota,2022,11
+MN,Minnesota,2022,12
+MN,Minnesota,2023,1
+MN,Minnesota,2023,2
+MN,Minnesota,2023,3
+MN,Minnesota,2023,4
+MN,Minnesota,2023,5
+MN,Minnesota,2023,6
+MN,Minnesota,2023,7
+MN,Minnesota,2023,8
+MN,Minnesota,2023,9
+MN,Minnesota,2023,10
+MN,Minnesota,2023,11
+MN,Minnesota,2023,12
+MN,Minnesota,2024,1
+MN,Minnesota,2024,2
+MN,Minnesota,2024,3
+MN,Minnesota,2024,4
+MN,Minnesota,2024,5
+MN,Minnesota,2024,6
+MN,Minnesota,2024,7
+MN,Minnesota,2024,8
+MN,Minnesota,2024,9
+MN,Minnesota,2024,10
+MN,Minnesota,2024,11
+MN,Minnesota,2024,12
+MN,Minnesota,2025,1
+MN,Minnesota,2025,2
+MN,Minnesota,2025,3
+MN,Minnesota,2025,4
+MN,Minnesota,2025,5
+MN,Minnesota,2025,6
+MN,Minnesota,2025,7
+MN,Minnesota,2025,8
+MS,Mississippi,2018,1
+MS,Mississippi,2018,2
+MS,Mississippi,2018,3
+MS,Mississippi,2018,4
+MS,Mississippi,2018,5
+MS,Mississippi,2018,6
+MS,Mississippi,2018,7
+MS,Mississippi,2018,8
+MS,Mississippi,2018,9
+MS,Mississippi,2018,10
+MS,Mississippi,2018,11
+MS,Mississippi,2018,12
+MS,Mississippi,2019,1
+MS,Mississippi,2019,2
+MS,Mississippi,2019,3
+MS,Mississippi,2019,4
+MS,Mississippi,2019,5
+MS,Mississippi,2019,6
+MS,Mississippi,2019,7
+MS,Mississippi,2019,8
+MS,Mississippi,2019,9
+MS,Mississippi,2019,10
+MS,Mississippi,2019,11
+MS,Mississippi,2019,12
+MS,Mississippi,2020,1
+MS,Mississippi,2020,2
+MS,Mississippi,2020,3
+MS,Mississippi,2020,4
+MS,Mississippi,2020,5
+MS,Mississippi,2020,6
+MS,Mississippi,2020,7
+MS,Mississippi,2020,8
+MS,Mississippi,2020,9
+MS,Mississippi,2020,10
+MS,Mississippi,2020,11
+MS,Mississippi,2020,12
+MS,Mississippi,2021,1
+MS,Mississippi,2021,2
+MS,Mississippi,2021,3
+MS,Mississippi,2021,4
+MS,Mississippi,2021,5
+MS,Mississippi,2021,6
+MS,Mississippi,2021,7
+MS,Mississippi,2021,8
+MS,Mississippi,2021,9
+MS,Mississippi,2021,10
+MS,Mississippi,2021,11
+MS,Mississippi,2021,12
+MS,Mississippi,2022,1
+MS,Mississippi,2022,2
+MS,Mississippi,2022,3
+MS,Mississippi,2022,4
+MS,Mississippi,2022,5
+MS,Mississippi,2022,6
+MS,Mississippi,2022,7
+MS,Mississippi,2022,8
+MS,Mississippi,2022,9
+MS,Mississippi,2022,10
+MS,Mississippi,2022,11
+MS,Mississippi,2022,12
+MS,Mississippi,2023,1
+MS,Mississippi,2023,2
+MS,Mississippi,2023,3
+MS,Mississippi,2023,4
+MS,Mississippi,2023,5
+MS,Mississippi,2023,6
+MS,Mississippi,2023,7
+MS,Mississippi,2023,8
+MS,Mississippi,2023,9
+MS,Mississippi,2023,10
+MS,Mississippi,2023,11
+MS,Mississippi,2023,12
+MS,Mississippi,2024,1
+MS,Mississippi,2024,2
+MS,Mississippi,2024,3
+MS,Mississippi,2024,4
+MS,Mississippi,2024,5
+MS,Mississippi,2024,6
+MS,Mississippi,2024,7
+MS,Mississippi,2024,8
+MS,Mississippi,2024,9
+MS,Mississippi,2024,10
+MS,Mississippi,2024,11
+MS,Mississippi,2024,12
+MS,Mississippi,2025,1
+MS,Mississippi,2025,2
+MS,Mississippi,2025,3
+MS,Mississippi,2025,4
+MS,Mississippi,2025,5
+MS,Mississippi,2025,6
+MS,Mississippi,2025,7
+MS,Mississippi,2025,8
+MO,Missouri,2018,1
+MO,Missouri,2018,2
+MO,Missouri,2018,3
+MO,Missouri,2018,4
+MO,Missouri,2018,5
+MO,Missouri,2018,6
+MO,Missouri,2018,7
+MO,Missouri,2018,8
+MO,Missouri,2018,9
+MO,Missouri,2018,10
+MO,Missouri,2018,11
+MO,Missouri,2018,12
+MO,Missouri,2019,1
+MO,Missouri,2019,2
+MO,Missouri,2019,3
+MO,Missouri,2019,4
+MO,Missouri,2019,5
+MO,Missouri,2019,6
+MO,Missouri,2019,7
+MO,Missouri,2019,8
+MO,Missouri,2019,9
+MO,Missouri,2019,10
+MO,Missouri,2019,11
+MO,Missouri,2019,12
+MO,Missouri,2020,1
+MO,Missouri,2020,2
+MO,Missouri,2020,3
+MO,Missouri,2020,4
+MO,Missouri,2020,5
+MO,Missouri,2020,6
+MO,Missouri,2020,7
+MO,Missouri,2020,8
+MO,Missouri,2020,9
+MO,Missouri,2020,10
+MO,Missouri,2020,11
+MO,Missouri,2020,12
+MO,Missouri,2021,1
+MO,Missouri,2021,2
+MO,Missouri,2021,3
+MO,Missouri,2021,4
+MO,Missouri,2021,5
+MO,Missouri,2021,6
+MO,Missouri,2021,7
+MO,Missouri,2021,8
+MO,Missouri,2021,9
+MO,Missouri,2021,10
+MO,Missouri,2021,11
+MO,Missouri,2021,12
+MO,Missouri,2022,1
+MO,Missouri,2022,2
+MO,Missouri,2022,3
+MO,Missouri,2022,4
+MO,Missouri,2022,5
+MO,Missouri,2022,6
+MO,Missouri,2022,7
+MO,Missouri,2022,8
+MO,Missouri,2022,9
+MO,Missouri,2022,10
+MO,Missouri,2022,11
+MO,Missouri,2022,12
+MO,Missouri,2023,1
+MO,Missouri,2023,2
+MO,Missouri,2023,3
+MO,Missouri,2023,4
+MO,Missouri,2023,5
+MO,Missouri,2023,6
+MO,Missouri,2023,7
+MO,Missouri,2023,8
+MO,Missouri,2023,9
+MO,Missouri,2023,10
+MO,Missouri,2023,11
+MO,Missouri,2023,12
+MO,Missouri,2024,1
+MO,Missouri,2024,2
+MO,Missouri,2024,3
+MO,Missouri,2024,4
+MO,Missouri,2024,5
+MO,Missouri,2024,6
+MO,Missouri,2024,7
+MO,Missouri,2024,8
+MO,Missouri,2024,9
+MO,Missouri,2024,10
+MO,Missouri,2024,11
+MO,Missouri,2024,12
+MO,Missouri,2025,1
+MO,Missouri,2025,2
+MO,Missouri,2025,3
+MO,Missouri,2025,4
+MO,Missouri,2025,5
+MO,Missouri,2025,6
+MO,Missouri,2025,7
+MO,Missouri,2025,8
+MT,Montana,2018,1
+MT,Montana,2018,2
+MT,Montana,2018,3
+MT,Montana,2018,4
+MT,Montana,2018,5
+MT,Montana,2018,6
+MT,Montana,2018,7
+MT,Montana,2018,8
+MT,Montana,2018,9
+MT,Montana,2018,10
+MT,Montana,2018,11
+MT,Montana,2018,12
+MT,Montana,2019,1
+MT,Montana,2019,2
+MT,Montana,2019,3
+MT,Montana,2019,4
+MT,Montana,2019,5
+MT,Montana,2019,6
+MT,Montana,2019,7
+MT,Montana,2019,8
+MT,Montana,2019,9
+MT,Montana,2019,10
+MT,Montana,2019,11
+MT,Montana,2019,12
+MT,Montana,2020,1
+MT,Montana,2020,2
+MT,Montana,2020,3
+MT,Montana,2020,4
+MT,Montana,2020,5
+MT,Montana,2020,6
+MT,Montana,2020,7
+MT,Montana,2020,8
+MT,Montana,2020,9
+MT,Montana,2020,10
+MT,Montana,2020,11
+MT,Montana,2020,12
+MT,Montana,2021,1
+MT,Montana,2021,2
+MT,Montana,2021,3
+MT,Montana,2021,4
+MT,Montana,2021,5
+MT,Montana,2021,6
+MT,Montana,2021,7
+MT,Montana,2021,8
+MT,Montana,2021,9
+MT,Montana,2021,10
+MT,Montana,2021,11
+MT,Montana,2021,12
+MT,Montana,2022,1
+MT,Montana,2022,2
+MT,Montana,2022,3
+MT,Montana,2022,4
+MT,Montana,2022,5
+MT,Montana,2022,6
+MT,Montana,2022,7
+MT,Montana,2022,8
+MT,Montana,2022,9
+MT,Montana,2022,10
+MT,Montana,2022,11
+MT,Montana,2022,12
+MT,Montana,2023,1
+MT,Montana,2023,2
+MT,Montana,2023,3
+MT,Montana,2023,4
+MT,Montana,2023,5
+MT,Montana,2023,6
+MT,Montana,2023,7
+MT,Montana,2023,8
+MT,Montana,2023,9
+MT,Montana,2023,10
+MT,Montana,2023,11
+MT,Montana,2023,12
+MT,Montana,2024,1
+MT,Montana,2024,2
+MT,Montana,2024,3
+MT,Montana,2024,4
+MT,Montana,2024,5
+MT,Montana,2024,6
+MT,Montana,2024,7
+MT,Montana,2024,8
+MT,Montana,2024,9
+MT,Montana,2024,10
+MT,Montana,2024,11
+MT,Montana,2024,12
+MT,Montana,2025,1
+MT,Montana,2025,2
+MT,Montana,2025,3
+MT,Montana,2025,4
+MT,Montana,2025,5
+MT,Montana,2025,6
+MT,Montana,2025,7
+MT,Montana,2025,8
+NE,Nebraska,2018,1
+NE,Nebraska,2018,2
+NE,Nebraska,2018,3
+NE,Nebraska,2018,4
+NE,Nebraska,2018,5
+NE,Nebraska,2018,6
+NE,Nebraska,2018,7
+NE,Nebraska,2018,8
+NE,Nebraska,2018,9
+NE,Nebraska,2018,10
+NE,Nebraska,2018,11
+NE,Nebraska,2018,12
+NE,Nebraska,2019,1
+NE,Nebraska,2019,2
+NE,Nebraska,2019,3
+NE,Nebraska,2019,4
+NE,Nebraska,2019,5
+NE,Nebraska,2019,6
+NE,Nebraska,2019,7
+NE,Nebraska,2019,8
+NE,Nebraska,2019,9
+NE,Nebraska,2019,10
+NE,Nebraska,2019,11
+NE,Nebraska,2019,12
+NE,Nebraska,2020,1
+NE,Nebraska,2020,2
+NE,Nebraska,2020,3
+NE,Nebraska,2020,4
+NE,Nebraska,2020,5
+NE,Nebraska,2020,6
+NE,Nebraska,2020,7
+NE,Nebraska,2020,8
+NE,Nebraska,2020,9
+NE,Nebraska,2020,10
+NE,Nebraska,2020,11
+NE,Nebraska,2020,12
+NE,Nebraska,2021,1
+NE,Nebraska,2021,2
+NE,Nebraska,2021,3
+NE,Nebraska,2021,4
+NE,Nebraska,2021,5
+NE,Nebraska,2021,6
+NE,Nebraska,2021,7
+NE,Nebraska,2021,8
+NE,Nebraska,2021,9
+NE,Nebraska,2021,10
+NE,Nebraska,2021,11
+NE,Nebraska,2021,12
+NE,Nebraska,2022,1
+NE,Nebraska,2022,2
+NE,Nebraska,2022,3
+NE,Nebraska,2022,4
+NE,Nebraska,2022,5
+NE,Nebraska,2022,6
+NE,Nebraska,2022,7
+NE,Nebraska,2022,8
+NE,Nebraska,2022,9
+NE,Nebraska,2022,10
+NE,Nebraska,2022,11
+NE,Nebraska,2022,12
+NE,Nebraska,2023,1
+NE,Nebraska,2023,2
+NE,Nebraska,2023,3
+NE,Nebraska,2023,4
+NE,Nebraska,2023,5
+NE,Nebraska,2023,6
+NE,Nebraska,2023,7
+NE,Nebraska,2023,8
+NE,Nebraska,2023,9
+NE,Nebraska,2023,10
+NE,Nebraska,2023,11
+NE,Nebraska,2023,12
+NE,Nebraska,2024,1
+NE,Nebraska,2024,2
+NE,Nebraska,2024,3
+NE,Nebraska,2024,4
+NE,Nebraska,2024,5
+NE,Nebraska,2024,6
+NE,Nebraska,2024,7
+NE,Nebraska,2024,8
+NE,Nebraska,2024,9
+NE,Nebraska,2024,10
+NE,Nebraska,2024,11
+NE,Nebraska,2024,12
+NE,Nebraska,2025,1
+NE,Nebraska,2025,2
+NE,Nebraska,2025,3
+NE,Nebraska,2025,4
+NE,Nebraska,2025,5
+NE,Nebraska,2025,6
+NE,Nebraska,2025,7
+NE,Nebraska,2025,8
+NV,Nevada,2018,1
+NV,Nevada,2018,2
+NV,Nevada,2018,3
+NV,Nevada,2018,4
+NV,Nevada,2018,5
+NV,Nevada,2018,6
+NV,Nevada,2018,7
+NV,Nevada,2018,8
+NV,Nevada,2018,9
+NV,Nevada,2018,10
+NV,Nevada,2018,11
+NV,Nevada,2018,12
+NV,Nevada,2019,1
+NV,Nevada,2019,2
+NV,Nevada,2019,3
+NV,Nevada,2019,4
+NV,Nevada,2019,5
+NV,Nevada,2019,6
+NV,Nevada,2019,7
+NV,Nevada,2019,8
+NV,Nevada,2019,9
+NV,Nevada,2019,10
+NV,Nevada,2019,11
+NV,Nevada,2019,12
+NV,Nevada,2020,1
+NV,Nevada,2020,2
+NV,Nevada,2020,3
+NV,Nevada,2020,4
+NV,Nevada,2020,5
+NV,Nevada,2020,6
+NV,Nevada,2020,7
+NV,Nevada,2020,8
+NV,Nevada,2020,9
+NV,Nevada,2020,10
+NV,Nevada,2020,11
+NV,Nevada,2020,12
+NV,Nevada,2021,1
+NV,Nevada,2021,2
+NV,Nevada,2021,3
+NV,Nevada,2021,4
+NV,Nevada,2021,5
+NV,Nevada,2021,6
+NV,Nevada,2021,7
+NV,Nevada,2021,8
+NV,Nevada,2021,9
+NV,Nevada,2021,10
+NV,Nevada,2021,11
+NV,Nevada,2021,12
+NV,Nevada,2022,1
+NV,Nevada,2022,2
+NV,Nevada,2022,3
+NV,Nevada,2022,4
+NV,Nevada,2022,5
+NV,Nevada,2022,6
+NV,Nevada,2022,7
+NV,Nevada,2022,8
+NV,Nevada,2022,9
+NV,Nevada,2022,10
+NV,Nevada,2022,11
+NV,Nevada,2022,12
+NV,Nevada,2023,1
+NV,Nevada,2023,2
+NV,Nevada,2023,3
+NV,Nevada,2023,4
+NV,Nevada,2023,5
+NV,Nevada,2023,6
+NV,Nevada,2023,7
+NV,Nevada,2023,8
+NV,Nevada,2023,9
+NV,Nevada,2023,10
+NV,Nevada,2023,11
+NV,Nevada,2023,12
+NV,Nevada,2024,1
+NV,Nevada,2024,2
+NV,Nevada,2024,3
+NV,Nevada,2024,4
+NV,Nevada,2024,5
+NV,Nevada,2024,6
+NV,Nevada,2024,7
+NV,Nevada,2024,8
+NV,Nevada,2024,9
+NV,Nevada,2024,10
+NV,Nevada,2024,11
+NV,Nevada,2024,12
+NV,Nevada,2025,1
+NV,Nevada,2025,2
+NV,Nevada,2025,3
+NV,Nevada,2025,4
+NV,Nevada,2025,5
+NV,Nevada,2025,6
+NV,Nevada,2025,7
+NV,Nevada,2025,8
+NH,New Hampshire,2018,1
+NH,New Hampshire,2018,2
+NH,New Hampshire,2018,3
+NH,New Hampshire,2018,4
+NH,New Hampshire,2018,5
+NH,New Hampshire,2018,6
+NH,New Hampshire,2018,7
+NH,New Hampshire,2018,8
+NH,New Hampshire,2018,9
+NH,New Hampshire,2018,10
+NH,New Hampshire,2018,11
+NH,New Hampshire,2018,12
+NH,New Hampshire,2019,1
+NH,New Hampshire,2019,2
+NH,New Hampshire,2019,3
+NH,New Hampshire,2019,4
+NH,New Hampshire,2019,5
+NH,New Hampshire,2019,6
+NH,New Hampshire,2019,7
+NH,New Hampshire,2019,8
+NH,New Hampshire,2019,9
+NH,New Hampshire,2019,10
+NH,New Hampshire,2019,11
+NH,New Hampshire,2019,12
+NH,New Hampshire,2020,1
+NH,New Hampshire,2020,2
+NH,New Hampshire,2020,3
+NH,New Hampshire,2020,4
+NH,New Hampshire,2020,5
+NH,New Hampshire,2020,6
+NH,New Hampshire,2020,7
+NH,New Hampshire,2020,8
+NH,New Hampshire,2020,9
+NH,New Hampshire,2020,10
+NH,New Hampshire,2020,11
+NH,New Hampshire,2020,12
+NH,New Hampshire,2021,1
+NH,New Hampshire,2021,2
+NH,New Hampshire,2021,3
+NH,New Hampshire,2021,4
+NH,New Hampshire,2021,5
+NH,New Hampshire,2021,6
+NH,New Hampshire,2021,7
+NH,New Hampshire,2021,8
+NH,New Hampshire,2021,9
+NH,New Hampshire,2021,10
+NH,New Hampshire,2021,11
+NH,New Hampshire,2021,12
+NH,New Hampshire,2022,1
+NH,New Hampshire,2022,2
+NH,New Hampshire,2022,3
+NH,New Hampshire,2022,4
+NH,New Hampshire,2022,5
+NH,New Hampshire,2022,6
+NH,New Hampshire,2022,7
+NH,New Hampshire,2022,8
+NH,New Hampshire,2022,9
+NH,New Hampshire,2022,10
+NH,New Hampshire,2022,11
+NH,New Hampshire,2022,12
+NH,New Hampshire,2023,1
+NH,New Hampshire,2023,2
+NH,New Hampshire,2023,3
+NH,New Hampshire,2023,4
+NH,New Hampshire,2023,5
+NH,New Hampshire,2023,6
+NH,New Hampshire,2023,7
+NH,New Hampshire,2023,8
+NH,New Hampshire,2023,9
+NH,New Hampshire,2023,10
+NH,New Hampshire,2023,11
+NH,New Hampshire,2023,12
+NH,New Hampshire,2024,1
+NH,New Hampshire,2024,2
+NH,New Hampshire,2024,3
+NH,New Hampshire,2024,4
+NH,New Hampshire,2024,5
+NH,New Hampshire,2024,6
+NH,New Hampshire,2024,7
+NH,New Hampshire,2024,8
+NH,New Hampshire,2024,9
+NH,New Hampshire,2024,10
+NH,New Hampshire,2024,11
+NH,New Hampshire,2024,12
+NH,New Hampshire,2025,1
+NH,New Hampshire,2025,2
+NH,New Hampshire,2025,3
+NH,New Hampshire,2025,4
+NH,New Hampshire,2025,5
+NH,New Hampshire,2025,6
+NH,New Hampshire,2025,7
+NH,New Hampshire,2025,8
+NJ,New Jersey,2018,1
+NJ,New Jersey,2018,2
+NJ,New Jersey,2018,3
+NJ,New Jersey,2018,4
+NJ,New Jersey,2018,5
+NJ,New Jersey,2018,6
+NJ,New Jersey,2018,7
+NJ,New Jersey,2018,8
+NJ,New Jersey,2018,9
+NJ,New Jersey,2018,10
+NJ,New Jersey,2018,11
+NJ,New Jersey,2018,12
+NJ,New Jersey,2019,1
+NJ,New Jersey,2019,2
+NJ,New Jersey,2019,3
+NJ,New Jersey,2019,4
+NJ,New Jersey,2019,5
+NJ,New Jersey,2019,6
+NJ,New Jersey,2019,7
+NJ,New Jersey,2019,8
+NJ,New Jersey,2019,9
+NJ,New Jersey,2019,10
+NJ,New Jersey,2019,11
+NJ,New Jersey,2019,12
+NJ,New Jersey,2020,1
+NJ,New Jersey,2020,2
+NJ,New Jersey,2020,3
+NJ,New Jersey,2020,4
+NJ,New Jersey,2020,5
+NJ,New Jersey,2020,6
+NJ,New Jersey,2020,7
+NJ,New Jersey,2020,8
+NJ,New Jersey,2020,9
+NJ,New Jersey,2020,10
+NJ,New Jersey,2020,11
+NJ,New Jersey,2020,12
+NJ,New Jersey,2021,1
+NJ,New Jersey,2021,2
+NJ,New Jersey,2021,3
+NJ,New Jersey,2021,4
+NJ,New Jersey,2021,5
+NJ,New Jersey,2021,6
+NJ,New Jersey,2021,7
+NJ,New Jersey,2021,8
+NJ,New Jersey,2021,9
+NJ,New Jersey,2021,10
+NJ,New Jersey,2021,11
+NJ,New Jersey,2021,12
+NJ,New Jersey,2022,1
+NJ,New Jersey,2022,2
+NJ,New Jersey,2022,3
+NJ,New Jersey,2022,4
+NJ,New Jersey,2022,5
+NJ,New Jersey,2022,6
+NJ,New Jersey,2022,7
+NJ,New Jersey,2022,8
+NJ,New Jersey,2022,9
+NJ,New Jersey,2022,10
+NJ,New Jersey,2022,11
+NJ,New Jersey,2022,12
+NJ,New Jersey,2023,1
+NJ,New Jersey,2023,2
+NJ,New Jersey,2023,3
+NJ,New Jersey,2023,4
+NJ,New Jersey,2023,5
+NJ,New Jersey,2023,6
+NJ,New Jersey,2023,7
+NJ,New Jersey,2023,8
+NJ,New Jersey,2023,9
+NJ,New Jersey,2023,10
+NJ,New Jersey,2023,11
+NJ,New Jersey,2023,12
+NJ,New Jersey,2024,1
+NJ,New Jersey,2024,2
+NJ,New Jersey,2024,3
+NJ,New Jersey,2024,4
+NJ,New Jersey,2024,5
+NJ,New Jersey,2024,6
+NJ,New Jersey,2024,7
+NJ,New Jersey,2024,8
+NJ,New Jersey,2024,9
+NJ,New Jersey,2024,10
+NJ,New Jersey,2024,11
+NJ,New Jersey,2024,12
+NJ,New Jersey,2025,1
+NJ,New Jersey,2025,2
+NJ,New Jersey,2025,3
+NJ,New Jersey,2025,4
+NJ,New Jersey,2025,5
+NJ,New Jersey,2025,6
+NJ,New Jersey,2025,7
+NJ,New Jersey,2025,8
+NM,New Mexico,2018,1
+NM,New Mexico,2018,2
+NM,New Mexico,2018,3
+NM,New Mexico,2018,4
+NM,New Mexico,2018,5
+NM,New Mexico,2018,6
+NM,New Mexico,2018,7
+NM,New Mexico,2018,8
+NM,New Mexico,2018,9
+NM,New Mexico,2018,10
+NM,New Mexico,2018,11
+NM,New Mexico,2018,12
+NM,New Mexico,2019,1
+NM,New Mexico,2019,2
+NM,New Mexico,2019,3
+NM,New Mexico,2019,4
+NM,New Mexico,2019,5
+NM,New Mexico,2019,6
+NM,New Mexico,2019,7
+NM,New Mexico,2019,8
+NM,New Mexico,2019,9
+NM,New Mexico,2019,10
+NM,New Mexico,2019,11
+NM,New Mexico,2019,12
+NM,New Mexico,2020,1
+NM,New Mexico,2020,2
+NM,New Mexico,2020,3
+NM,New Mexico,2020,4
+NM,New Mexico,2020,5
+NM,New Mexico,2020,6
+NM,New Mexico,2020,7
+NM,New Mexico,2020,8
+NM,New Mexico,2020,9
+NM,New Mexico,2020,10
+NM,New Mexico,2020,11
+NM,New Mexico,2020,12
+NM,New Mexico,2021,1
+NM,New Mexico,2021,2
+NM,New Mexico,2021,3
+NM,New Mexico,2021,4
+NM,New Mexico,2021,5
+NM,New Mexico,2021,6
+NM,New Mexico,2021,7
+NM,New Mexico,2021,8
+NM,New Mexico,2021,9
+NM,New Mexico,2021,10
+NM,New Mexico,2021,11
+NM,New Mexico,2021,12
+NM,New Mexico,2022,1
+NM,New Mexico,2022,2
+NM,New Mexico,2022,3
+NM,New Mexico,2022,4
+NM,New Mexico,2022,5
+NM,New Mexico,2022,6
+NM,New Mexico,2022,7
+NM,New Mexico,2022,8
+NM,New Mexico,2022,9
+NM,New Mexico,2022,10
+NM,New Mexico,2022,11
+NM,New Mexico,2022,12
+NM,New Mexico,2023,1
+NM,New Mexico,2023,2
+NM,New Mexico,2023,3
+NM,New Mexico,2023,4
+NM,New Mexico,2023,5
+NM,New Mexico,2023,6
+NM,New Mexico,2023,7
+NM,New Mexico,2023,8
+NM,New Mexico,2023,9
+NM,New Mexico,2023,10
+NM,New Mexico,2023,11
+NM,New Mexico,2023,12
+NM,New Mexico,2024,1
+NM,New Mexico,2024,2
+NM,New Mexico,2024,3
+NM,New Mexico,2024,4
+NM,New Mexico,2024,5
+NM,New Mexico,2024,6
+NM,New Mexico,2024,7
+NM,New Mexico,2024,8
+NM,New Mexico,2024,9
+NM,New Mexico,2024,10
+NM,New Mexico,2024,11
+NM,New Mexico,2024,12
+NM,New Mexico,2025,1
+NM,New Mexico,2025,2
+NM,New Mexico,2025,3
+NM,New Mexico,2025,4
+NM,New Mexico,2025,5
+NM,New Mexico,2025,6
+NM,New Mexico,2025,7
+NM,New Mexico,2025,8
+NY,New York,2018,1
+NY,New York,2018,2
+NY,New York,2018,3
+NY,New York,2018,4
+NY,New York,2018,5
+NY,New York,2018,6
+NY,New York,2018,7
+NY,New York,2018,8
+NY,New York,2018,9
+NY,New York,2018,10
+NY,New York,2018,11
+NY,New York,2018,12
+NY,New York,2019,1
+NY,New York,2019,2
+NY,New York,2019,3
+NY,New York,2019,4
+NY,New York,2019,5
+NY,New York,2019,6
+NY,New York,2019,7
+NY,New York,2019,8
+NY,New York,2019,9
+NY,New York,2019,10
+NY,New York,2019,11
+NY,New York,2019,12
+NY,New York,2020,1
+NY,New York,2020,2
+NY,New York,2020,3
+NY,New York,2020,4
+NY,New York,2020,5
+NY,New York,2020,6
+NY,New York,2020,7
+NY,New York,2020,8
+NY,New York,2020,9
+NY,New York,2020,10
+NY,New York,2020,11
+NY,New York,2020,12
+NY,New York,2021,1
+NY,New York,2021,2
+NY,New York,2021,3
+NY,New York,2021,4
+NY,New York,2021,5
+NY,New York,2021,6
+NY,New York,2021,7
+NY,New York,2021,8
+NY,New York,2021,9
+NY,New York,2021,10
+NY,New York,2021,11
+NY,New York,2021,12
+NY,New York,2022,1
+NY,New York,2022,2
+NY,New York,2022,3
+NY,New York,2022,4
+NY,New York,2022,5
+NY,New York,2022,6
+NY,New York,2022,7
+NY,New York,2022,8
+NY,New York,2022,9
+NY,New York,2022,10
+NY,New York,2022,11
+NY,New York,2022,12
+NY,New York,2023,1
+NY,New York,2023,2
+NY,New York,2023,3
+NY,New York,2023,4
+NY,New York,2023,5
+NY,New York,2023,6
+NY,New York,2023,7
+NY,New York,2023,8
+NY,New York,2023,9
+NY,New York,2023,10
+NY,New York,2023,11
+NY,New York,2023,12
+NY,New York,2024,1
+NY,New York,2024,2
+NY,New York,2024,3
+NY,New York,2024,4
+NY,New York,2024,5
+NY,New York,2024,6
+NY,New York,2024,7
+NY,New York,2024,8
+NY,New York,2024,9
+NY,New York,2024,10
+NY,New York,2024,11
+NY,New York,2024,12
+NY,New York,2025,1
+NY,New York,2025,2
+NY,New York,2025,3
+NY,New York,2025,4
+NY,New York,2025,5
+NY,New York,2025,6
+NY,New York,2025,7
+NY,New York,2025,8
+NC,North Carolina,2018,1
+NC,North Carolina,2018,2
+NC,North Carolina,2018,3
+NC,North Carolina,2018,4
+NC,North Carolina,2018,5
+NC,North Carolina,2018,6
+NC,North Carolina,2018,7
+NC,North Carolina,2018,8
+NC,North Carolina,2018,9
+NC,North Carolina,2018,10
+NC,North Carolina,2018,11
+NC,North Carolina,2018,12
+NC,North Carolina,2019,1
+NC,North Carolina,2019,2
+NC,North Carolina,2019,3
+NC,North Carolina,2019,4
+NC,North Carolina,2019,5
+NC,North Carolina,2019,6
+NC,North Carolina,2019,7
+NC,North Carolina,2019,8
+NC,North Carolina,2019,9
+NC,North Carolina,2019,10
+NC,North Carolina,2019,11
+NC,North Carolina,2019,12
+NC,North Carolina,2020,1
+NC,North Carolina,2020,2
+NC,North Carolina,2020,3
+NC,North Carolina,2020,4
+NC,North Carolina,2020,5
+NC,North Carolina,2020,6
+NC,North Carolina,2020,7
+NC,North Carolina,2020,8
+NC,North Carolina,2020,9
+NC,North Carolina,2020,10
+NC,North Carolina,2020,11
+NC,North Carolina,2020,12
+NC,North Carolina,2021,1
+NC,North Carolina,2021,2
+NC,North Carolina,2021,3
+NC,North Carolina,2021,4
+NC,North Carolina,2021,5
+NC,North Carolina,2021,6
+NC,North Carolina,2021,7
+NC,North Carolina,2021,8
+NC,North Carolina,2021,9
+NC,North Carolina,2021,10
+NC,North Carolina,2021,11
+NC,North Carolina,2021,12
+NC,North Carolina,2022,1
+NC,North Carolina,2022,2
+NC,North Carolina,2022,3
+NC,North Carolina,2022,4
+NC,North Carolina,2022,5
+NC,North Carolina,2022,6
+NC,North Carolina,2022,7
+NC,North Carolina,2022,8
+NC,North Carolina,2022,9
+NC,North Carolina,2022,10
+NC,North Carolina,2022,11
+NC,North Carolina,2022,12
+NC,North Carolina,2023,1
+NC,North Carolina,2023,2
+NC,North Carolina,2023,3
+NC,North Carolina,2023,4
+NC,North Carolina,2023,5
+NC,North Carolina,2023,6
+NC,North Carolina,2023,7
+NC,North Carolina,2023,8
+NC,North Carolina,2023,9
+NC,North Carolina,2023,10
+NC,North Carolina,2023,11
+NC,North Carolina,2023,12
+NC,North Carolina,2024,1
+NC,North Carolina,2024,2
+NC,North Carolina,2024,3
+NC,North Carolina,2024,4
+NC,North Carolina,2024,5
+NC,North Carolina,2024,6
+NC,North Carolina,2024,7
+NC,North Carolina,2024,8
+NC,North Carolina,2024,9
+NC,North Carolina,2024,10
+NC,North Carolina,2024,11
+NC,North Carolina,2024,12
+NC,North Carolina,2025,1
+NC,North Carolina,2025,2
+NC,North Carolina,2025,3
+NC,North Carolina,2025,4
+NC,North Carolina,2025,5
+NC,North Carolina,2025,6
+NC,North Carolina,2025,7
+NC,North Carolina,2025,8
+ND,North Dakota,2018,1
+ND,North Dakota,2018,2
+ND,North Dakota,2018,3
+ND,North Dakota,2018,4
+ND,North Dakota,2018,5
+ND,North Dakota,2018,6
+ND,North Dakota,2018,7
+ND,North Dakota,2018,8
+ND,North Dakota,2018,9
+ND,North Dakota,2018,10
+ND,North Dakota,2018,11
+ND,North Dakota,2018,12
+ND,North Dakota,2019,1
+ND,North Dakota,2019,2
+ND,North Dakota,2019,3
+ND,North Dakota,2019,4
+ND,North Dakota,2019,5
+ND,North Dakota,2019,6
+ND,North Dakota,2019,7
+ND,North Dakota,2019,8
+ND,North Dakota,2019,9
+ND,North Dakota,2019,10
+ND,North Dakota,2019,11
+ND,North Dakota,2019,12
+ND,North Dakota,2020,1
+ND,North Dakota,2020,2
+ND,North Dakota,2020,3
+ND,North Dakota,2020,4
+ND,North Dakota,2020,5
+ND,North Dakota,2020,6
+ND,North Dakota,2020,7
+ND,North Dakota,2020,8
+ND,North Dakota,2020,9
+ND,North Dakota,2020,10
+ND,North Dakota,2020,11
+ND,North Dakota,2020,12
+ND,North Dakota,2021,1
+ND,North Dakota,2021,2
+ND,North Dakota,2021,3
+ND,North Dakota,2021,4
+ND,North Dakota,2021,5
+ND,North Dakota,2021,6
+ND,North Dakota,2021,7
+ND,North Dakota,2021,8
+ND,North Dakota,2021,9
+ND,North Dakota,2021,10
+ND,North Dakota,2021,11
+ND,North Dakota,2021,12
+ND,North Dakota,2022,1
+ND,North Dakota,2022,2
+ND,North Dakota,2022,3
+ND,North Dakota,2022,4
+ND,North Dakota,2022,5
+ND,North Dakota,2022,6
+ND,North Dakota,2022,7
+ND,North Dakota,2022,8
+ND,North Dakota,2022,9
+ND,North Dakota,2022,10
+ND,North Dakota,2022,11
+ND,North Dakota,2022,12
+ND,North Dakota,2023,1
+ND,North Dakota,2023,2
+ND,North Dakota,2023,3
+ND,North Dakota,2023,4
+ND,North Dakota,2023,5
+ND,North Dakota,2023,6
+ND,North Dakota,2023,7
+ND,North Dakota,2023,8
+ND,North Dakota,2023,9
+ND,North Dakota,2023,10
+ND,North Dakota,2023,11
+ND,North Dakota,2023,12
+ND,North Dakota,2024,1
+ND,North Dakota,2024,2
+ND,North Dakota,2024,3
+ND,North Dakota,2024,4
+ND,North Dakota,2024,5
+ND,North Dakota,2024,6
+ND,North Dakota,2024,7
+ND,North Dakota,2024,8
+ND,North Dakota,2024,9
+ND,North Dakota,2024,10
+ND,North Dakota,2024,11
+ND,North Dakota,2024,12
+ND,North Dakota,2025,1
+ND,North Dakota,2025,2
+ND,North Dakota,2025,3
+ND,North Dakota,2025,4
+ND,North Dakota,2025,5
+ND,North Dakota,2025,6
+ND,North Dakota,2025,7
+ND,North Dakota,2025,8
+OH,Ohio,2018,1
+OH,Ohio,2018,2
+OH,Ohio,2018,3
+OH,Ohio,2018,4
+OH,Ohio,2018,5
+OH,Ohio,2018,6
+OH,Ohio,2018,7
+OH,Ohio,2018,8
+OH,Ohio,2018,9
+OH,Ohio,2018,10
+OH,Ohio,2018,11
+OH,Ohio,2018,12
+OH,Ohio,2019,1
+OH,Ohio,2019,2
+OH,Ohio,2019,3
+OH,Ohio,2019,4
+OH,Ohio,2019,5
+OH,Ohio,2019,6
+OH,Ohio,2019,7
+OH,Ohio,2019,8
+OH,Ohio,2019,9
+OH,Ohio,2019,10
+OH,Ohio,2019,11
+OH,Ohio,2019,12
+OH,Ohio,2020,1
+OH,Ohio,2020,2
+OH,Ohio,2020,3
+OH,Ohio,2020,4
+OH,Ohio,2020,5
+OH,Ohio,2020,6
+OH,Ohio,2020,7
+OH,Ohio,2020,8
+OH,Ohio,2020,9
+OH,Ohio,2020,10
+OH,Ohio,2020,11
+OH,Ohio,2020,12
+OH,Ohio,2021,1
+OH,Ohio,2021,2
+OH,Ohio,2021,3
+OH,Ohio,2021,4
+OH,Ohio,2021,5
+OH,Ohio,2021,6
+OH,Ohio,2021,7
+OH,Ohio,2021,8
+OH,Ohio,2021,9
+OH,Ohio,2021,10
+OH,Ohio,2021,11
+OH,Ohio,2021,12
+OH,Ohio,2022,1
+OH,Ohio,2022,2
+OH,Ohio,2022,3
+OH,Ohio,2022,4
+OH,Ohio,2022,5
+OH,Ohio,2022,6
+OH,Ohio,2022,7
+OH,Ohio,2022,8
+OH,Ohio,2022,9
+OH,Ohio,2022,10
+OH,Ohio,2022,11
+OH,Ohio,2022,12
+OH,Ohio,2023,1
+OH,Ohio,2023,2
+OH,Ohio,2023,3
+OH,Ohio,2023,4
+OH,Ohio,2023,5
+OH,Ohio,2023,6
+OH,Ohio,2023,7
+OH,Ohio,2023,8
+OH,Ohio,2023,9
+OH,Ohio,2023,10
+OH,Ohio,2023,11
+OH,Ohio,2023,12
+OH,Ohio,2024,1
+OH,Ohio,2024,2
+OH,Ohio,2024,3
+OH,Ohio,2024,4
+OH,Ohio,2024,5
+OH,Ohio,2024,6
+OH,Ohio,2024,7
+OH,Ohio,2024,8
+OH,Ohio,2024,9
+OH,Ohio,2024,10
+OH,Ohio,2024,11
+OH,Ohio,2024,12
+OH,Ohio,2025,1
+OH,Ohio,2025,2
+OH,Ohio,2025,3
+OH,Ohio,2025,4
+OH,Ohio,2025,5
+OH,Ohio,2025,6
+OH,Ohio,2025,7
+OH,Ohio,2025,8
+OK,Oklahoma,2018,1
+OK,Oklahoma,2018,2
+OK,Oklahoma,2018,3
+OK,Oklahoma,2018,4
+OK,Oklahoma,2018,5
+OK,Oklahoma,2018,6
+OK,Oklahoma,2018,7
+OK,Oklahoma,2018,8
+OK,Oklahoma,2018,9
+OK,Oklahoma,2018,10
+OK,Oklahoma,2018,11
+OK,Oklahoma,2018,12
+OK,Oklahoma,2019,1
+OK,Oklahoma,2019,2
+OK,Oklahoma,2019,3
+OK,Oklahoma,2019,4
+OK,Oklahoma,2019,5
+OK,Oklahoma,2019,6
+OK,Oklahoma,2019,7
+OK,Oklahoma,2019,8
+OK,Oklahoma,2019,9
+OK,Oklahoma,2019,10
+OK,Oklahoma,2019,11
+OK,Oklahoma,2019,12
+OK,Oklahoma,2020,1
+OK,Oklahoma,2020,2
+OK,Oklahoma,2020,3
+OK,Oklahoma,2020,4
+OK,Oklahoma,2020,5
+OK,Oklahoma,2020,6
+OK,Oklahoma,2020,7
+OK,Oklahoma,2020,8
+OK,Oklahoma,2020,9
+OK,Oklahoma,2020,10
+OK,Oklahoma,2020,11
+OK,Oklahoma,2020,12
+OK,Oklahoma,2021,1
+OK,Oklahoma,2021,2
+OK,Oklahoma,2021,3
+OK,Oklahoma,2021,4
+OK,Oklahoma,2021,5
+OK,Oklahoma,2021,6
+OK,Oklahoma,2021,7
+OK,Oklahoma,2021,8
+OK,Oklahoma,2021,9
+OK,Oklahoma,2021,10
+OK,Oklahoma,2021,11
+OK,Oklahoma,2021,12
+OK,Oklahoma,2022,1
+OK,Oklahoma,2022,2
+OK,Oklahoma,2022,3
+OK,Oklahoma,2022,4
+OK,Oklahoma,2022,5
+OK,Oklahoma,2022,6
+OK,Oklahoma,2022,7
+OK,Oklahoma,2022,8
+OK,Oklahoma,2022,9
+OK,Oklahoma,2022,10
+OK,Oklahoma,2022,11
+OK,Oklahoma,2022,12
+OK,Oklahoma,2023,1
+OK,Oklahoma,2023,2
+OK,Oklahoma,2023,3
+OK,Oklahoma,2023,4
+OK,Oklahoma,2023,5
+OK,Oklahoma,2023,6
+OK,Oklahoma,2023,7
+OK,Oklahoma,2023,8
+OK,Oklahoma,2023,9
+OK,Oklahoma,2023,10
+OK,Oklahoma,2023,11
+OK,Oklahoma,2023,12
+OK,Oklahoma,2024,1
+OK,Oklahoma,2024,2
+OK,Oklahoma,2024,3
+OK,Oklahoma,2024,4
+OK,Oklahoma,2024,5
+OK,Oklahoma,2024,6
+OK,Oklahoma,2024,7
+OK,Oklahoma,2024,8
+OK,Oklahoma,2024,9
+OK,Oklahoma,2024,10
+OK,Oklahoma,2024,11
+OK,Oklahoma,2024,12
+OK,Oklahoma,2025,1
+OK,Oklahoma,2025,2
+OK,Oklahoma,2025,3
+OK,Oklahoma,2025,4
+OK,Oklahoma,2025,5
+OK,Oklahoma,2025,6
+OK,Oklahoma,2025,7
+OK,Oklahoma,2025,8
+OR,Oregon,2018,1
+OR,Oregon,2018,2
+OR,Oregon,2018,3
+OR,Oregon,2018,4
+OR,Oregon,2018,5
+OR,Oregon,2018,6
+OR,Oregon,2018,7
+OR,Oregon,2018,8
+OR,Oregon,2018,9
+OR,Oregon,2018,10
+OR,Oregon,2018,11
+OR,Oregon,2018,12
+OR,Oregon,2019,1
+OR,Oregon,2019,2
+OR,Oregon,2019,3
+OR,Oregon,2019,4
+OR,Oregon,2019,5
+OR,Oregon,2019,6
+OR,Oregon,2019,7
+OR,Oregon,2019,8
+OR,Oregon,2019,9
+OR,Oregon,2019,10
+OR,Oregon,2019,11
+OR,Oregon,2019,12
+OR,Oregon,2020,1
+OR,Oregon,2020,2
+OR,Oregon,2020,3
+OR,Oregon,2020,4
+OR,Oregon,2020,5
+OR,Oregon,2020,6
+OR,Oregon,2020,7
+OR,Oregon,2020,8
+OR,Oregon,2020,9
+OR,Oregon,2020,10
+OR,Oregon,2020,11
+OR,Oregon,2020,12
+OR,Oregon,2021,1
+OR,Oregon,2021,2
+OR,Oregon,2021,3
+OR,Oregon,2021,4
+OR,Oregon,2021,5
+OR,Oregon,2021,6
+OR,Oregon,2021,7
+OR,Oregon,2021,8
+OR,Oregon,2021,9
+OR,Oregon,2021,10
+OR,Oregon,2021,11
+OR,Oregon,2021,12
+OR,Oregon,2022,1
+OR,Oregon,2022,2
+OR,Oregon,2022,3
+OR,Oregon,2022,4
+OR,Oregon,2022,5
+OR,Oregon,2022,6
+OR,Oregon,2022,7
+OR,Oregon,2022,8
+OR,Oregon,2022,9
+OR,Oregon,2022,10
+OR,Oregon,2022,11
+OR,Oregon,2022,12
+OR,Oregon,2023,1
+OR,Oregon,2023,2
+OR,Oregon,2023,3
+OR,Oregon,2023,4
+OR,Oregon,2023,5
+OR,Oregon,2023,6
+OR,Oregon,2023,7
+OR,Oregon,2023,8
+OR,Oregon,2023,9
+OR,Oregon,2023,10
+OR,Oregon,2023,11
+OR,Oregon,2023,12
+OR,Oregon,2024,1
+OR,Oregon,2024,2
+OR,Oregon,2024,3
+OR,Oregon,2024,4
+OR,Oregon,2024,5
+OR,Oregon,2024,6
+OR,Oregon,2024,7
+OR,Oregon,2024,8
+OR,Oregon,2024,9
+OR,Oregon,2024,10
+OR,Oregon,2024,11
+OR,Oregon,2024,12
+OR,Oregon,2025,1
+OR,Oregon,2025,2
+OR,Oregon,2025,3
+OR,Oregon,2025,4
+OR,Oregon,2025,5
+OR,Oregon,2025,6
+OR,Oregon,2025,7
+OR,Oregon,2025,8
+PA,Pennsylvania,2018,1
+PA,Pennsylvania,2018,2
+PA,Pennsylvania,2018,3
+PA,Pennsylvania,2018,4
+PA,Pennsylvania,2018,5
+PA,Pennsylvania,2018,6
+PA,Pennsylvania,2018,7
+PA,Pennsylvania,2018,8
+PA,Pennsylvania,2018,9
+PA,Pennsylvania,2018,10
+PA,Pennsylvania,2018,11
+PA,Pennsylvania,2018,12
+PA,Pennsylvania,2019,1
+PA,Pennsylvania,2019,2
+PA,Pennsylvania,2019,3
+PA,Pennsylvania,2019,4
+PA,Pennsylvania,2019,5
+PA,Pennsylvania,2019,6
+PA,Pennsylvania,2019,7
+PA,Pennsylvania,2019,8
+PA,Pennsylvania,2019,9
+PA,Pennsylvania,2019,10
+PA,Pennsylvania,2019,11
+PA,Pennsylvania,2019,12
+PA,Pennsylvania,2020,1
+PA,Pennsylvania,2020,2
+PA,Pennsylvania,2020,3
+PA,Pennsylvania,2020,4
+PA,Pennsylvania,2020,5
+PA,Pennsylvania,2020,6
+PA,Pennsylvania,2020,7
+PA,Pennsylvania,2020,8
+PA,Pennsylvania,2020,9
+PA,Pennsylvania,2020,10
+PA,Pennsylvania,2020,11
+PA,Pennsylvania,2020,12
+PA,Pennsylvania,2021,1
+PA,Pennsylvania,2021,2
+PA,Pennsylvania,2021,3
+PA,Pennsylvania,2021,4
+PA,Pennsylvania,2021,5
+PA,Pennsylvania,2021,6
+PA,Pennsylvania,2021,7
+PA,Pennsylvania,2021,8
+PA,Pennsylvania,2021,9
+PA,Pennsylvania,2021,10
+PA,Pennsylvania,2021,11
+PA,Pennsylvania,2021,12
+PA,Pennsylvania,2022,1
+PA,Pennsylvania,2022,2
+PA,Pennsylvania,2022,3
+PA,Pennsylvania,2022,4
+PA,Pennsylvania,2022,5
+PA,Pennsylvania,2022,6
+PA,Pennsylvania,2022,7
+PA,Pennsylvania,2022,8
+PA,Pennsylvania,2022,9
+PA,Pennsylvania,2022,10
+PA,Pennsylvania,2022,11
+PA,Pennsylvania,2022,12
+PA,Pennsylvania,2023,1
+PA,Pennsylvania,2023,2
+PA,Pennsylvania,2023,3
+PA,Pennsylvania,2023,4
+PA,Pennsylvania,2023,5
+PA,Pennsylvania,2023,6
+PA,Pennsylvania,2023,7
+PA,Pennsylvania,2023,8
+PA,Pennsylvania,2023,9
+PA,Pennsylvania,2023,10
+PA,Pennsylvania,2023,11
+PA,Pennsylvania,2023,12
+PA,Pennsylvania,2024,1
+PA,Pennsylvania,2024,2
+PA,Pennsylvania,2024,3
+PA,Pennsylvania,2024,4
+PA,Pennsylvania,2024,5
+PA,Pennsylvania,2024,6
+PA,Pennsylvania,2024,7
+PA,Pennsylvania,2024,8
+PA,Pennsylvania,2024,9
+PA,Pennsylvania,2024,10
+PA,Pennsylvania,2024,11
+PA,Pennsylvania,2024,12
+PA,Pennsylvania,2025,1
+PA,Pennsylvania,2025,2
+PA,Pennsylvania,2025,3
+PA,Pennsylvania,2025,4
+PA,Pennsylvania,2025,5
+PA,Pennsylvania,2025,6
+PA,Pennsylvania,2025,7
+PA,Pennsylvania,2025,8
+RI,Rhode Island,2018,1
+RI,Rhode Island,2018,2
+RI,Rhode Island,2018,3
+RI,Rhode Island,2018,4
+RI,Rhode Island,2018,5
+RI,Rhode Island,2018,6
+RI,Rhode Island,2018,7
+RI,Rhode Island,2018,8
+RI,Rhode Island,2018,9
+RI,Rhode Island,2018,10
+RI,Rhode Island,2018,11
+RI,Rhode Island,2018,12
+RI,Rhode Island,2019,1
+RI,Rhode Island,2019,2
+RI,Rhode Island,2019,3
+RI,Rhode Island,2019,4
+RI,Rhode Island,2019,5
+RI,Rhode Island,2019,6
+RI,Rhode Island,2019,7
+RI,Rhode Island,2019,8
+RI,Rhode Island,2019,9
+RI,Rhode Island,2019,10
+RI,Rhode Island,2019,11
+RI,Rhode Island,2019,12
+RI,Rhode Island,2020,1
+RI,Rhode Island,2020,2
+RI,Rhode Island,2020,3
+RI,Rhode Island,2020,4
+RI,Rhode Island,2020,5
+RI,Rhode Island,2020,6
+RI,Rhode Island,2020,7
+RI,Rhode Island,2020,8
+RI,Rhode Island,2020,9
+RI,Rhode Island,2020,10
+RI,Rhode Island,2020,11
+RI,Rhode Island,2020,12
+RI,Rhode Island,2021,1
+RI,Rhode Island,2021,2
+RI,Rhode Island,2021,3
+RI,Rhode Island,2021,4
+RI,Rhode Island,2021,5
+RI,Rhode Island,2021,6
+RI,Rhode Island,2021,7
+RI,Rhode Island,2021,8
+RI,Rhode Island,2021,9
+RI,Rhode Island,2021,10
+RI,Rhode Island,2021,11
+RI,Rhode Island,2021,12
+RI,Rhode Island,2022,1
+RI,Rhode Island,2022,2
+RI,Rhode Island,2022,3
+RI,Rhode Island,2022,4
+RI,Rhode Island,2022,5
+RI,Rhode Island,2022,6
+RI,Rhode Island,2022,7
+RI,Rhode Island,2022,8
+RI,Rhode Island,2022,9
+RI,Rhode Island,2022,10
+RI,Rhode Island,2022,11
+RI,Rhode Island,2022,12
+RI,Rhode Island,2023,1
+RI,Rhode Island,2023,2
+RI,Rhode Island,2023,3
+RI,Rhode Island,2023,4
+RI,Rhode Island,2023,5
+RI,Rhode Island,2023,6
+RI,Rhode Island,2023,7
+RI,Rhode Island,2023,8
+RI,Rhode Island,2023,9
+RI,Rhode Island,2023,10
+RI,Rhode Island,2023,11
+RI,Rhode Island,2023,12
+RI,Rhode Island,2024,1
+RI,Rhode Island,2024,2
+RI,Rhode Island,2024,3
+RI,Rhode Island,2024,4
+RI,Rhode Island,2024,5
+RI,Rhode Island,2024,6
+RI,Rhode Island,2024,7
+RI,Rhode Island,2024,8
+RI,Rhode Island,2024,9
+RI,Rhode Island,2024,10
+RI,Rhode Island,2024,11
+RI,Rhode Island,2024,12
+RI,Rhode Island,2025,1
+RI,Rhode Island,2025,2
+RI,Rhode Island,2025,3
+RI,Rhode Island,2025,4
+RI,Rhode Island,2025,5
+RI,Rhode Island,2025,6
+RI,Rhode Island,2025,7
+RI,Rhode Island,2025,8
+SC,South Carolina,2018,1
+SC,South Carolina,2018,2
+SC,South Carolina,2018,3
+SC,South Carolina,2018,4
+SC,South Carolina,2018,5
+SC,South Carolina,2018,6
+SC,South Carolina,2018,7
+SC,South Carolina,2018,8
+SC,South Carolina,2018,9
+SC,South Carolina,2018,10
+SC,South Carolina,2018,11
+SC,South Carolina,2018,12
+SC,South Carolina,2019,1
+SC,South Carolina,2019,2
+SC,South Carolina,2019,3
+SC,South Carolina,2019,4
+SC,South Carolina,2019,5
+SC,South Carolina,2019,6
+SC,South Carolina,2019,7
+SC,South Carolina,2019,8
+SC,South Carolina,2019,9
+SC,South Carolina,2019,10
+SC,South Carolina,2019,11
+SC,South Carolina,2019,12
+SC,South Carolina,2020,1
+SC,South Carolina,2020,2
+SC,South Carolina,2020,3
+SC,South Carolina,2020,4
+SC,South Carolina,2020,5
+SC,South Carolina,2020,6
+SC,South Carolina,2020,7
+SC,South Carolina,2020,8
+SC,South Carolina,2020,9
+SC,South Carolina,2020,10
+SC,South Carolina,2020,11
+SC,South Carolina,2020,12
+SC,South Carolina,2021,1
+SC,South Carolina,2021,2
+SC,South Carolina,2021,3
+SC,South Carolina,2021,4
+SC,South Carolina,2021,5
+SC,South Carolina,2021,6
+SC,South Carolina,2021,7
+SC,South Carolina,2021,8
+SC,South Carolina,2021,9
+SC,South Carolina,2021,10
+SC,South Carolina,2021,11
+SC,South Carolina,2021,12
+SC,South Carolina,2022,1
+SC,South Carolina,2022,2
+SC,South Carolina,2022,3
+SC,South Carolina,2022,4
+SC,South Carolina,2022,5
+SC,South Carolina,2022,6
+SC,South Carolina,2022,7
+SC,South Carolina,2022,8
+SC,South Carolina,2022,9
+SC,South Carolina,2022,10
+SC,South Carolina,2022,11
+SC,South Carolina,2022,12
+SC,South Carolina,2023,1
+SC,South Carolina,2023,2
+SC,South Carolina,2023,3
+SC,South Carolina,2023,4
+SC,South Carolina,2023,5
+SC,South Carolina,2023,6
+SC,South Carolina,2023,7
+SC,South Carolina,2023,8
+SC,South Carolina,2023,9
+SC,South Carolina,2023,10
+SC,South Carolina,2023,11
+SC,South Carolina,2023,12
+SC,South Carolina,2024,1
+SC,South Carolina,2024,2
+SC,South Carolina,2024,3
+SC,South Carolina,2024,4
+SC,South Carolina,2024,5
+SC,South Carolina,2024,6
+SC,South Carolina,2024,7
+SC,South Carolina,2024,8
+SC,South Carolina,2024,9
+SC,South Carolina,2024,10
+SC,South Carolina,2024,11
+SC,South Carolina,2024,12
+SC,South Carolina,2025,1
+SC,South Carolina,2025,2
+SC,South Carolina,2025,3
+SC,South Carolina,2025,4
+SC,South Carolina,2025,5
+SC,South Carolina,2025,6
+SC,South Carolina,2025,7
+SC,South Carolina,2025,8
+SD,South Dakota,2018,1
+SD,South Dakota,2018,2
+SD,South Dakota,2018,3
+SD,South Dakota,2018,4
+SD,South Dakota,2018,5
+SD,South Dakota,2018,6
+SD,South Dakota,2018,7
+SD,South Dakota,2018,8
+SD,South Dakota,2018,9
+SD,South Dakota,2018,10
+SD,South Dakota,2018,11
+SD,South Dakota,2018,12
+SD,South Dakota,2019,1
+SD,South Dakota,2019,2
+SD,South Dakota,2019,3
+SD,South Dakota,2019,4
+SD,South Dakota,2019,5
+SD,South Dakota,2019,6
+SD,South Dakota,2019,7
+SD,South Dakota,2019,8
+SD,South Dakota,2019,9
+SD,South Dakota,2019,10
+SD,South Dakota,2019,11
+SD,South Dakota,2019,12
+SD,South Dakota,2020,1
+SD,South Dakota,2020,2
+SD,South Dakota,2020,3
+SD,South Dakota,2020,4
+SD,South Dakota,2020,5
+SD,South Dakota,2020,6
+SD,South Dakota,2020,7
+SD,South Dakota,2020,8
+SD,South Dakota,2020,9
+SD,South Dakota,2020,10
+SD,South Dakota,2020,11
+SD,South Dakota,2020,12
+SD,South Dakota,2021,1
+SD,South Dakota,2021,2
+SD,South Dakota,2021,3
+SD,South Dakota,2021,4
+SD,South Dakota,2021,5
+SD,South Dakota,2021,6
+SD,South Dakota,2021,7
+SD,South Dakota,2021,8
+SD,South Dakota,2021,9
+SD,South Dakota,2021,10
+SD,South Dakota,2021,11
+SD,South Dakota,2021,12
+SD,South Dakota,2022,1
+SD,South Dakota,2022,2
+SD,South Dakota,2022,3
+SD,South Dakota,2022,4
+SD,South Dakota,2022,5
+SD,South Dakota,2022,6
+SD,South Dakota,2022,7
+SD,South Dakota,2022,8
+SD,South Dakota,2022,9
+SD,South Dakota,2022,10
+SD,South Dakota,2022,11
+SD,South Dakota,2022,12
+SD,South Dakota,2023,1
+SD,South Dakota,2023,2
+SD,South Dakota,2023,3
+SD,South Dakota,2023,4
+SD,South Dakota,2023,5
+SD,South Dakota,2023,6
+SD,South Dakota,2023,7
+SD,South Dakota,2023,8
+SD,South Dakota,2023,9
+SD,South Dakota,2023,10
+SD,South Dakota,2023,11
+SD,South Dakota,2023,12
+SD,South Dakota,2024,1
+SD,South Dakota,2024,2
+SD,South Dakota,2024,3
+SD,South Dakota,2024,4
+SD,South Dakota,2024,5
+SD,South Dakota,2024,6
+SD,South Dakota,2024,7
+SD,South Dakota,2024,8
+SD,South Dakota,2024,9
+SD,South Dakota,2024,10
+SD,South Dakota,2024,11
+SD,South Dakota,2024,12
+SD,South Dakota,2025,1
+SD,South Dakota,2025,2
+SD,South Dakota,2025,3
+SD,South Dakota,2025,4
+SD,South Dakota,2025,5
+SD,South Dakota,2025,6
+SD,South Dakota,2025,7
+SD,South Dakota,2025,8
+TN,Tennessee,2018,1
+TN,Tennessee,2018,2
+TN,Tennessee,2018,3
+TN,Tennessee,2018,4
+TN,Tennessee,2018,5
+TN,Tennessee,2018,6
+TN,Tennessee,2018,7
+TN,Tennessee,2018,8
+TN,Tennessee,2018,9
+TN,Tennessee,2018,10
+TN,Tennessee,2018,11
+TN,Tennessee,2018,12
+TN,Tennessee,2019,1
+TN,Tennessee,2019,2
+TN,Tennessee,2019,3
+TN,Tennessee,2019,4
+TN,Tennessee,2019,5
+TN,Tennessee,2019,6
+TN,Tennessee,2019,7
+TN,Tennessee,2019,8
+TN,Tennessee,2019,9
+TN,Tennessee,2019,10
+TN,Tennessee,2019,11
+TN,Tennessee,2019,12
+TN,Tennessee,2020,1
+TN,Tennessee,2020,2
+TN,Tennessee,2020,3
+TN,Tennessee,2020,4
+TN,Tennessee,2020,5
+TN,Tennessee,2020,6
+TN,Tennessee,2020,7
+TN,Tennessee,2020,8
+TN,Tennessee,2020,9
+TN,Tennessee,2020,10
+TN,Tennessee,2020,11
+TN,Tennessee,2020,12
+TN,Tennessee,2021,1
+TN,Tennessee,2021,2
+TN,Tennessee,2021,3
+TN,Tennessee,2021,4
+TN,Tennessee,2021,5
+TN,Tennessee,2021,6
+TN,Tennessee,2021,7
+TN,Tennessee,2021,8
+TN,Tennessee,2021,9
+TN,Tennessee,2021,10
+TN,Tennessee,2021,11
+TN,Tennessee,2021,12
+TN,Tennessee,2022,1
+TN,Tennessee,2022,2
+TN,Tennessee,2022,3
+TN,Tennessee,2022,4
+TN,Tennessee,2022,5
+TN,Tennessee,2022,6
+TN,Tennessee,2022,7
+TN,Tennessee,2022,8
+TN,Tennessee,2022,9
+TN,Tennessee,2022,10
+TN,Tennessee,2022,11
+TN,Tennessee,2022,12
+TN,Tennessee,2023,1
+TN,Tennessee,2023,2
+TN,Tennessee,2023,3
+TN,Tennessee,2023,4
+TN,Tennessee,2023,5
+TN,Tennessee,2023,6
+TN,Tennessee,2023,7
+TN,Tennessee,2023,8
+TN,Tennessee,2023,9
+TN,Tennessee,2023,10
+TN,Tennessee,2023,11
+TN,Tennessee,2023,12
+TN,Tennessee,2024,1
+TN,Tennessee,2024,2
+TN,Tennessee,2024,3
+TN,Tennessee,2024,4
+TN,Tennessee,2024,5
+TN,Tennessee,2024,6
+TN,Tennessee,2024,7
+TN,Tennessee,2024,8
+TN,Tennessee,2024,9
+TN,Tennessee,2024,10
+TN,Tennessee,2024,11
+TN,Tennessee,2024,12
+TN,Tennessee,2025,1
+TN,Tennessee,2025,2
+TN,Tennessee,2025,3
+TN,Tennessee,2025,4
+TN,Tennessee,2025,5
+TN,Tennessee,2025,6
+TN,Tennessee,2025,7
+TN,Tennessee,2025,8
+TX,Texas,2018,1
+TX,Texas,2018,2
+TX,Texas,2018,3
+TX,Texas,2018,4
+TX,Texas,2018,5
+TX,Texas,2018,6
+TX,Texas,2018,7
+TX,Texas,2018,8
+TX,Texas,2018,9
+TX,Texas,2018,10
+TX,Texas,2018,11
+TX,Texas,2018,12
+TX,Texas,2019,1
+TX,Texas,2019,2
+TX,Texas,2019,3
+TX,Texas,2019,4
+TX,Texas,2019,5
+TX,Texas,2019,6
+TX,Texas,2019,7
+TX,Texas,2019,8
+TX,Texas,2019,9
+TX,Texas,2019,10
+TX,Texas,2019,11
+TX,Texas,2019,12
+TX,Texas,2020,1
+TX,Texas,2020,2
+TX,Texas,2020,3
+TX,Texas,2020,4
+TX,Texas,2020,5
+TX,Texas,2020,6
+TX,Texas,2020,7
+TX,Texas,2020,8
+TX,Texas,2020,9
+TX,Texas,2020,10
+TX,Texas,2020,11
+TX,Texas,2020,12
+TX,Texas,2021,1
+TX,Texas,2021,2
+TX,Texas,2021,3
+TX,Texas,2021,4
+TX,Texas,2021,5
+TX,Texas,2021,6
+TX,Texas,2021,7
+TX,Texas,2021,8
+TX,Texas,2021,9
+TX,Texas,2021,10
+TX,Texas,2021,11
+TX,Texas,2021,12
+TX,Texas,2022,1
+TX,Texas,2022,2
+TX,Texas,2022,3
+TX,Texas,2022,4
+TX,Texas,2022,5
+TX,Texas,2022,6
+TX,Texas,2022,7
+TX,Texas,2022,8
+TX,Texas,2022,9
+TX,Texas,2022,10
+TX,Texas,2022,11
+TX,Texas,2022,12
+TX,Texas,2023,1
+TX,Texas,2023,2
+TX,Texas,2023,3
+TX,Texas,2023,4
+TX,Texas,2023,5
+TX,Texas,2023,6
+TX,Texas,2023,7
+TX,Texas,2023,8
+TX,Texas,2023,9
+TX,Texas,2023,10
+TX,Texas,2023,11
+TX,Texas,2023,12
+TX,Texas,2024,1
+TX,Texas,2024,2
+TX,Texas,2024,3
+TX,Texas,2024,4
+TX,Texas,2024,5
+TX,Texas,2024,6
+TX,Texas,2024,7
+TX,Texas,2024,8
+TX,Texas,2024,9
+TX,Texas,2024,10
+TX,Texas,2024,11
+TX,Texas,2024,12
+TX,Texas,2025,1
+TX,Texas,2025,2
+TX,Texas,2025,3
+TX,Texas,2025,4
+TX,Texas,2025,5
+TX,Texas,2025,6
+TX,Texas,2025,7
+TX,Texas,2025,8
+UT,Utah,2018,1
+UT,Utah,2018,2
+UT,Utah,2018,3
+UT,Utah,2018,4
+UT,Utah,2018,5
+UT,Utah,2018,6
+UT,Utah,2018,7
+UT,Utah,2018,8
+UT,Utah,2018,9
+UT,Utah,2018,10
+UT,Utah,2018,11
+UT,Utah,2018,12
+UT,Utah,2019,1
+UT,Utah,2019,2
+UT,Utah,2019,3
+UT,Utah,2019,4
+UT,Utah,2019,5
+UT,Utah,2019,6
+UT,Utah,2019,7
+UT,Utah,2019,8
+UT,Utah,2019,9
+UT,Utah,2019,10
+UT,Utah,2019,11
+UT,Utah,2019,12
+UT,Utah,2020,1
+UT,Utah,2020,2
+UT,Utah,2020,3
+UT,Utah,2020,4
+UT,Utah,2020,5
+UT,Utah,2020,6
+UT,Utah,2020,7
+UT,Utah,2020,8
+UT,Utah,2020,9
+UT,Utah,2020,10
+UT,Utah,2020,11
+UT,Utah,2020,12
+UT,Utah,2021,1
+UT,Utah,2021,2
+UT,Utah,2021,3
+UT,Utah,2021,4
+UT,Utah,2021,5
+UT,Utah,2021,6
+UT,Utah,2021,7
+UT,Utah,2021,8
+UT,Utah,2021,9
+UT,Utah,2021,10
+UT,Utah,2021,11
+UT,Utah,2021,12
+UT,Utah,2022,1
+UT,Utah,2022,2
+UT,Utah,2022,3
+UT,Utah,2022,4
+UT,Utah,2022,5
+UT,Utah,2022,6
+UT,Utah,2022,7
+UT,Utah,2022,8
+UT,Utah,2022,9
+UT,Utah,2022,10
+UT,Utah,2022,11
+UT,Utah,2022,12
+UT,Utah,2023,1
+UT,Utah,2023,2
+UT,Utah,2023,3
+UT,Utah,2023,4
+UT,Utah,2023,5
+UT,Utah,2023,6
+UT,Utah,2023,7
+UT,Utah,2023,8
+UT,Utah,2023,9
+UT,Utah,2023,10
+UT,Utah,2023,11
+UT,Utah,2023,12
+UT,Utah,2024,1
+UT,Utah,2024,2
+UT,Utah,2024,3
+UT,Utah,2024,4
+UT,Utah,2024,5
+UT,Utah,2024,6
+UT,Utah,2024,7
+UT,Utah,2024,8
+UT,Utah,2024,9
+UT,Utah,2024,10
+UT,Utah,2024,11
+UT,Utah,2024,12
+UT,Utah,2025,1
+UT,Utah,2025,2
+UT,Utah,2025,3
+UT,Utah,2025,4
+UT,Utah,2025,5
+UT,Utah,2025,6
+UT,Utah,2025,7
+UT,Utah,2025,8
+VT,Vermont,2018,1
+VT,Vermont,2018,2
+VT,Vermont,2018,3
+VT,Vermont,2018,4
+VT,Vermont,2018,5
+VT,Vermont,2018,6
+VT,Vermont,2018,7
+VT,Vermont,2018,8
+VT,Vermont,2018,9
+VT,Vermont,2018,10
+VT,Vermont,2018,11
+VT,Vermont,2018,12
+VT,Vermont,2019,1
+VT,Vermont,2019,2
+VT,Vermont,2019,3
+VT,Vermont,2019,4
+VT,Vermont,2019,5
+VT,Vermont,2019,6
+VT,Vermont,2019,7
+VT,Vermont,2019,8
+VT,Vermont,2019,9
+VT,Vermont,2019,10
+VT,Vermont,2019,11
+VT,Vermont,2019,12
+VT,Vermont,2020,1
+VT,Vermont,2020,2
+VT,Vermont,2020,3
+VT,Vermont,2020,4
+VT,Vermont,2020,5
+VT,Vermont,2020,6
+VT,Vermont,2020,7
+VT,Vermont,2020,8
+VT,Vermont,2020,9
+VT,Vermont,2020,10
+VT,Vermont,2020,11
+VT,Vermont,2020,12
+VT,Vermont,2021,1
+VT,Vermont,2021,2
+VT,Vermont,2021,3
+VT,Vermont,2021,4
+VT,Vermont,2021,5
+VT,Vermont,2021,6
+VT,Vermont,2021,7
+VT,Vermont,2021,8
+VT,Vermont,2021,9
+VT,Vermont,2021,10
+VT,Vermont,2021,11
+VT,Vermont,2021,12
+VT,Vermont,2022,1
+VT,Vermont,2022,2
+VT,Vermont,2022,3
+VT,Vermont,2022,4
+VT,Vermont,2022,5
+VT,Vermont,2022,6
+VT,Vermont,2022,7
+VT,Vermont,2022,8
+VT,Vermont,2022,9
+VT,Vermont,2022,10
+VT,Vermont,2022,11
+VT,Vermont,2022,12
+VT,Vermont,2023,1
+VT,Vermont,2023,2
+VT,Vermont,2023,3
+VT,Vermont,2023,4
+VT,Vermont,2023,5
+VT,Vermont,2023,6
+VT,Vermont,2023,7
+VT,Vermont,2023,8
+VT,Vermont,2023,9
+VT,Vermont,2023,10
+VT,Vermont,2023,11
+VT,Vermont,2023,12
+VT,Vermont,2024,1
+VT,Vermont,2024,2
+VT,Vermont,2024,3
+VT,Vermont,2024,4
+VT,Vermont,2024,5
+VT,Vermont,2024,6
+VT,Vermont,2024,7
+VT,Vermont,2024,8
+VT,Vermont,2024,9
+VT,Vermont,2024,10
+VT,Vermont,2024,11
+VT,Vermont,2024,12
+VT,Vermont,2025,1
+VT,Vermont,2025,2
+VT,Vermont,2025,3
+VT,Vermont,2025,4
+VT,Vermont,2025,5
+VT,Vermont,2025,6
+VT,Vermont,2025,7
+VT,Vermont,2025,8
+VA,Virginia,2018,1
+VA,Virginia,2018,2
+VA,Virginia,2018,3
+VA,Virginia,2018,4
+VA,Virginia,2018,5
+VA,Virginia,2018,6
+VA,Virginia,2018,7
+VA,Virginia,2018,8
+VA,Virginia,2018,9
+VA,Virginia,2018,10
+VA,Virginia,2018,11
+VA,Virginia,2018,12
+VA,Virginia,2019,1
+VA,Virginia,2019,2
+VA,Virginia,2019,3
+VA,Virginia,2019,4
+VA,Virginia,2019,5
+VA,Virginia,2019,6
+VA,Virginia,2019,7
+VA,Virginia,2019,8
+VA,Virginia,2019,9
+VA,Virginia,2019,10
+VA,Virginia,2019,11
+VA,Virginia,2019,12
+VA,Virginia,2020,1
+VA,Virginia,2020,2
+VA,Virginia,2020,3
+VA,Virginia,2020,4
+VA,Virginia,2020,5
+VA,Virginia,2020,6
+VA,Virginia,2020,7
+VA,Virginia,2020,8
+VA,Virginia,2020,9
+VA,Virginia,2020,10
+VA,Virginia,2020,11
+VA,Virginia,2020,12
+VA,Virginia,2021,1
+VA,Virginia,2021,2
+VA,Virginia,2021,3
+VA,Virginia,2021,4
+VA,Virginia,2021,5
+VA,Virginia,2021,6
+VA,Virginia,2021,7
+VA,Virginia,2021,8
+VA,Virginia,2021,9
+VA,Virginia,2021,10
+VA,Virginia,2021,11
+VA,Virginia,2021,12
+VA,Virginia,2022,1
+VA,Virginia,2022,2
+VA,Virginia,2022,3
+VA,Virginia,2022,4
+VA,Virginia,2022,5
+VA,Virginia,2022,6
+VA,Virginia,2022,7
+VA,Virginia,2022,8
+VA,Virginia,2022,9
+VA,Virginia,2022,10
+VA,Virginia,2022,11
+VA,Virginia,2022,12
+VA,Virginia,2023,1
+VA,Virginia,2023,2
+VA,Virginia,2023,3
+VA,Virginia,2023,4
+VA,Virginia,2023,5
+VA,Virginia,2023,6
+VA,Virginia,2023,7
+VA,Virginia,2023,8
+VA,Virginia,2023,9
+VA,Virginia,2023,10
+VA,Virginia,2023,11
+VA,Virginia,2023,12
+VA,Virginia,2024,1
+VA,Virginia,2024,2
+VA,Virginia,2024,3
+VA,Virginia,2024,4
+VA,Virginia,2024,5
+VA,Virginia,2024,6
+VA,Virginia,2024,7
+VA,Virginia,2024,8
+VA,Virginia,2024,9
+VA,Virginia,2024,10
+VA,Virginia,2024,11
+VA,Virginia,2024,12
+VA,Virginia,2025,1
+VA,Virginia,2025,2
+VA,Virginia,2025,3
+VA,Virginia,2025,4
+VA,Virginia,2025,5
+VA,Virginia,2025,6
+VA,Virginia,2025,7
+VA,Virginia,2025,8
+WA,Washington,2018,1
+WA,Washington,2018,2
+WA,Washington,2018,3
+WA,Washington,2018,4
+WA,Washington,2018,5
+WA,Washington,2018,6
+WA,Washington,2018,7
+WA,Washington,2018,8
+WA,Washington,2018,9
+WA,Washington,2018,10
+WA,Washington,2018,11
+WA,Washington,2018,12
+WA,Washington,2019,1
+WA,Washington,2019,2
+WA,Washington,2019,3
+WA,Washington,2019,4
+WA,Washington,2019,5
+WA,Washington,2019,6
+WA,Washington,2019,7
+WA,Washington,2019,8
+WA,Washington,2019,9
+WA,Washington,2019,10
+WA,Washington,2019,11
+WA,Washington,2019,12
+WA,Washington,2020,1
+WA,Washington,2020,2
+WA,Washington,2020,3
+WA,Washington,2020,4
+WA,Washington,2020,5
+WA,Washington,2020,6
+WA,Washington,2020,7
+WA,Washington,2020,8
+WA,Washington,2020,9
+WA,Washington,2020,10
+WA,Washington,2020,11
+WA,Washington,2020,12
+WA,Washington,2021,1
+WA,Washington,2021,2
+WA,Washington,2021,3
+WA,Washington,2021,4
+WA,Washington,2021,5
+WA,Washington,2021,6
+WA,Washington,2021,7
+WA,Washington,2021,8
+WA,Washington,2021,9
+WA,Washington,2021,10
+WA,Washington,2021,11
+WA,Washington,2021,12
+WA,Washington,2022,1
+WA,Washington,2022,2
+WA,Washington,2022,3
+WA,Washington,2022,4
+WA,Washington,2022,5
+WA,Washington,2022,6
+WA,Washington,2022,7
+WA,Washington,2022,8
+WA,Washington,2022,9
+WA,Washington,2022,10
+WA,Washington,2022,11
+WA,Washington,2022,12
+WA,Washington,2023,1
+WA,Washington,2023,2
+WA,Washington,2023,3
+WA,Washington,2023,4
+WA,Washington,2023,5
+WA,Washington,2023,6
+WA,Washington,2023,7
+WA,Washington,2023,8
+WA,Washington,2023,9
+WA,Washington,2023,10
+WA,Washington,2023,11
+WA,Washington,2023,12
+WA,Washington,2024,1
+WA,Washington,2024,2
+WA,Washington,2024,3
+WA,Washington,2024,4
+WA,Washington,2024,5
+WA,Washington,2024,6
+WA,Washington,2024,7
+WA,Washington,2024,8
+WA,Washington,2024,9
+WA,Washington,2024,10
+WA,Washington,2024,11
+WA,Washington,2024,12
+WA,Washington,2025,1
+WA,Washington,2025,2
+WA,Washington,2025,3
+WA,Washington,2025,4
+WA,Washington,2025,5
+WA,Washington,2025,6
+WA,Washington,2025,7
+WA,Washington,2025,8
+WV,West Virginia,2018,1
+WV,West Virginia,2018,2
+WV,West Virginia,2018,3
+WV,West Virginia,2018,4
+WV,West Virginia,2018,5
+WV,West Virginia,2018,6
+WV,West Virginia,2018,7
+WV,West Virginia,2018,8
+WV,West Virginia,2018,9
+WV,West Virginia,2018,10
+WV,West Virginia,2018,11
+WV,West Virginia,2018,12
+WV,West Virginia,2019,1
+WV,West Virginia,2019,2
+WV,West Virginia,2019,3
+WV,West Virginia,2019,4
+WV,West Virginia,2019,5
+WV,West Virginia,2019,6
+WV,West Virginia,2019,7
+WV,West Virginia,2019,8
+WV,West Virginia,2019,9
+WV,West Virginia,2019,10
+WV,West Virginia,2019,11
+WV,West Virginia,2019,12
+WV,West Virginia,2020,1
+WV,West Virginia,2020,2
+WV,West Virginia,2020,3
+WV,West Virginia,2020,4
+WV,West Virginia,2020,5
+WV,West Virginia,2020,6
+WV,West Virginia,2020,7
+WV,West Virginia,2020,8
+WV,West Virginia,2020,9
+WV,West Virginia,2020,10
+WV,West Virginia,2020,11
+WV,West Virginia,2020,12
+WV,West Virginia,2021,1
+WV,West Virginia,2021,2
+WV,West Virginia,2021,3
+WV,West Virginia,2021,4
+WV,West Virginia,2021,5
+WV,West Virginia,2021,6
+WV,West Virginia,2021,7
+WV,West Virginia,2021,8
+WV,West Virginia,2021,9
+WV,West Virginia,2021,10
+WV,West Virginia,2021,11
+WV,West Virginia,2021,12
+WV,West Virginia,2022,1
+WV,West Virginia,2022,2
+WV,West Virginia,2022,3
+WV,West Virginia,2022,4
+WV,West Virginia,2022,5
+WV,West Virginia,2022,6
+WV,West Virginia,2022,7
+WV,West Virginia,2022,8
+WV,West Virginia,2022,9
+WV,West Virginia,2022,10
+WV,West Virginia,2022,11
+WV,West Virginia,2022,12
+WV,West Virginia,2023,1
+WV,West Virginia,2023,2
+WV,West Virginia,2023,3
+WV,West Virginia,2023,4
+WV,West Virginia,2023,5
+WV,West Virginia,2023,6
+WV,West Virginia,2023,7
+WV,West Virginia,2023,8
+WV,West Virginia,2023,9
+WV,West Virginia,2023,10
+WV,West Virginia,2023,11
+WV,West Virginia,2023,12
+WV,West Virginia,2024,1
+WV,West Virginia,2024,2
+WV,West Virginia,2024,3
+WV,West Virginia,2024,4
+WV,West Virginia,2024,5
+WV,West Virginia,2024,6
+WV,West Virginia,2024,7
+WV,West Virginia,2024,8
+WV,West Virginia,2024,9
+WV,West Virginia,2024,10
+WV,West Virginia,2024,11
+WV,West Virginia,2024,12
+WV,West Virginia,2025,1
+WV,West Virginia,2025,2
+WV,West Virginia,2025,3
+WV,West Virginia,2025,4
+WV,West Virginia,2025,5
+WV,West Virginia,2025,6
+WV,West Virginia,2025,7
+WV,West Virginia,2025,8
+WI,Wisconsin,2018,1
+WI,Wisconsin,2018,2
+WI,Wisconsin,2018,3
+WI,Wisconsin,2018,4
+WI,Wisconsin,2018,5
+WI,Wisconsin,2018,6
+WI,Wisconsin,2018,7
+WI,Wisconsin,2018,8
+WI,Wisconsin,2018,9
+WI,Wisconsin,2018,10
+WI,Wisconsin,2018,11
+WI,Wisconsin,2018,12
+WI,Wisconsin,2019,1
+WI,Wisconsin,2019,2
+WI,Wisconsin,2019,3
+WI,Wisconsin,2019,4
+WI,Wisconsin,2019,5
+WI,Wisconsin,2019,6
+WI,Wisconsin,2019,7
+WI,Wisconsin,2019,8
+WI,Wisconsin,2019,9
+WI,Wisconsin,2019,10
+WI,Wisconsin,2019,11
+WI,Wisconsin,2019,12
+WI,Wisconsin,2020,1
+WI,Wisconsin,2020,2
+WI,Wisconsin,2020,3
+WI,Wisconsin,2020,4
+WI,Wisconsin,2020,5
+WI,Wisconsin,2020,6
+WI,Wisconsin,2020,7
+WI,Wisconsin,2020,8
+WI,Wisconsin,2020,9
+WI,Wisconsin,2020,10
+WI,Wisconsin,2020,11
+WI,Wisconsin,2020,12
+WI,Wisconsin,2021,1
+WI,Wisconsin,2021,2
+WI,Wisconsin,2021,3
+WI,Wisconsin,2021,4
+WI,Wisconsin,2021,5
+WI,Wisconsin,2021,6
+WI,Wisconsin,2021,7
+WI,Wisconsin,2021,8
+WI,Wisconsin,2021,9
+WI,Wisconsin,2021,10
+WI,Wisconsin,2021,11
+WI,Wisconsin,2021,12
+WI,Wisconsin,2022,1
+WI,Wisconsin,2022,2
+WI,Wisconsin,2022,3
+WI,Wisconsin,2022,4
+WI,Wisconsin,2022,5
+WI,Wisconsin,2022,6
+WI,Wisconsin,2022,7
+WI,Wisconsin,2022,8
+WI,Wisconsin,2022,9
+WI,Wisconsin,2022,10
+WI,Wisconsin,2022,11
+WI,Wisconsin,2022,12
+WI,Wisconsin,2023,1
+WI,Wisconsin,2023,2
+WI,Wisconsin,2023,3
+WI,Wisconsin,2023,4
+WI,Wisconsin,2023,5
+WI,Wisconsin,2023,6
+WI,Wisconsin,2023,7
+WI,Wisconsin,2023,8
+WI,Wisconsin,2023,9
+WI,Wisconsin,2023,10
+WI,Wisconsin,2023,11
+WI,Wisconsin,2023,12
+WI,Wisconsin,2024,1
+WI,Wisconsin,2024,2
+WI,Wisconsin,2024,3
+WI,Wisconsin,2024,4
+WI,Wisconsin,2024,5
+WI,Wisconsin,2024,6
+WI,Wisconsin,2024,7
+WI,Wisconsin,2024,8
+WI,Wisconsin,2024,9
+WI,Wisconsin,2024,10
+WI,Wisconsin,2024,11
+WI,Wisconsin,2024,12
+WI,Wisconsin,2025,1
+WI,Wisconsin,2025,2
+WI,Wisconsin,2025,3
+WI,Wisconsin,2025,4
+WI,Wisconsin,2025,5
+WI,Wisconsin,2025,6
+WI,Wisconsin,2025,7
+WI,Wisconsin,2025,8
+WY,Wyoming,2018,1
+WY,Wyoming,2018,2
+WY,Wyoming,2018,3
+WY,Wyoming,2018,4
+WY,Wyoming,2018,5
+WY,Wyoming,2018,6
+WY,Wyoming,2018,7
+WY,Wyoming,2018,8
+WY,Wyoming,2018,9
+WY,Wyoming,2018,10
+WY,Wyoming,2018,11
+WY,Wyoming,2018,12
+WY,Wyoming,2019,1
+WY,Wyoming,2019,2
+WY,Wyoming,2019,3
+WY,Wyoming,2019,4
+WY,Wyoming,2019,5
+WY,Wyoming,2019,6
+WY,Wyoming,2019,7
+WY,Wyoming,2019,8
+WY,Wyoming,2019,9
+WY,Wyoming,2019,10
+WY,Wyoming,2019,11
+WY,Wyoming,2019,12
+WY,Wyoming,2020,1
+WY,Wyoming,2020,2
+WY,Wyoming,2020,3
+WY,Wyoming,2020,4
+WY,Wyoming,2020,5
+WY,Wyoming,2020,6
+WY,Wyoming,2020,7
+WY,Wyoming,2020,8
+WY,Wyoming,2020,9
+WY,Wyoming,2020,10
+WY,Wyoming,2020,11
+WY,Wyoming,2020,12
+WY,Wyoming,2021,1
+WY,Wyoming,2021,2
+WY,Wyoming,2021,3
+WY,Wyoming,2021,4
+WY,Wyoming,2021,5
+WY,Wyoming,2021,6
+WY,Wyoming,2021,7
+WY,Wyoming,2021,8
+WY,Wyoming,2021,9
+WY,Wyoming,2021,10
+WY,Wyoming,2021,11
+WY,Wyoming,2021,12
+WY,Wyoming,2022,1
+WY,Wyoming,2022,2
+WY,Wyoming,2022,3
+WY,Wyoming,2022,4
+WY,Wyoming,2022,5
+WY,Wyoming,2022,6
+WY,Wyoming,2022,7
+WY,Wyoming,2022,8
+WY,Wyoming,2022,9
+WY,Wyoming,2022,10
+WY,Wyoming,2022,11
+WY,Wyoming,2022,12
+WY,Wyoming,2023,1
+WY,Wyoming,2023,2
+WY,Wyoming,2023,3
+WY,Wyoming,2023,4
+WY,Wyoming,2023,5
+WY,Wyoming,2023,6
+WY,Wyoming,2023,7
+WY,Wyoming,2023,8
+WY,Wyoming,2023,9
+WY,Wyoming,2023,10
+WY,Wyoming,2023,11
+WY,Wyoming,2023,12
+WY,Wyoming,2024,1
+WY,Wyoming,2024,2
+WY,Wyoming,2024,3
+WY,Wyoming,2024,4
+WY,Wyoming,2024,5
+WY,Wyoming,2024,6
+WY,Wyoming,2024,7
+WY,Wyoming,2024,8
+WY,Wyoming,2024,9
+WY,Wyoming,2024,10
+WY,Wyoming,2024,11
+WY,Wyoming,2024,12
+WY,Wyoming,2025,1
+WY,Wyoming,2025,2
+WY,Wyoming,2025,3
+WY,Wyoming,2025,4
+WY,Wyoming,2025,5
+WY,Wyoming,2025,6
+WY,Wyoming,2025,7
+WY,Wyoming,2025,8
