@@ -49,6 +49,11 @@ EXTRACTS = {
         "variables": {**{k: {} for k in ["STATEFIP", "COUNTYICP", "HISTID", "AGE", "BPL", "EDUC", "INCWAGE", "OCCSCORE",
                                          "OWNERSHP", "LABFORCE", "URBAN"]},
                       "RACE": {"caseSelections": {"general": ["2"]}}, "SEX": {"caseSelections": {"general": ["1"]}}}},
+    # 1870 full count, Black population of the eleven former Confederate states: wider Study B sample
+    "fc1870_south_black": {**spec("cwf: 1870 full count, Black population, South", ["us1870c"], []),
+        "variables": {**{k: {} for k in ["COUNTYICP", "HISTID", "AGE", "SEX", "BPL", "RELATE", "OCC1950", "OCCSCORE",
+                                         "REALPROP", "PERSPROP", "LIT", "SCHOOL", "FARM"]},
+                      "STATEFIP": {"caseSelections": {"general": SOUTH}}, "RACE": {"caseSelections": {"general": ["2"]}}}},
 }
 LOG = OUT / "extracts.json"
 
