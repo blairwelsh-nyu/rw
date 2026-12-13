@@ -129,3 +129,26 @@ full counts without names, and Census Linking Project crosswalks.
 - **Reading.** Small, descriptive differences, not corrected for 22 tests and resting on 18
   clusters. They cannot separate the effect of Klan violence from the effect of federal
   intervention or from pre-existing differences between upcountry and neighbouring counties.
+
+## Klan violence versus federal intervention (added)
+
+`code/10_klan_hearings_sc.py`, `code/11_studyB_contrasts.py`.
+
+- **Hearing transcripts do not rank counties.** In the three South Carolina volumes, 138 testimony
+  blocks were detected (the OCR misses many headers) and 61 contain a first-person attack report.
+  Of the 41 that could be placed in a county, 35 are from Spartanburg, where the committee sat.
+- **Contrasts run instead**, on Black males aged 0–40 in 1870 with valid links:
+
+| Contrast | Literate 1880 | Literate 1900 | Occupational score 1900 | Owns home 1900 |
+|---|---|---|---|---|
+| Core Klan counties (Spartanburg, York, Union) vs adjacent | −6.0 pts (p = 0.006) | −1.2 (p = 0.42) | −0.1 (p = 0.53) | −0.8 pts (p = 0.75) |
+| Other six suspension counties vs adjacent | −3.8 (p = 0.03) | −2.6 (p = 0.06) | −0.35 (p = 0.006) | −3.6 (p = 0.001) |
+| Marion vs its neighbours | +2.1 (p = 0.31) | +3.4 | −0.6 | −3.7 (p = 0.12) |
+
+- **Pre-period check** (`studyB_sc_literacy_check.csv`): among the same men aged 10 or more in 1870,
+  recorded 1870 literacy was not lower in the Klan counties (core +7 points, other six +4, both far
+  from significant). Among children under 10 in 1870, the 1880 gap is −7.1 points in the core
+  counties (p = 0.01), −4.2 in the other six (p = 0.17) and −0.5 in Marion.
+- **Reading.** The 1880 literacy gap scales with how bad Klan violence was and is absent in Marion,
+  which is what a schooling-disruption story predicts. Economic outcomes in 1900 do not follow that
+  ordering. Marion is a single county, so its standard errors are not reliable.

@@ -84,5 +84,5 @@ not its overall death rate.
 - **Family panel and estimates on sons.** Not attempted: the link rate is too low and too noisy.
 - **Regiment battle histories.** Not built; the National Park Service file has free-text unit
   histories only.
-- **Next step.** Repeat the pilot on a roster organised by county with ages: Georgia (Henderson)
-  or North Carolina (Moore, or the modern roster by permission).
+- **Next step taken.** The pilot was repeated on North Carolina (Moore 1882), which records county
+  for 86% of men and links at about 32%. See `studyA_pilot_nc.md`.
