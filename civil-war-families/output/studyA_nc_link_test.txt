@@ -1,0 +1,39 @@
+roster entries in analysis sample: 91133 | own county mapped: 78105 | own or company county: 84868
+census counties covered by roster: 1.00
+
+White men aged 13-45 in the 1860 1% sample: North Carolina 1571 | other Confederate states 11628
+  unique name-and-county match: 0.231 (363 men)
+  placebo, same men in a wrong NC county: 0.046 | false share 0.20
+  placebo, men from other states in a random NC county: 0.042 | false share 0.18
+
+Soldier-side link rate (unique matches x 100 / roster entries): gross 39.8% | net of false matches 31.8% to 32.6%
+  per entry with a county: gross 43.7%   (bar in the brief: about 15%)
+
+Balance sample: 363 uniquely linked men in 258 companies of 30+, 81 counties
+  joint test, all deaths, county FE + enlistment year: F=1.45 p=0.216
+  joint test, combat deaths, county FE + enlistment year: F=0.84 p=0.503
+      outcome     trait                        spec   coef    se     p   n
+   all deaths ln_wealth                         raw  0.034 0.063 0.583 363
+   all deaths ln_wealth                   county FE  0.003 0.075 0.973 363
+   all deaths ln_wealth county FE + enlistment year -0.018 0.072 0.803 363
+   all deaths owns_land                         raw  0.017 0.057 0.763 363
+   all deaths owns_land                   county FE -0.015 0.063 0.815 363
+   all deaths owns_land county FE + enlistment year -0.019 0.058 0.738 363
+   all deaths      farm                         raw  0.065 0.053 0.226 363
+   all deaths      farm                   county FE  0.086 0.051 0.088 363
+   all deaths      farm county FE + enlistment year  0.092 0.050 0.067 363
+   all deaths       age                         raw -0.113 0.048 0.019 363
+   all deaths       age                   county FE -0.030 0.044 0.493 363
+   all deaths       age county FE + enlistment year -0.011 0.040 0.787 363
+combat deaths ln_wealth                         raw  0.078 0.056 0.163 363
+combat deaths ln_wealth                   county FE  0.069 0.077 0.369 363
+combat deaths ln_wealth county FE + enlistment year  0.057 0.075 0.449 363
+combat deaths owns_land                         raw  0.070 0.053 0.186 363
+combat deaths owns_land                   county FE  0.052 0.065 0.423 363
+combat deaths owns_land county FE + enlistment year  0.049 0.060 0.418 363
+combat deaths      farm                         raw  0.040 0.052 0.438 363
+combat deaths      farm                   county FE  0.097 0.057 0.087 363
+combat deaths      farm county FE + enlistment year  0.100 0.056 0.073 363
+combat deaths       age                         raw -0.080 0.047 0.090 363
+combat deaths       age                   county FE -0.035 0.047 0.459 363
+combat deaths       age county FE + enlistment year -0.021 0.044 0.636 363
