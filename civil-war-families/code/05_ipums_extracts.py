@@ -54,6 +54,12 @@ EXTRACTS = {
         "variables": {**{k: {} for k in ["COUNTYICP", "HISTID", "AGE", "SEX", "BPL", "RELATE", "OCC1950", "OCCSCORE",
                                          "REALPROP", "PERSPROP", "LIT", "SCHOOL", "FARM"]},
                       "STATEFIP": {"caseSelections": {"general": SOUTH}}, "RACE": {"caseSelections": {"general": ["2"]}}}},
+    # 1860 and 1870 full counts, white population of the six hearing states: county "missing men" measure
+    **{f"fc{y}_six_white": {**spec(f"cwf: {y} full count, white population, six states", [smp], []),
+        "variables": {**{k: {} for k in ["COUNTYICP", "AGE", "SEX", "BPL"]},
+                      "STATEFIP": {"caseSelections": {"general": ["01", "12", "13", "28", "37", "45"]}},
+                      "RACE": {"caseSelections": {"general": ["1"]}}}}
+       for y, smp in [(1860, "us1860c"), (1870, "us1870c")]},
 }
 LOG = OUT / "extracts.json"
 
