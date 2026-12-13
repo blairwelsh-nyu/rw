@@ -1,0 +1,11 @@
+roster entries: 84533 | with a residence: 19978 | mapped to a parish: 14514
+companies with an inferred home parish: 282 | entries with own or company parish: 28616 | share of home parishes that are Orleans: 0.33
+census parishes covered by the roster mapping: 1.00 of men
+Louisiana white men 13-45 in the 1% sample: 1045
+  unique name-and-parish match: 0.089 (93 men) | placebo (shuffled parish): 0.051
+  implied false-match share among unique matches: 0.57
+  unique matches x 100 / roster entries with a parish: 32.7%
+  unique matches x 100 / all roster entries: 11.0%
+  New Orleans        men   527 | unique match 0.097 | wrong-parish placebo 0.012 | false share 0.13
+  rest of Louisiana  men   518 | unique match 0.081 | wrong-parish placebo 0.046 | false share 0.57
+  all                men  1045 | unique match 0.089 | wrong-parish placebo 0.029 | false share 0.33

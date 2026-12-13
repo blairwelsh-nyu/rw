@@ -193,7 +193,7 @@ def parse_entry(e):
             en_place = place.strip(" .,")[:50]
     fate, fdate, last = classify(e)
     res = ""
-    mres = re.search(r"\bRes[.,]\s+([^.]{2,40}?)(?:\s+Par\b|,\s*La|\.)", e)
+    mres = re.search(r"\bRes[.,]+\s+((?:St\.\s*)?[^.]{2,40}?)(?:\s+Par\b|,\s*La|\.)", e)
     if mres:
         res = mres.group(1).strip(" ,")
     born = ""

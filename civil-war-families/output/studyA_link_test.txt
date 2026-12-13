@@ -1,0 +1,39 @@
+roster entries with usable name: 83695
+
+White men aged 13-45 in the 1860 1% sample: Louisiana 1045 | other ten Confederate states (placebo) 12154
+  any roster match           Louisiana 0.437 | placebo 0.467 | difference -0.030
+  exactly one roster name    Louisiana 0.146 | placebo 0.129 | difference 0.017
+  uniquely matched Louisiana men: 153 | implied share that are false matches: 0.88
+
+Soldier-side link rate (unique matches x 100 / roster entries):
+  gross: 18.3% of all entries | net of false matches: 2.1%
+  (the roster counts the same man once per unit, so entries overstate men)
+
+Linked men in companies of 30+ (balance sample): 53 | companies: 48
+  joint F-test, all deaths, parish FE: F=2.08 p=0.097
+  joint F-test, combat deaths, parish FE: F=3.05 p=0.025
+      outcome       trait      spec   coef    se     p  n
+   all deaths   ln_wealth       raw  0.123 0.165 0.456 53
+   all deaths   ln_wealth parish FE  0.307 0.217 0.157 53
+   all deaths   owns_land       raw -0.003 0.136 0.984 53
+   all deaths   owns_land parish FE  0.229 0.282 0.418 53
+   all deaths        farm       raw -0.098 0.148 0.507 53
+   all deaths        farm parish FE  0.140 0.475 0.768 53
+   all deaths     foreign       raw  0.286 0.127 0.024 53
+   all deaths     foreign parish FE  0.420 0.195 0.031 53
+   all deaths         AGE       raw  0.175 0.149 0.241 53
+   all deaths         AGE parish FE  0.047 0.225 0.834 53
+   all deaths new_orleans       raw  0.071 0.131 0.585 53
+   all deaths new_orleans parish FE -0.022 0.083 0.792 53
+combat deaths   ln_wealth       raw  0.261 0.136 0.056 53
+combat deaths   ln_wealth parish FE  0.557 0.271 0.040 53
+combat deaths   owns_land       raw  0.014 0.143 0.919 53
+combat deaths   owns_land parish FE  0.486 0.381 0.201 53
+combat deaths        farm       raw -0.156 0.139 0.261 53
+combat deaths        farm parish FE  0.110 0.401 0.783 53
+combat deaths     foreign       raw  0.382 0.158 0.016 53
+combat deaths     foreign parish FE  0.281 0.263 0.285 53
+combat deaths         AGE       raw  0.038 0.113 0.739 53
+combat deaths         AGE parish FE -0.031 0.222 0.891 53
+combat deaths new_orleans       raw  0.278 0.132 0.035 53
+combat deaths new_orleans parish FE -0.031 0.097 0.745 53
