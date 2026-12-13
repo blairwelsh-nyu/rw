@@ -1,5 +1,5 @@
 FIRST LOOK: Civil War losses, Reconstruction violence, and family trajectories
-13 December 2026 (third update: North Carolina pilot and Klan-violence contrasts)
+13 December 2026 (fourth update: Study B across six states, followed to 1940)
 
 VERDICTS
 
@@ -12,12 +12,13 @@ Study A (inherited loss): GO on feasibility, using North Carolina, with two open
   Building the family panel still needs census names for everyone, which means the IPUMS
   restricted licence.
 
-Study B (victims' side): GO for the South Carolina county design; the named-victim design stays
-  out of reach on public data.
-  About 7,000 Black males from the nine Klan counties and 7,400 from adjacent counties are
-  followed to 1880 with valid links, and 3,700 and 4,400 to 1900. First estimates point to lower
-  literacy in 1880 where Klan violence was worst and no such gap in Marion, the county put under
-  federal suspension by mistake. This is suggestive, not established.
+Study B (victims' side): GO on feasibility at county level; the first results are weak.
+  The panel can be built from public data: 1.15 million Black males in six states in 1870,
+  163,000 followed to 1880, 89,000 to 1900, and 11,900 of their sons found in 1940. Men from
+  the counties with the most Klan testimony held slightly lower-ranked jobs in 1880 and 1900
+  and were slightly less likely to own a home in 1900. Their sons show no detectable difference
+  in 1940. The South Carolina literacy gap does not appear across the six states. None of this
+  is causal, and the named-victim design stays out of reach on public data.
 
 STUDY A
 
@@ -112,3 +113,20 @@ HANDLING
 
 No names, census microdata or credentials are committed. Code, notes and aggregate tables are in
 the public rw repository, at the PI's direction, on branch claude/busy-turing-h2mc1j.
+
+STUDY B, SIX STATES TO 1940 (fourth update)
+- Exposure: how often a county is named near a word for violence in the 1872 Klan hearings,
+  per Black male, ranked within state. "Heavy" = top tenth of counties in each state (45).
+- Heavy and other counties look alike in 1870 on literacy, land and farm residence.
+- Heavy-county men, relative to others in the same state:
+    occupational score 1880  -0.31 on a mean of 13.3 (p = 0.001)
+    occupational score 1900  -0.20 on a mean of 15.8 (p = 0.02)
+    owns home 1900           -1.3 points on 25.6% (p = 0.07)
+    literate 1880            -1.0 point (p = 0.18); literate 1900 -0.4 (p = 0.52)
+- Their sons in 1940 (11,868 sons, 1,672 from heavy counties): schooling -0.01 years
+  (p = 0.91), wages -1.5% (p = 0.71), home ownership -1.4 points (p = 0.16), left the South
+  +0.6 points (p = 0.66). Effects beyond about 0.2 years of schooling or 8% of wages are ruled out.
+- Why the estimates may understate: the index partly records where the committee sat, and
+  noisy links pull everything toward zero. Why they may overstate: twelve outcomes, no
+  correction, no design that isolates violence from county traits.
+- Plot: output/studyB_south_coefplot.png

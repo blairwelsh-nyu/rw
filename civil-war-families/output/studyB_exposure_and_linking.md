@@ -152,3 +152,56 @@ full counts without names, and Census Linking Project crosswalks.
 - **Reading.** The 1880 literacy gap scales with how bad Klan violence was and is absent in Marion,
   which is what a schooling-disruption story predicts. Economic outcomes in 1900 do not follow that
   ordering. Marion is a single county, so its standard errors are not reliable.
+
+## Six states, followed to 1940 (added)
+
+`code/15_klan_hearings_index.py`, `code/16_build_south_panel.py`, `code/17_studyB_south_estimates.py`.
+Outputs: `studyB_south_sample.csv`, `studyB_south_estimates.csv`, `studyB_south_coefplot.png`.
+
+- **Exposure.** For each 1870 county in Alabama, Florida, Georgia, Mississippi, North Carolina and
+  South Carolina, the number of times the county is named near a word for violence in the 1872
+  Klan hearing volumes, per 1,000 Black males, logged and standardised within state. "Heavy" is the
+  top tenth of counties within each state (45 counties). 419 of 422 counties matched.
+- **Sample.** 1,150,951 Black males in 1870. Valid links (Black at destination): 163,454 to 1880
+  and 88,933 to 1900. In the 1900 households of linked heads there are 118,964 Black sons; 11,868
+  of them are found as Black men in 1940 (10,300 fathers). Of those sons, 1,672 come from
+  heavy-Klan counties.
+- **1870 balance.** Within state, heavy counties do not differ on recorded 1870 literacy
+  (−1.0 point, p = 0.60), land ownership (−0.6, p = 0.34) or farm residence (−4.5, p = 0.27).
+  The link rate to 1880 is 0.7 points higher (p = 0.07).
+- **Estimates** (heavy vs other counties in the same state; ages 0–40 in 1870; 1870 individual and
+  county controls; standard errors clustered on county):
+
+| Outcome | Mean | Heavy county | p | N |
+|---|---|---|---|---|
+| Literate, 1880 | 0.276 | −0.010 | 0.18 | 145,057 |
+| Left 1870 county by 1880 | 0.493 | −0.024 | 0.09 | 147,324 |
+| Occupational score, 1880 | 13.3 | −0.31 | 0.001 | 127,375 |
+| Literate, 1900 | 0.447 | −0.004 | 0.52 | 85,307 |
+| Occupational score, 1900 | 15.8 | −0.20 | 0.02 | 80,062 |
+| Owns home, 1900 | 0.256 | −0.013 | 0.07 | 84,284 |
+| Left the South by 1900 | 0.033 | −0.003 | 0.11 | 85,326 |
+| Sons: years of schooling, 1940 | 5.0 | −0.01 | 0.91 | 11,441 |
+| Sons: completed grade 8, 1940 | 0.095 | +0.006 | 0.43 | 11,441 |
+| Sons: log wage income, 1940 | 6.06 | −0.015 | 0.71 | 6,689 |
+| Sons: owns home, 1940 | 0.292 | −0.014 | 0.16 | 11,575 |
+| Sons: left the South by 1940 | 0.251 | +0.006 | 0.66 | 11,868 |
+
+  With the continuous index, occupational score in 1880 falls 0.15 per SD (p < 0.001) and home
+  ownership in 1900 falls 0.8 points per SD (p = 0.01); the other outcomes are not significant.
+- **Reading.** Men from heavy-Klan counties held slightly lower-ranked occupations in 1880 and
+  1900, about 2% of the mean, and were slightly less likely to own a home in 1900. Their sons show
+  no detectable difference in 1940. The 1940 confidence intervals rule out effects larger than
+  about 0.2 years of schooling or 8% of wages in either direction.
+- **The South Carolina literacy result does not generalise.** The 6-point literacy gap in 1880 at
+  the South Carolina boundary is 1 point and insignificant across six states.
+- **Limits.**
+  - The index measures where the committee took testimony as much as where violence happened.
+    It also misses spelling variants: Spartanburg scores 6 mentions because the OCR reads
+    "Spartanburgh".
+  - Links are noisy. Half of linked men appear to have changed county by 1880, which is too many,
+    and noise pulls every estimate toward zero.
+  - The 1940 sample is selected twice: the father must link 1870–1900 with a son at home, and the
+    son must link 1900–1940. It is 1% of the starting population.
+  - Twelve outcomes and two exposure measures were tested without correction.
+  - Not causal: no design separates Klan violence from whatever made a county a Klan county.
