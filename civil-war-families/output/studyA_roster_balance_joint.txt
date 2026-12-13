@@ -1,0 +1,1 @@
+joint F-test, all roster traits, FE + arm: companies=66 F=7.19 p=0.000

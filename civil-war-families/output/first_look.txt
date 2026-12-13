@@ -1,0 +1,85 @@
+FIRST LOOK: Civil War losses, Reconstruction violence, and family trajectories
+13 December 2026
+
+VERDICTS
+
+Study A (inherited loss): PARTIAL.
+  Individual fates exist publicly for Louisiana and company death rates can be built from them.
+  Linking soldiers to 1860 households has not been tested, because census names are not public.
+  The exogeneity test fails for all deaths and passes for combat deaths, on roster traits only.
+  A town-level version of the study already exists (Masera, Rosenberg and Walker).
+
+Study B (victims' side): PARTIAL.
+  County-level exposure is feasible. No named victim has been linked to the 1870 census, and the
+  public transcriptions hold too few named people to expect a few hundred links. The South Carolina
+  federal-intervention boundary is verified and can be studied without names, but linked sample
+  sizes there are untested.
+
+Neither verdict is final. Both turn on one thing not available in this session: census records
+with names.
+
+WHAT WAS DONE
+
+1. Prior work and access were reviewed. Most of that review rests on search summaries, because
+   publisher and archive sites were blocked; the note marks what was read directly.
+2. The Louisiana roster (Booth 1920, public domain) was downloaded and parsed: 84,533 entries,
+   47,687 volunteer soldiers with regiment and company, 442 companies of 30 men or more.
+3. Company death rates were computed. The average company lost 10% of its men (standard deviation
+   8 points). Three quarters of the variation is between regiments, not within them.
+4. A first exogeneity check was run using traits recorded in the roster.
+5. The Freedmen's Bureau outrage transcriptions were downloaded and counted: 815 incident records
+   and 690 named injured people in the pages that could be read as records.
+6. The 1871 South Carolina proclamations were read in full and the county list confirmed.
+
+WHAT WAS FOUND
+
+Study A
+- Has it been done? Partly. Masera, Rosenberg and Walker relate town-level battle exposure of
+  Confederate soldiers to later segregation, violence, monuments and naming. Nobody was found doing
+  it within families, with company death rates, or with Klan membership as an outcome. Their full
+  paper needs reading before going further.
+- Two county-level papers that use deaths directly find fewer lynchings (Larsen) and no effect on
+  monuments (Barcelo, Jensen and Peisakhin). The hypothesis is not a safe bet.
+- The death rate of a company is not random. Companies of farmers, of native-born men and of
+  younger men died at much higher rates, and all of that difference is disease. Deaths in battle
+  are not related to these traits, with one weak exception (labourers). The shock should be the
+  combat death rate.
+- This check used 66 to 88 companies for most traits and did not hold the home parish fixed.
+  It is a pointer, not the test asked for.
+
+Study B
+- Has it been done? Not found for 1865-76. Condra, Jones and Walsh (2025) do the same thing for
+  lynchings from 1880, which is both the template and the competition.
+- There is no ready-made file of named victims. Chyn, Haggag and Stuart have county counts for
+  1865-68 but have not posted them, and their paper is about Freedmen's Bureau offices.
+- Murdered victims do not appear in the 1870 census. Only survivors and witnesses can be linked.
+- The South Carolina boundary: nine counties were placed under suspension on 17 October 1871.
+  Marion was included by mistake, released on 3 November and replaced by Union on 10 November.
+- None of the three designs removes the targeting problem. The boundary design measures the effect
+  of federal intervention where violence was worst, which is a different question.
+
+WHAT COULD NOT BE DONE, AND WHAT IT NEEDS
+
+- Soldier-to-1860 link rates, census balance tables, first estimates on sons' outcomes, Black
+  link rates from 1870, and a coefficient plot for Study B. None exists yet.
+- A first look at link rates needs an IPUMS account and API key (free), for the 1% census samples
+  that carry names and for full-count extracts to merge with the public crosswalks.
+- The real studies need the IPUMS restricted licence for names (fee and waiting time unknown;
+  write to ipumsres@umn.edu).
+- Requests worth sending: Masera, Rosenberg and Walker (soldier file); Larsen (county deaths);
+  Chyn, Haggag and Stuart (county outrages); Ang and Chinoy (Klan rosters).
+
+DELIVERABLES STATUS
+
+  output/stage0_prior_work_and_access.md        done
+  output/confederate_fate_data_inventory.md     done
+  output/studyA_pilot_louisiana.md              fates and company rates done; linking not done
+  output/studyA_roster_balance.png              coefficient plot, Study A (roster traits)
+  output/studyB_exposure_and_linking.md         exposure done; linking not done
+  Study B coefficient plot                      not produced: there are no estimates to plot
+
+HANDLING
+
+Nothing is committed that contains names from the roster or the Bureau pages, census microdata or
+credentials. The project sits in a local git repository only; a private GitHub repository could not
+be created from this session.

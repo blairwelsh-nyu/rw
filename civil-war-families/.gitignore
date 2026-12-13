@@ -1,0 +1,10 @@
+# Never commit restricted census microdata, names from restricted files, or licensed databases.
+data/raw/*
+data/built/*
+!data/raw/.gitkeep
+!data/built/.gitkeep
+!data/raw/public/
+!data/built/aggregate/
+*.dta.gz
+.env
+__pycache__/
