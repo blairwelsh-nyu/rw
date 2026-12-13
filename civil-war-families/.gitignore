@@ -8,3 +8,4 @@ data/built/*
 *.dta.gz
 .env
 __pycache__/
+data/raw/public/klan_hearings/
