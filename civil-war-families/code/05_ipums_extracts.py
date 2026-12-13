@@ -43,6 +43,12 @@ EXTRACTS = {
         ["STATEFIP", "COUNTYICP", "HISTID", "AGE", "SEX", "RACE", "OCC1950", "OCCSCORE", "LIT", "FARM", "RELATE"]),
     "fc1900_us": spec("cwf: 1900 full count, outcomes", ["us1900m"],
         ["STATEFIP", "COUNTYICP", "HISTID", "AGE", "SEX", "RACE", "OCC1950", "OCCSCORE", "LIT", "FARM", "OWNERSHP", "RELATE"]),
+    # 1940 full count, Black males only: outcomes for sons and grandsons (education, wages, home ownership)
+    "fc1940_black_males": {**spec("cwf: 1940 full count, Black males, outcomes", ["us1940b"],
+        ["STATEFIP", "COUNTYICP", "HISTID", "AGE", "BPL", "EDUC", "INCWAGE", "OCCSCORE", "OWNERSHP", "LABFORCE", "URBAN"]),
+        "variables": {**{k: {} for k in ["STATEFIP", "COUNTYICP", "HISTID", "AGE", "BPL", "EDUC", "INCWAGE", "OCCSCORE",
+                                         "OWNERSHP", "LABFORCE", "URBAN"]},
+                      "RACE": {"caseSelections": {"general": ["2"]}}, "SEX": {"caseSelections": {"general": ["1"]}}}},
 }
 LOG = OUT / "extracts.json"
 
