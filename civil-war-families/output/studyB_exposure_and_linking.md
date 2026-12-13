@@ -98,3 +98,34 @@ reporting problem below.
   the Marion error is the one piece of as-good-as-random variation.
 - **Design 3** does not handle it. Bureau counts also rise where agents were present, a bias Chyn,
   Haggag and Stuart acknowledge.
+
+## South Carolina boundary: link rates and first estimates (added after census access)
+
+`code/08_studyB_sc_links.py`, `code/09_studyB_sc_outcomes.py`. Public data only: 1870, 1880 and 1900
+full counts without names, and Census Linking Project crosswalks.
+
+| 1870 county group | Black males | Linked to 1880 | Linked to 1900 |
+|---|---|---|---|
+| Nine suspension counties | 46,064 | 9,076 (19.7%) | 5,142 (11.2%) |
+| Adjacent counties | 55,476 | 9,822 (17.7%) | 6,043 (10.9%) |
+| Marion | 5,218 | 1,100 (21.1%) | 631 (12.1%) |
+| Rest of South Carolina | 94,585 | 15,401 (16.3%) | 9,613 (10.2%) |
+
+- **Balance in 1870** (`studyB_sc_balance.csv`): no significant treated-minus-adjacent difference in
+  literacy, schooling, farm residence, household land or occupational score. Linked men are three
+  years younger than unlinked men and slightly more likely to live in a land-owning household.
+- **Link quality.** 16% of 1880 links and 26% of 1900 links are to a record not marked Black and
+  were dropped. Among the rest, 45% appear to have changed county by 1880, which is too high to be
+  real; false links remain and attenuate estimates. The race-matched crosswalk variant should be
+  used next.
+- **First estimates** (`studyB_sc_estimates.csv`, `studyB_sc_coefplot.png`), treated minus adjacent,
+  controlling for age and 1870 household land and farm status, clustered on 18 counties:
+  - Men aged 18–40 in 1870: literacy −5.0 points in 1880 (p = 0.003) and −5.9 in 1900 (p = 0.006);
+    occupational score −0.5 in 1900 (p = 0.04); left 1870 county by 1900 −8.3 points (p = 0.03).
+  - Boys aged 0–17 in 1870: literacy −4.7 points in 1880 (p = 0.04), 0.0 in 1900; left South
+    Carolina by 1880 +1.9 points (p = 0.04); on a farm in 1880 −5.7 points (p = 0.02); household
+    owns home in 1900 −2.5 points (p = 0.05).
+  - All other outcomes are indistinguishable from zero.
+- **Reading.** Small, descriptive differences, not corrected for 22 tests and resting on 18
+  clusters. They cannot separate the effect of Klan violence from the effect of federal
+  intervention or from pre-existing differences between upcountry and neighbouring counties.

@@ -43,13 +43,18 @@ for yr, cols in [(1880, ["STATEFIP", "COUNTYICP", "AGE", "RACE", "LIT", "OCCSCOR
     print(yr, "linked", int(b[f"linked_{yr}"].sum()), "| found in extract", int(ok.sum()),
           "| recorded Black in %d: %.3f" % (yr, (b.loc[ok, f"RACE_{yr}"] == 2).mean()),
           "| age gap consistent (+-3): %.3f" % ((b.loc[ok, f"AGE_{yr}"] - b.loc[ok, "AGE"] - (yr - 1870)).abs() <= 3).mean())
+    # keep only links whose destination record is also Black: the standard crosswalk does not match on
+    # race, and a link to a non-Black record is almost certainly a false match
+    share_black = (b.loc[ok, f"RACE_{yr}"] == 2).groupby(b.loc[ok, "T"]).mean()
+    print("   share recorded Black at destination, adjacent / treated: %.3f / %.3f" % (share_black[0], share_black[1]))
+    ok = ok & (b[f"RACE_{yr}"] == 2)
     b[f"left_county_{yr}"] = np.where(ok, ((b[f"COUNTYICP_{yr}"] != b.COUNTYICP) | (b[f"STATEFIP_{yr}"] != 45)).astype(float), np.nan)
     b[f"left_sc_{yr}"] = np.where(ok, (b[f"STATEFIP_{yr}"] != 45).astype(float), np.nan)
     b[f"left_south_{yr}"] = np.where(ok, (~b[f"STATEFIP_{yr}"].isin(SOUTH)).astype(float), np.nan)
     b[f"literate_{yr}"] = np.where(ok & (b[f"LIT_{yr}"] > 0), (b[f"LIT_{yr}"] == 4).astype(float), np.nan)
     b[f"occscore_{yr}"] = np.where(ok & (b[f"OCCSCORE_{yr}"] > 0), b[f"OCCSCORE_{yr}"], np.nan)
     b[f"farm_{yr}"] = np.where(ok, (b[f"FARM_{yr}"] == 2).astype(float), np.nan)
-b["owns_home_1900"] = np.where(b.OWNERSHP_1900.isin([10, 11, 12, 13]), 1.0, np.where(b.OWNERSHP_1900.isin([20, 21, 22]), 0.0, np.nan))
+b["owns_home_1900"] = np.where((b.RACE_1900 == 2) & (b.OWNERSHP_1900 == 1), 1.0, np.where((b.RACE_1900 == 2) & (b.OWNERSHP_1900 == 2), 0.0, np.nan))
 
 OUTC = [("left_county_1880", "Left 1870 county by 1880"), ("left_sc_1880", "Left South Carolina by 1880"),
         ("literate_1880", "Literate, 1880"), ("occscore_1880", "Occupational score, 1880"), ("farm_1880", "Lives on farm, 1880"),

@@ -1,85 +1,92 @@
 FIRST LOOK: Civil War losses, Reconstruction violence, and family trajectories
-13 December 2026
+13 December 2026 (updated after census linking)
 
 VERDICTS
 
-Study A (inherited loss): PARTIAL.
-  Individual fates exist publicly for Louisiana and company death rates can be built from them.
-  Linking soldiers to 1860 households has not been tested, because census names are not public.
-  The exogeneity test fails for all deaths and passes for combat deaths, on roster traits only.
+Study A (inherited loss): PARTIAL, and Louisiana is the wrong pilot state.
+  Fates and company death rates can be built from a public Louisiana roster. But the roster
+  gives a name and sometimes a parish, rarely an age, and that is not enough to link soldiers
+  to 1860 households: about 11% of roster entries link, below the 15% bar, and a large share of
+  those links are false. Combat death rates pass a first exogeneity check; all-cause rates fail.
   A town-level version of the study already exists (Masera, Rosenberg and Walker).
 
-Study B (victims' side): PARTIAL.
-  County-level exposure is feasible. No named victim has been linked to the 1870 census, and the
-  public transcriptions hold too few named people to expect a few hundred links. The South Carolina
-  federal-intervention boundary is verified and can be studied without names, but linked sample
-  sizes there are untested.
-
-Neither verdict is final. Both turn on one thing not available in this session: census records
-with names.
+Study B (victims' side): GO on sample size for the South Carolina boundary design; PARTIAL overall.
+  About 9,100 Black males from the nine suspension counties and 9,800 from adjacent counties link
+  from 1870 to 1880, and 5,100 and 6,000 to 1900, using only public data. First estimates exist.
+  The comparison is not yet "clean": the counties were chosen because violence there was worst,
+  there are only 18 counties, and the adjacent-county list has not been checked against a map.
+  The named-victim design remains infeasible on public data.
 
 WHAT WAS DONE
 
-1. Prior work and access were reviewed. Most of that review rests on search summaries, because
-   publisher and archive sites were blocked; the note marks what was read directly.
-2. The Louisiana roster (Booth 1920, public domain) was downloaded and parsed: 84,533 entries,
-   47,687 volunteer soldiers with regiment and company, 442 companies of 30 men or more.
-3. Company death rates were computed. The average company lost 10% of its men (standard deviation
-   8 points). Three quarters of the variation is between regiments, not within them.
-4. A first exogeneity check was run using traits recorded in the roster.
-5. The Freedmen's Bureau outrage transcriptions were downloaded and counted: 815 incident records
-   and 690 named injured people in the pages that could be read as records.
-6. The 1871 South Carolina proclamations were read in full and the county list confirmed.
+1. Prior work and access reviewed. Much of this rests on search summaries; the note marks which.
+2. Louisiana roster (Booth 1920, public domain) parsed: 84,533 entries, 47,687 volunteer soldiers
+   with regiment and company, 442 companies of 30 men or more.
+3. Company death rates computed: mean 10%, standard deviation 8 points.
+4. Louisiana roster matched to the 1860 census 1% sample, which carries names.
+5. Freedmen's Bureau outrage transcriptions counted: 815 incident records, 690 named people.
+6. The 1871 South Carolina proclamations read in full and the county list confirmed.
+7. Black males in the 1870 South Carolina full count (201,343) linked to 1880 and 1900 with the
+   public Census Linking Project crosswalks; outcomes compared across the boundary.
 
-WHAT WAS FOUND
+STUDY A: WHAT WAS FOUND
 
-Study A
-- Has it been done? Partly. Masera, Rosenberg and Walker relate town-level battle exposure of
-  Confederate soldiers to later segregation, violence, monuments and naming. Nobody was found doing
-  it within families, with company death rates, or with Klan membership as an outcome. Their full
-  paper needs reading before going further.
-- Two county-level papers that use deaths directly find fewer lynchings (Larsen) and no effect on
-  monuments (Barcelo, Jensen and Peisakhin). The hypothesis is not a safe bet.
-- The death rate of a company is not random. Companies of farmers, of native-born men and of
-  younger men died at much higher rates, and all of that difference is disease. Deaths in battle
-  are not related to these traits, with one weak exception (labourers). The shock should be the
-  combat death rate.
-- This check used 66 to 88 companies for most traits and did not hold the home parish fixed.
-  It is a pointer, not the test asked for.
+- Prior work: partly done at town level. Nobody found doing it within families, with company
+  death rates, or with Klan membership as an outcome. Two county papers using deaths directly
+  find fewer lynchings (Larsen) and no effect on monuments (Barcelo, Jensen and Peisakhin).
+- Linking on name alone fails. 14.6% of military-age white Louisiana men in 1860 match exactly
+  one roster name, but so do 12.9% of men living in other Confederate states.
+- Linking on name and parish: 8.9% of Louisiana men match uniquely (93 men in the 1% sample),
+  equivalent to about 11% of roster entries. Between one in eight and over half of these are
+  false matches, depending on the placebo.
+- The limit is the roster, not the census. Full-count names from a restricted licence would not
+  fix it for Louisiana. Rosters organised by county with ages (Georgia, North Carolina) should
+  link better, and should be the next pilot.
+- Exogeneity, from roster traits: companies of farmers, native-born and younger men died at much
+  higher rates, all of it from disease. Combat deaths are unrelated to five of six traits. The
+  shock should be the combat death rate. The census version of this test had too few true links
+  to say anything.
 
-Study B
-- Has it been done? Not found for 1865-76. Condra, Jones and Walsh (2025) do the same thing for
-  lynchings from 1880, which is both the template and the competition.
-- There is no ready-made file of named victims. Chyn, Haggag and Stuart have county counts for
-  1865-68 but have not posted them, and their paper is about Freedmen's Bureau offices.
-- Murdered victims do not appear in the 1870 census. Only survivors and witnesses can be linked.
-- The South Carolina boundary: nine counties were placed under suspension on 17 October 1871.
-  Marion was included by mistake, released on 3 November and replaced by Union on 10 November.
-- None of the three designs removes the targeting problem. The boundary design measures the effect
-  of federal intervention where violence was worst, which is a different question.
+STUDY B: WHAT WAS FOUND
 
-WHAT COULD NOT BE DONE, AND WHAT IT NEEDS
+- Prior work: not found for 1865-76. Condra, Jones and Walsh (2025) do the same for lynchings
+  from 1880, which is both the template and the competition.
+- Link rates for Black males, 1870 to 1880: 19.7% treated, 17.7% adjacent. To 1900: about 11%.
+- Link quality: 16% of 1880 links and 26% of 1900 links land on a record not marked Black, so
+  they are false and were dropped. The remaining links still show county moves too often to be
+  believed (45% by 1880), so some false links remain. This adds noise to every estimate.
+- 1870 balance: no significant differences in literacy, schooling, farm residence, land or
+  occupation between treated and adjacent counties, with wide confidence intervals.
+- First estimates, treated minus adjacent (see output/studyB_sc_estimates.csv and the plot):
+    Men aged 18-40 in 1870: literacy 5 points lower in 1880 and 6 points lower in 1900;
+      occupational score slightly lower in 1900; less likely to have left their county.
+    Boys aged 0-17 in 1870: literacy 5 points lower in 1880 and no different in 1900; 2 points
+      more likely to have left South Carolina by 1880; 2.5 points less likely to own a home in 1900.
+  These are small, rest on 18 counties, and are not corrected for testing 22 outcomes. They are
+  descriptive. They do not show an effect of violence or of federal intervention.
+- Named victims: about 690 to 1,000 in public transcriptions; none linked, since the full count
+  has no public names. Murdered victims are not in the 1870 census at all.
 
-- Soldier-to-1860 link rates, census balance tables, first estimates on sons' outcomes, Black
-  link rates from 1870, and a coefficient plot for Study B. None exists yet.
-- A first look at link rates needs an IPUMS account and API key (free), for the 1% census samples
-  that carry names and for full-count extracts to merge with the public crosswalks.
-- The real studies need the IPUMS restricted licence for names (fee and waiting time unknown;
-  write to ipumsres@umn.edu).
-- Requests worth sending: Masera, Rosenberg and Walker (soldier file); Larsen (county deaths);
-  Chyn, Haggag and Stuart (county outrages); Ang and Chinoy (Klan rosters).
+WHAT IS STILL MISSING
 
-DELIVERABLES STATUS
+- Study A: a pilot state whose roster links at a usable rate; the census exogeneity test;
+  regiment battle histories; any estimate on sons.
+- Study B: a map check of adjacent counties; race-matched links; the Marion placebo; a design
+  that separates violence from intervention.
+- Both: reading the Masera, Rosenberg and Walker and Condra, Jones and Walsh papers in full.
 
-  output/stage0_prior_work_and_access.md        done
-  output/confederate_fate_data_inventory.md     done
-  output/studyA_pilot_louisiana.md              fates and company rates done; linking not done
-  output/studyA_roster_balance.png              coefficient plot, Study A (roster traits)
-  output/studyB_exposure_and_linking.md         exposure done; linking not done
-  Study B coefficient plot                      not produced: there are no estimates to plot
+DELIVERABLES
+
+  output/stage0_prior_work_and_access.md
+  output/confederate_fate_data_inventory.md
+  output/studyA_pilot_louisiana.md, studyA_link_test.txt, studyA_link_test_parish.txt
+  output/studyA_roster_balance.png            coefficient plot, Study A
+  output/studyB_exposure_and_linking.md
+  output/studyB_sc_link_rates.csv, studyB_sc_balance.csv, studyB_sc_estimates.csv
+  output/studyB_sc_coefplot.png               coefficient plot, Study B
 
 HANDLING
 
-Nothing is committed that contains names from the roster or the Bureau pages, census microdata or
-credentials. The project sits in a local git repository only; a private GitHub repository could not
-be created from this session.
+No names from the roster, the Bureau pages or the census, no census microdata and no credentials
+are committed. Code, notes and aggregate tables are in the public rw repository, at the PI's
+direction, on branch claude/busy-turing-h2mc1j.

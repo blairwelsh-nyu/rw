@@ -64,10 +64,25 @@ not its overall death rate.
   unknown. Larsen reports about a quarter unclassifiable from better sources.
 - A recorded death rate of about 10% is below the 15–20% usually cited for Confederate soldiers.
 
+## Link to the 1860 census (1% sample with names)
+
+`code/06_link_soldiers_1860.py`, `code/07_link_with_parish.py`.
+
+| Match rule | Louisiana men matched uniquely | Placebo | Reading |
+|---|---|---|---|
+| Name only | 14.6% (153 of 1,045) | 12.9% (men in other Confederate states) | About nine in ten unique matches are false |
+| Name and parish (own or company home parish) | 8.9% (93 men) | 2.9% wrong parish; 5.1% shuffled parish | One in eight to over half are false |
+
+- The name-and-parish rule links the equivalent of about 11% of roster entries, below the 15% bar.
+- Only 28,616 of 84,533 entries have an own or company parish. Ages exist for 5%.
+- The limit is the roster. Full-count names would not change it for Louisiana.
+- Census balance: 53 name-only matches fell in companies of 30 or more. Most are false, so the
+  coefficients in `studyA_census_balance.csv` carry no information.
+
 ## Not done, and why
 
-- **Link to 1860 households, link rates, census balance, first estimates.** These need names in the
-  1860 census. The public route for a first look (IPUMS 1% samples) needs an IPUMS API key, which
-  was requested but not provided in this session. The full design needs the IPUMS restricted licence.
+- **Family panel and estimates on sons.** Not attempted: the link rate is too low and too noisy.
 - **Regiment battle histories.** Not built; the National Park Service file has free-text unit
   histories only.
+- **Next step.** Repeat the pilot on a roster organised by county with ages: Georgia (Henderson)
+  or North Carolina (Moore, or the modern roster by permission).
