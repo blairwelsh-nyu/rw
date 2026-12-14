@@ -255,6 +255,16 @@ place of the ordered probit, so this is not a reproduction. Script: `code/audit_
 - 30 km: t = -1.76 unclustered, -1.55 on enumeration areas. Critical value over the two radii 2.24.
 - Preference for democracy: not significant at either radius.
 
+### Tuki (Politics and Religion 2026), Nigeria, World Values Survey
+
+Importance of God on violent incidents within 30 km; the archive has 20, 30 and 40 km. No
+coordinates or location identifier; standard errors are robust but not clustered. Published table
+not read, so unverified. Script: `code/audit_tuki_ng.py` (n = 1,210; 195 rebuilt locations).
+
+- 30 km: t = 6.03 unclustered, 4.66 clustered on rebuilt locations, 3.02 on states (36).
+- 20 km: 5.57, 4.43, 3.01. 40 km: 5.12, 3.99, 2.78.
+- Critical value over the three radii 2.15: significant at all three under the band.
+
 ### Homola, Pereira and Tavits (APSR 2020), distance to concentration camps
 
 Listed in the district frame. EVS respondents (n = 2,075); the exposure is the distance from the
@@ -277,13 +287,26 @@ This study has already been reanalysed in print by others. Script: `code/audit_h
   buffer and a time-invariant placebo is absorbed by the district effects.
 - Wegenast, Khanna and Schneider (ISQ 2020): the archive holds no replication files.
 - Thomas et al. (JDE 2020): a regression discontinuity at 40 m from an electricity pole, not a buffer.
-- Not yet examined: Lyall, Blair and Imai (2013); Lyall, Shiraito and Imai (2015); Yeandle (2025);
-  Henn (2023); Christensen (2019); Mueller-Crepon (2023); three further Tuki
-  studies.
+- Tuki (Terrorism and Political Violence 2024): instrumental-variable models with default errors;
+  radii of 20, 30 and 40 km are in the archive but the outcome has to be rebuilt from survey items.
+  Not run.
+- Tuki (Environment and Security 2026): one radius (10 km), no coordinates.
+- Lyall, Blair and Imai (APSR 2013) and Lyall, Shiraito and Imai (JOP 2015): endorsement
+  experiments estimated with multilevel Bayesian models, as I understand the design; scripts not
+  opened. Not run.
+- Yeandle (AJPS 2025): staggered difference-in-differences on grid cells; the archive already holds
+  Conley-error results. Not a cross-sectional buffer. Not run.
+- Henn (APSR 2023), Christensen (IO 2019), Mueller-Crepon (PSRM 2023): classified from the archive
+  file lists only (boundary or panel designs with files of 10 to 500 MB); scripts not opened. Not run.
+- Cage and Rueda (AEJ Applied 2016): deposit not located.
 
 ## Not yet done
 
 - Borderline and other-journal survey studies: see the list of those not yet examined above.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
-  and twelve here. Two lack longitude and one needs R. Still to do:
-  Mueller-Crepon (2020), Harada et al., Grasse, Nemeth et al., Hirose et al.
+  and twelve here. Two lack longitude. Not run: Gingerich and Vogler and Harada et al. (exposure or
+  analysis file is assembled in long R scripts, and there is no R here); Mueller-Crepon (2020; Cox
+  models and a regression discontinuity); Grasse (2024; geographic regression discontinuity);
+  Nemeth et al. (2014; logit for a hotspot indicator on a global grid); Hirose et al. (2017;
+  count models predicting attacks). The last four are classified from their scripts or file
+  lists, not from a run.
