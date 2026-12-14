@@ -1,0 +1,40 @@
+{
+ "reps": 1000,
+ "diff_published": -0.013063837591779086,
+ "t_published": -2.2659419758969097,
+ "near_agreement": 1.0,
+ "rebuilt_active_agreement": 1.0,
+ "rebuilt_inactive_agreement": 1.0,
+ "diff_rebuilt": -0.013063837591779086,
+ "t_rebuilt": -2.2659419758969097,
+ "sites_used": 5253,
+ "agglomerations": 255,
+ "real_respondent_share": {
+  "active": 0.3434272207214365,
+  "inactive": 0.1665839027490863
+ },
+ "placebo": {
+  "relocate": {
+   "share_abs_t_ge_published": 0.148,
+   "reject_rate_5pct": 0.197,
+   "t_mean": -0.48367318015696337,
+   "t_sd": 1.4464646754955441,
+   "abs_t_q95": 3.0321439748067,
+   "share_diff_le_published": 0.13,
+   "placebo_respondent_share_active": 0.28025460829493093,
+   "placebo_respondent_share_inactive": 0.1235276994279358,
+   "placebo_near_locations_also_really_near": 0.735713433375728
+  },
+  "shift": {
+   "share_abs_t_ge_published": 0.109,
+   "reject_rate_5pct": 0.164,
+   "t_mean": -0.4890400921100613,
+   "t_sd": 1.359050054489509,
+   "abs_t_q95": 2.831517567788086,
+   "share_diff_le_published": 0.241,
+   "placebo_respondent_share_active": 0.10909416216430955,
+   "placebo_respondent_share_inactive": 0.05562316264102971,
+   "placebo_near_locations_also_really_near": 0.5561568187635894
+  }
+ }
+}
