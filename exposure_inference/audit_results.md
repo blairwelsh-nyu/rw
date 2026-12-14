@@ -130,7 +130,7 @@ estimates are unverified. The rebuilt exposure equals the archive variables in e
 - Grid of 10 to 100 km, 9 radii: critical value 2.64; uniform interval 0.008 to 0.200.
 - t with region clusters 3.03; with country clusters 3.21 (15 countries).
 
-## District and grid frame: Diagnostic B across twelve more studies
+## District and grid frame: Diagnostic B across fourteen more studies
 
 Script for all of these: `code/district_b.py`, with one loader per study (`code/audit_dfgn.py`,
 `audit_haff.py`, `audit_zhb.py`, `audit_maz.py`, `audit_char.py`, `audit_baut.py`, `audit_ll.py`,
@@ -176,6 +176,13 @@ with |t| at least as large as the real one, and how often the placebo is signifi
 |  | Rotary female share, controls | 475 / 475 | 0.0636 (0.11) | 0.57 | 0.02 | 0.30 | 60.0% | 5.0% | unverified |
 | De Juan et al. (APSR 2024) | NSDAP share, pooled | 7,847 / 1,107 | 1.24 (0.51) | 2.44 | 0.32 | 1.75 | 2.4% | 8.5% | exact (posted 1.235 (0.505)) |
 |  | DNVP share, pooled | 7,847 / 1,107 | 1.47 (0.57) | 2.58 | 0.32 | 1.92 | 1.7% | 7.1% | exact (posted 1.469 (0.570)) |
+| Gingerich and Vogler (World Politics 2021) | land inequality on Black Death score | 397 / 397 | -0.0527 (0.015) | -3.42 | 0.41 | 3.67 | 26.8% | 54.7% | unverified |
+|  | Conservative share 1871 on Black Death score | 382 / 382 | -0.141 (0.035) | -4.05 | 0.19 | 5.28 | 1.6% | 31.8% | unverified |
+| Harada, Ito and Smith (JOP 2024) | managers and professionals, 2015 | 2,155 / 2,155 | -0.0397 (0.015) | -2.66 | 0.20 | 2.10 | 2.7% | 15.0% | polynomial version, not the published GAM |
+|  | length of residence, 2015 | 2,155 / 2,155 | -0.0535 (0.013) | -4.02 | 0.15 | 3.26 | 0.3% | 10.3% | polynomial version, not the published GAM |
+|  | years of education, 2010 | 2,158 / 2,158 | -0.00596 (0.0032) | -1.86 | 0.19 | 1.38 | 13.7% | 12.3% | polynomial version, not the published GAM |
+|  | unemployment, 2015 | 2,155 / 2,155 | -0.00328 (0.017) | -0.19 | 0.06 | 0.16 | 88.0% | 7.3% | polynomial version, not the published GAM |
+|  | negative control (boys aged 0-4), 2015 | 2,146 / 2,146 | -0.00117 (0.0095) | -0.12 | -0.03 | 0.13 | 90.0% | 7.0% | polynomial version, not the published GAM |
 
 Notes on single studies.
 
@@ -216,9 +223,22 @@ Notes on single studies.
   percentile gives t = 4.02; critical value 2.41; uniform interval 2.36 to 9.41; all five
   are significant one at a time and 2 under the band. With county clusters (16 counties) the t at
   the 98th percentile is 1.91.
+- Gingerich and Vogler: R was installed and the data-management part of the authors' script was run
+  unchanged to build the analysis file (397 districts); the regressions are then run in
+  `code/audit_gv.py`. Land inequality: 26.8% of placebos beat the real t and the placebo is
+  significant 54.7% of the time; the fitted noise has a 400 km range with no nugget, so within
+  Germany it is close to a smooth gradient. Conservative vote share survives (1.6%). The script
+  defines five versions of the exposure score; t statistics are -3.42, -3.48, -3.46, -3.40, -3.28 for land
+  inequality and -4.05, -4.13, -4.13, -4.06, -3.85 for the Conservative share, all beyond the band
+  (critical values 2.07 and 2.13).
+- Harada, Ito and Smith: the analysis file can be read directly, so R was not needed. The authors
+  already control for flexible functions of location. Their polynomial specification is used here
+  (`code/audit_har.py`; 300 placebo draws), not the main GAM, so this is not a reproduction. By census
+  year, t (placebo share): managers and professionals 1995: -2.94 (1.3%), 2000: -3.46 (0.3%), 2005: -3.27 (1.3%), 2010: -3.13 (0.3%), 2015: -2.66 (2.7%);
+  length of residence 2000: -3.32 (0.0%), 2010: -3.74 (0.0%), 2015: -4.02 (0.3%); years of education 2000: -4.58 (0.0%), 2010: -1.86 (13.7%);
+  unemployment 1995: 2.11 (6.7%), 2000: 1.13 (28.0%), 2005: 2.08 (7.7%), 2010: 0.19 (84.3%), 2015: -0.19 (88.0%). The negative control is never significant.
 - Not possible: Kustov and Pardelli (APSR 2018) and Wucherpfennig, Hunziker and Cederman (AJPS 2016)
-  have latitude but no longitude. Gingerich and Vogler (World Politics 2021) builds its exposure in
-  a long R script from raw outbreak files; not attempted (no R here).
+  have latitude but no longitude.
 
 ## Other survey-exposure studies with an archive (borderline and other journals)
 
@@ -304,8 +324,8 @@ This study has already been reanalysed in print by others. Script: `code/audit_h
 
 - Borderline and other-journal survey studies: all archives have been opened or classified; see the list above for those not run.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
-  and twelve here. Two lack longitude. Not run: Gingerich and Vogler and Harada et al. (exposure or
-  analysis file is assembled in long R scripts, and there is no R here); Mueller-Crepon (2020; Cox
+  and fourteen here. Gingerich and Vogler and Harada et al. were added after R was installed. Two lack
+  longitude. Not run: Mueller-Crepon (2020; Cox
   models and a regression discontinuity); Grasse (2024; geographic regression discontinuity);
   Nemeth et al. (2014; logit for a hotspot indicator on a global grid); Hirose et al. (2017;
   count models predicting attacks). The last four are classified from their scripts or file
