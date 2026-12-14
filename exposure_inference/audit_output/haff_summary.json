@@ -1,0 +1,76 @@
+{
+ "col1": {
+  "name": "Col 1: Catholic share",
+  "n": 8370,
+  "locations": 8370,
+  "clusters": 8370,
+  "coef": -0.01048914078139211,
+  "se": 0.014809287464205944,
+  "t": -0.7082812597665059,
+  "moran_resid_I": 0.4956044738587269,
+  "moran_resid_z": 74.27411167834268,
+  "alt_t": {
+   "Conley 100 km": -0.6744585576286692,
+   "Conley 200 km": -0.4573549141442745,
+   "county 1890": -1.3613067015699019,
+   "state": -0.3345363764660815
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.1
+  },
+  "moran_exposure_net_real": 0.8051267988429811,
+  "moran_exposure_net_placebo": 0.7796083914924494,
+  "placebo_reps": 500,
+  "share_abs_t_ge_published": 0.568,
+  "reject_rate_5pct": 0.106,
+  "abs_t_q95": 2.3637666301707085,
+  "other_se": {
+   "county 1890": {
+    "share_abs_t_ge": 0.43,
+    "reject_rate_5pct": 0.248
+   },
+   "state": {
+    "share_abs_t_ge": 0.768,
+    "reject_rate_5pct": 0.13
+   }
+  }
+ },
+ "col2": {
+  "name": "Col 2: Catholic share x Prussia",
+  "n": 8370,
+  "locations": 8370,
+  "clusters": 8370,
+  "coef": -0.07991623416099901,
+  "se": 0.020895488885871973,
+  "t": -3.82456876685152,
+  "moran_resid_I": 0.41635686689060986,
+  "moran_resid_z": 62.75350379487802,
+  "alt_t": {
+   "Conley 100 km": -3.802516200935009,
+   "Conley 200 km": -3.0253447415967156,
+   "county 1890": -6.47417377465804,
+   "state": -2.522018240141073
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.1
+  },
+  "moran_exposure_net_real": 0.8061011893428244,
+  "moran_exposure_net_placebo": 0.7796083914924496,
+  "placebo_reps": 500,
+  "share_abs_t_ge_published": 0.002,
+  "reject_rate_5pct": 0.122,
+  "abs_t_q95": 2.3787277720966187,
+  "other_se": {
+   "county 1890": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.262
+   },
+   "state": {
+    "share_abs_t_ge": 0.082,
+    "reject_rate_5pct": 0.144
+   }
+  }
+ }
+}

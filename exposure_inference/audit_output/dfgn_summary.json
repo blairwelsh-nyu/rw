@@ -1,0 +1,102 @@
+{
+ "ols": {
+  "name": "OLS: representation on unrest",
+  "n": 362,
+  "locations": 362,
+  "clusters": 362,
+  "coef": -3.408080833121122,
+  "se": 1.785419026860052,
+  "t": -1.9088408837642907,
+  "moran_resid_I": 0.1682547229249821,
+  "moran_resid_z": 5.5771045233995995,
+  "alt_t": {
+   "Conley 100 km": -1.9210131015954417,
+   "Conley 250 km": -1.6307394192404305,
+   "Conley 500 km": -1.3979935674064987,
+   "province": -1.507030351128196
+  },
+  "noise": {
+   "range_km": 200,
+   "nugget": 0.7
+  },
+  "moran_exposure_net_real": 0.17455399452655185,
+  "moran_exposure_net_placebo": 0.1699114605859697,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.119,
+  "reject_rate_5pct": 0.109,
+  "abs_t_q95": 2.415247109639244,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.194,
+    "reject_rate_5pct": 0.099
+   }
+  }
+ },
+ "reduced_form": {
+  "name": "Reduced form: representation on serf share",
+  "n": 362,
+  "locations": 362,
+  "clusters": 362,
+  "coef": -11.560567625026101,
+  "se": 1.651706791837413,
+  "t": -6.999164550365349,
+  "moran_resid_I": 0.11648868810408711,
+  "moran_resid_z": 3.7672080389403355,
+  "alt_t": {
+   "Conley 100 km": -7.064922776084293,
+   "Conley 250 km": -7.164653621019911,
+   "Conley 500 km": -6.892990853827838,
+   "province": -6.606556062481025
+  },
+  "noise": {
+   "range_km": 200,
+   "nugget": 0.15
+  },
+  "moran_exposure_net_real": 0.3659959271906194,
+  "moran_exposure_net_placebo": 0.5107871215679866,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.196,
+  "abs_t_q95": 2.8169752704281668,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.129
+   }
+  }
+ },
+ "first_stage": {
+  "name": "First stage: unrest on serf share",
+  "n": 362,
+  "locations": 362,
+  "clusters": 362,
+  "coef": 0.275259408612136,
+  "se": 0.03904619810810735,
+  "t": 7.049582851831676,
+  "moran_resid_I": 0.15107815240557687,
+  "moran_resid_z": 4.956768570510946,
+  "alt_t": {
+   "Conley 100 km": 6.642181294557225,
+   "Conley 250 km": 5.5843298815538525,
+   "Conley 500 km": 6.037886891852313,
+   "province": 4.656780568966909
+  },
+  "noise": {
+   "range_km": 200,
+   "nugget": 0.15
+  },
+  "moran_exposure_net_real": 0.3659959271906194,
+  "moran_exposure_net_placebo": 0.5107871215679866,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.218,
+  "abs_t_q95": 3.172531772755829,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.003,
+    "reject_rate_5pct": 0.125
+   }
+  }
+ },
+ "iv_ratio": -41.99881007997052
+}

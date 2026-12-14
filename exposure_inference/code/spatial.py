@@ -131,3 +131,22 @@ def calibrate_clipped(target, make_indicator, lat, lon, block, pairs, demean, rn
             if best is None or loss < best['loss']:
                 best = dict(rho=rho, tau=float(tau), loss=float(loss), fitted=c)
     return best
+
+
+def sparse_kernel(lat, lon, bandwidth_km, kernel='bartlett'):
+    """Sparse kernel matrix in great-circle distance (uniform or Bartlett), built with a k-d tree."""
+    from scipy.spatial import cKDTree
+    from scipy import sparse
+    la, lo = np.radians(lat), np.radians(lon)
+    xyz = np.column_stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)])
+    chord = 2 * np.sin(bandwidth_km / 6371.0 / 2)
+    P = cKDTree(xyz).query_pairs(chord, output_type='ndarray')
+    d = 6371.0 * 2 * np.arcsin(np.clip(np.linalg.norm(xyz[P[:, 0]] - xyz[P[:, 1]], axis=1) / 2, 0, 1))
+    w = np.ones(len(d)) if kernel == 'uniform' else 1 - d / bandwidth_km
+    n = len(lat)
+    K = sparse.coo_matrix((w, (P[:, 0], P[:, 1])), shape=(n, n)).tocsr()
+    return K + K.T + sparse.identity(n, format='csr')
+
+
+def kernel_se(infl, K):
+    return np.sqrt(max(float(infl @ (K @ infl)), 0.0))
