@@ -1,0 +1,35 @@
+{
+ "independent outcome": {
+  "point_fixed": 0.0475,
+  "point_search": 0.2275,
+  "uniform": 0.065,
+  "crit": 2.549091723759416,
+  "placebo": 0.04,
+  "placebo_size_of_cluster_test": 0.05178750000000001,
+  "fit_rho": 179.625,
+  "fit_tau": 0.000125,
+  "reps": 400
+ },
+ "spatial outcome, range 50 km": {
+  "point_fixed": 0.32,
+  "point_search": 0.6375,
+  "uniform": 0.4275,
+  "crit": 2.5515623650327126,
+  "placebo": 0.03,
+  "placebo_size_of_cluster_test": 0.35045625,
+  "fit_rho": 174.1875,
+  "fit_tau": 0.000125,
+  "reps": 400
+ },
+ "spatial outcome, range 150 km": {
+  "point_fixed": 0.4075,
+  "point_search": 0.7075,
+  "uniform": 0.565,
+  "crit": 2.554216908585736,
+  "placebo": 0.025,
+  "placebo_size_of_cluster_test": 0.50615625,
+  "fit_rho": 172.625,
+  "fit_tau": 0.0,
+  "reps": 400
+ }
+}
