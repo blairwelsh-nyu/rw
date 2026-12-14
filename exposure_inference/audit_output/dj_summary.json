@@ -1,0 +1,78 @@
+{
+ "nsdap_share": {
+  "name": "nsdap_share",
+  "n": 7847,
+  "locations": 1107,
+  "clusters": 1107,
+  "coef": 1.2352512543892038,
+  "se": 0.5053303921537147,
+  "t": 2.444442831005219,
+  "moran_resid_I": 0.32356927643589734,
+  "moran_resid_z": 17.938442169368596,
+  "alt_t": {
+   "Conley 50 km": 2.213316390124388,
+   "Conley 100 km": 2.0919375660777555,
+   "Conley 200 km": 1.9738472701518233,
+   "Conley 400 km": 2.6410128018646035,
+   "army corps district": 1.7535383899733272
+  },
+  "noise": {
+   "range_km": 10,
+   "nugget": 0.55
+  },
+  "moran_exposure_net_real": 0.0912738935047447,
+  "moran_exposure_net_placebo": 0.08005581622698274,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.024,
+  "reject_rate_5pct": 0.085,
+  "abs_t_q95": 2.219088615337878,
+  "other_se": {
+   "army corps district": {
+    "share_abs_t_ge": 0.123,
+    "reject_rate_5pct": 0.077
+   }
+  },
+  "exposure_values": [
+   0.0,
+   1.0
+  ]
+ },
+ "dnvp_share": {
+  "name": "dnvp_share",
+  "n": 7847,
+  "locations": 1107,
+  "clusters": 1107,
+  "coef": 1.4688930032630845,
+  "se": 0.5697483660966989,
+  "t": 2.578143423782598,
+  "moran_resid_I": 0.3232945547808382,
+  "moran_resid_z": 17.885548649036117,
+  "alt_t": {
+   "Conley 50 km": 2.1562775426996255,
+   "Conley 100 km": 2.103595694882273,
+   "Conley 200 km": 2.098294665106682,
+   "Conley 400 km": 1.9237745240562614,
+   "army corps district": 2.045005173203027
+  },
+  "noise": {
+   "range_km": 10,
+   "nugget": 0.55
+  },
+  "moran_exposure_net_real": 0.0912738935047447,
+  "moran_exposure_net_placebo": 0.08005581622698274,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.017,
+  "reject_rate_5pct": 0.071,
+  "abs_t_q95": 2.127227280235152,
+  "other_se": {
+   "army corps district": {
+    "share_abs_t_ge": 0.05,
+    "reject_rate_5pct": 0.056
+   }
+  },
+  "exposure_values": [
+   0.0,
+   1.0
+  ]
+ }
+}

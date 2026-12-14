@@ -130,13 +130,13 @@ estimates are unverified. The rebuilt exposure equals the archive variables in e
 - Grid of 10 to 100 km, 9 radii: critical value 2.64; uniform interval 0.008 to 0.200.
 - t with region clusters 3.03; with country clusters 3.21 (15 countries).
 
-## District and grid frame: Diagnostic B across nine more studies
+## District and grid frame: Diagnostic B across twelve more studies
 
 Script for all of these: `code/district_b.py`, with one loader per study (`code/audit_dfgn.py`,
 `audit_haff.py`, `audit_zhb.py`, `audit_maz.py`, `audit_char.py`, `audit_baut.py`, `audit_ll.py`,
 `audit_wilf.py`, `audit_wang.py`). For each regression the table gives the estimate with the published
 type of standard error, Moran's I of the residuals, the smallest |t| among the Conley and
-coarser-cluster alternatives, the share of 1,000 spatial-noise placebos (500 for Haffert and Wilfahrt)
+coarser-cluster alternatives, the share of 1,000 spatial-noise placebos (500 for Haffert, Wilfahrt, Pardelli and Kustov, and Hager and Hilbig)
 with |t| at least as large as the real one, and how often the placebo is significant at the 5% level
 (nominal 5%). "Unverified" means the published table could not be read from here.
 
@@ -168,6 +168,14 @@ with |t| at least as large as the real one, and how often the placebo is signifi
 |  | trust, full controls | 1,296 / 43 | -0.259 (0.037) | -6.93 | -0.05 | 7.08 | 1.2% | 35.3% | exact |
 |  | lacking democracy, full controls | 1,201 / 43 | 1.13 (0.15) | 7.64 | -0.14 | 6.23 | 0.2% | 34.3% | exact |
 |  | ever protested, full controls | 1,461 / 43 | -0.0131 (0.0021) | -6.36 | -0.19 | 5.01 | 1.8% | 35.4% | exact |
+| Pardelli and Kustov (World Politics 2022) | Afro-descendant share on 1920 state capacity | 4,928 / 4,928 | -0.115 (0.038) | -3.06 | 0.47 | 2.27 | 6.6% | 21.6% | unverified |
+|  | public goods on 1920 state capacity | 4,932 / 4,932 | 0.144 (0.025) | 5.82 | 0.34 | 5.35 | 0.0% | 18.2% | unverified |
+|  | education quality on Afro-descendant share | 4,928 / 4,928 | -0.255 (0.019) | -13.38 | 0.17 | 10.75 | 0.0% | 16.8% | unverified |
+| Hager and Hilbig (AJPS 2019) | women in council, no controls (HC1; authors use default lm errors) | 3,944 / 3,944 | 0.0276 (0.0034) | 8.15 | 0.15 | 2.73 | 0.0% | 54.0% | unverified |
+|  | women in council, controls | 3,851 / 3,851 | 0.0111 (0.0036) | 3.04 | 0.07 | 1.85 | 11.4% | 31.0% | unverified |
+|  | Rotary female share, controls | 475 / 475 | 0.0636 (0.11) | 0.57 | 0.02 | 0.30 | 60.0% | 5.0% | unverified |
+| De Juan et al. (APSR 2024) | NSDAP share, pooled | 7,847 / 1,107 | 1.24 (0.51) | 2.44 | 0.32 | 1.75 | 2.4% | 8.5% | exact (posted 1.235 (0.505)) |
+|  | DNVP share, pooled | 7,847 / 1,107 | 1.47 (0.57) | 2.58 | 0.32 | 1.92 | 1.7% | 7.1% | exact (posted 1.469 (0.570)) |
 
 Notes on single studies.
 
@@ -195,12 +203,26 @@ Notes on single studies.
   fitted noise is almost unstructured (nugget 0.95), so the over-rejection comes from few clusters
   and many cluster-level regressors, not from spatial correlation. The real t statistics (6 to 8) are
   still beyond almost all placebo draws (shares 0.2% to 1.8%).
-- Kustov and Pardelli (APSR 2018): not possible; the archive has latitude but no longitude.
+- Pardelli and Kustov: the first link (state capacity in 1920 to Afro-descendant share) has a placebo
+  share of 6.6% and the placebo is significant 21.6% of the time; the other two links survive.
+- Hager and Hilbig: with controls, 11.4% of placebos beat the real t, the placebo is significant 31%
+  of the time, and the t statistic falls from 3.04 to between 1.85 and 2.38 under the alternatives.
+  The paper also reports other designs, which are not examined here.
+- De Juan et al.: exact reproduction of the pooled models in the posted table. Both survive (2.4%
+  and 1.7%); with army-corps-district clusters the NSDAP t falls to 1.75.
+- Reny and Newman (APSR 2018): no tract coordinates in the analysis file, so only the search over
+  the exposure definition is adjusted for (`code/audit_rn.py`, n = 181). The archive has the exposure
+  for five definitions of a black neighbourhood (98th to 80th percentile). The published 98th
+  percentile gives t = 4.02; critical value 2.41; uniform interval 2.36 to 9.41; all five
+  are significant one at a time and 2 under the band. With county clusters (16 counties) the t at
+  the 98th percentile is 1.91.
+- Not possible: Kustov and Pardelli (APSR 2018) and Wucherpfennig, Hunziker and Cederman (AJPS 2016)
+  have latitude but no longitude. Gingerich and Vogler (World Politics 2021) builds its exposure in
+  a long R script from raw outbreak files; not attempted (no R here).
 
 ## Not yet done
 
 - The 20 borderline and other-journal studies with an archive.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
   and nine here. One (Kustov and Pardelli) turned out to lack longitude. Still to do: Homola et al.,
-  Wucherpfennig et al., Hager and Hilbig, Mueller-Crepon (2020), De Juan et al., Harada et al.,
-  Gingerich and Vogler, Grasse, Nemeth et al., Hirose et al., Pardelli and Kustov, Reny and Newman.
+  Mueller-Crepon (2020), Harada et al., Grasse, Nemeth et al., Hirose et al.

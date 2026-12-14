@@ -1,0 +1,119 @@
+{
+ "women in council, no controls": {
+  "name": "women in council, no controls",
+  "n": 3944,
+  "locations": 3944,
+  "clusters": 3944,
+  "coef": 0.027622575347374723,
+  "se": 0.003390291536267341,
+  "t": 8.147551634390343,
+  "moran_resid_I": 0.14628299951092405,
+  "moran_resid_z": 14.388648206490023,
+  "alt_t": {
+   "Conley 25 km": 5.390904270870926,
+   "Conley 50 km": 4.2648200789135435,
+   "Conley 100 km": 3.7334203339054914,
+   "Conley 200 km": 2.9869116322880074,
+   "county": 5.458895748011614,
+   "state": 2.731059279978193
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.2
+  },
+  "moran_exposure_net_real": 0.7330930679167286,
+  "moran_exposure_net_placebo": 0.6779119737504203,
+  "placebo_reps": 500,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.54,
+  "abs_t_q95": 5.949744219734355,
+  "other_se": {
+   "county": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.326
+   },
+   "state": {
+    "share_abs_t_ge": 0.1,
+    "reject_rate_5pct": 0.21
+   }
+  }
+ },
+ "women in council, controls": {
+  "name": "women in council, controls",
+  "n": 3851,
+  "locations": 3851,
+  "clusters": 3851,
+  "coef": 0.011080332199260433,
+  "se": 0.00364209834061905,
+  "t": 3.0422935250499306,
+  "moran_resid_I": 0.07106298982141743,
+  "moran_resid_z": 7.341132103584428,
+  "alt_t": {
+   "Conley 25 km": 2.376716258958126,
+   "Conley 50 km": 2.078631338964002,
+   "Conley 100 km": 1.876917490276498,
+   "Conley 200 km": 1.9270825241514085,
+   "county": 2.3097802771300167,
+   "state": 1.8498482513209107
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.3
+  },
+  "moran_exposure_net_real": 0.625940539246995,
+  "moran_exposure_net_placebo": 0.5524728293492132,
+  "placebo_reps": 500,
+  "share_abs_t_ge_published": 0.114,
+  "reject_rate_5pct": 0.31,
+  "abs_t_q95": 3.650796528406808,
+  "other_se": {
+   "county": {
+    "share_abs_t_ge": 0.152,
+    "reject_rate_5pct": 0.22
+   },
+   "state": {
+    "share_abs_t_ge": 0.21,
+    "reject_rate_5pct": 0.188
+   }
+  }
+ },
+ "Rotary female share, controls": {
+  "name": "Rotary female share, controls",
+  "n": 475,
+  "locations": 475,
+  "clusters": 475,
+  "coef": 0.06356928849516813,
+  "se": 0.11177180380274335,
+  "t": 0.5687417249466262,
+  "moran_resid_I": 0.019636235012768403,
+  "moran_resid_z": 0.9362502387165322,
+  "alt_t": {
+   "Conley 25 km": 0.5677188809793092,
+   "Conley 50 km": 0.4851086832106139,
+   "Conley 100 km": 0.4152243198471036,
+   "Conley 200 km": 0.40073437736728473,
+   "county": 0.5304848578384546,
+   "state": 0.3003791601852712
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.35
+  },
+  "moran_exposure_net_real": 0.5277934619368878,
+  "moran_exposure_net_placebo": 0.431636793699045,
+  "placebo_reps": 500,
+  "share_abs_t_ge_published": 0.6,
+  "reject_rate_5pct": 0.05,
+  "abs_t_q95": 1.9587707541963455,
+  "other_se": {
+   "county": {
+    "share_abs_t_ge": 0.628,
+    "reject_rate_5pct": 0.054
+   },
+   "state": {
+    "share_abs_t_ge": 0.824,
+    "reject_rate_5pct": 0.15
+   }
+  }
+ }
+}
