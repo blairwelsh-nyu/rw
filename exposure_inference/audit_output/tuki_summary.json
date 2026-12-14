@@ -1,0 +1,66 @@
+{
+ "respondents": 3200,
+ "rebuilt_enumeration_areas": 400,
+ "military_rule": {
+  "grid": [
+   {
+    "radius": 10,
+    "n": 2953,
+    "est": -0.06566542104377689,
+    "se_robust": 0.03056847817945367,
+    "t_robust": -2.148141646381118,
+    "enumeration area": -2.2133145581408895,
+    "enumeration area clusters": 397,
+    "district": -1.9796427078141614,
+    "district clusters": 179,
+    "state": -1.5861851796568653,
+    "state clusters": 37
+   },
+   {
+    "radius": 30,
+    "n": 2953,
+    "est": -0.08739185316034735,
+    "se_robust": 0.04977607116588991,
+    "t_robust": -1.7557001007390562,
+    "enumeration area": -1.5521089945349062,
+    "enumeration area clusters": 397,
+    "district": -1.2217771590001534,
+    "district clusters": 179,
+    "state": -0.8498207101267585,
+    "state clusters": 37
+   }
+  ],
+  "supt_crit_ea_clusters": 2.2439362546936104
+ },
+ "prefer_democ": {
+  "grid": [
+   {
+    "radius": 10,
+    "n": 2965,
+    "est": 0.002004319874224947,
+    "se_robust": 0.01272298540648498,
+    "t_robust": 0.15753534333249594,
+    "enumeration area": 0.22159699502667082,
+    "enumeration area clusters": 397,
+    "district": 0.21705579052215832,
+    "district clusters": 179,
+    "state": 0.20785699764785184,
+    "state clusters": 37
+   },
+   {
+    "radius": 30,
+    "n": 2965,
+    "est": -0.0049954047905639565,
+    "se_robust": 0.019283831479254995,
+    "t_robust": -0.2590462790518509,
+    "enumeration area": -0.32611637831651796,
+    "enumeration area clusters": 397,
+    "district": -0.3106510378704918,
+    "district clusters": 179,
+    "state": -0.2790993295485806,
+    "state clusters": 37
+   }
+  ],
+  "supt_crit_ea_clusters": 2.2000750326902083
+ }
+}

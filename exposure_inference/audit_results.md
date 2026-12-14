@@ -220,9 +220,58 @@ Notes on single studies.
   have latitude but no longitude. Gingerich and Vogler (World Politics 2021) builds its exposure in
   a long R script from raw outbreak files; not attempted (no R here).
 
+## Other survey-exposure studies with an archive (borderline and other journals)
+
+### Kaila, Nawo and Son (Economic Development and Cultural Change, forthcoming), Cameroon
+
+DHS and MICS children in four northern regions; fatalities within 20 km of the survey cluster in the
+3 months before the survey. The archive has the exposure for 8 radii (5 to 40 km) and 9 windows
+(1 to 24 months), and cluster coordinates posted by the authors, so both diagnostics run. Published
+table not read, so the estimates are unverified. Script: `code/audit_kaila.py`; grid in
+`audit_output/kaila_grid.csv`.
+
+- Weight-for-height z-score, published specification: -0.00154 (0.00058), t = -2.68; n = 5,606,
+  515 survey clusters, 22 departments (the clustering level).
+- Diagnostic A over the 72 radius-by-window cells: critical value 2.60; uniform interval
+  -0.00304 to -0.00005; 56 of 72 cells have the same sign, 17 are significant one at a
+  time and 8 under the band. The largest |t| is 2.97, at 20 km and 6 months.
+- Diagnostic B: Moran's I of residuals 0.02; Conley t between 2.72 and 3.00; placebo share
+  1.9%; placebo rejection 7.1%.
+- Wasting, height-for-age and stunting are not significant at the published specification
+  (t = -0.23, -0.52, 0.15), but elsewhere in the grid they reach |t| of 8.4, 5.1 and 5.1.
+  The exposure is a very skewed count (most clusters zero, maximum 341 at 20 km and 3 months) and
+  there are 22 clusters, so cluster-robust t statistics in the tails of the grid are not reliable.
+  The Gaussian placebo does not mimic that skew.
+
+### Tuki (Defence and Peace Economics 2026), Nigeria
+
+Afrobarometer rounds 9 and 10; violent incidents within 10 km of the enumeration area; the archive
+also has 30 km. No coordinates. The author's standard errors are robust but not clustered, although
+the exposure is shared by the respondents of an enumeration area. Linear models are used here in
+place of the ordered probit, so this is not a reproduction. Script: `code/audit_tuki.py`.
+
+- Support for military rule, 10 km: -0.066, t = -2.15 unclustered; -2.21 clustered on rebuilt
+  enumeration areas (397); -1.98 on districts (179); -1.59 on states (37).
+- 30 km: t = -1.76 unclustered, -1.55 on enumeration areas. Critical value over the two radii 2.24.
+- Preference for democracy: not significant at either radius.
+
+### Not possible or not applicable
+
+- Wallace, Zepeda-Millan and Jones-Correa (AJPS 2014): one radius, no coordinates.
+- Bruederle and Hodler (PNAS 2019): one radius (10 km) for the timed exposure, no coordinates.
+- Harding and Nwokolo (AJPS 2024): an interrupted-survey design, not a buffer.
+- Newman and Hartman (BJPS 2019): continuous distance in a multilevel ordered logit; zip codes only.
+- Schaub and Auer (JCR 2023): distance to a base as an instrument; one definition, no coordinates.
+- Di Salvatore et al. (AJPS 2026): difference-in-differences across districts; the exposure is not a
+  buffer and a time-invariant placebo is absorbed by the district effects.
+- Wegenast, Khanna and Schneider (ISQ 2020): the archive holds no replication files.
+- Not yet examined: Lyall, Blair and Imai (2013); Lyall, Shiraito and Imai (2015); Yeandle (2025);
+  Henn (2023); Christensen (2019); Thomas et al. (2020); Mueller-Crepon (2023); three further Tuki
+  studies.
+
 ## Not yet done
 
-- The 20 borderline and other-journal studies with an archive.
+- Borderline and other-journal survey studies: see the list of those not yet examined above.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
   and nine here. One (Kustov and Pardelli) turned out to lack longitude. Still to do: Homola et al.,
   Mueller-Crepon (2020), Harada et al., Grasse, Nemeth et al., Hirose et al.
