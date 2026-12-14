@@ -1,0 +1,154 @@
+{
+ "democ_vanhanen_96|region dummies": {
+  "name": "democ_vanhanen_96, region dummies",
+  "n": 2061,
+  "locations": 2061,
+  "clusters": 2061,
+  "coef": 0.1353239636580928,
+  "se": 0.03853989799085132,
+  "t": 3.5112693783002817,
+  "moran_resid_I": 0.055297683662192995,
+  "moran_resid_z": 4.092694643943327,
+  "alt_t": {
+   "Conley 100 km": 3.2181152572493708,
+   "Conley 250 km": 2.612990585165635,
+   "Conley 500 km": 2.1098401568025946,
+   "imperial district": 3.0211442563372812,
+   "region": 2.425457081144013
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.25
+  },
+  "moran_exposure_net_real": 0.4037853275326648,
+  "moran_exposure_net_placebo": 0.34159283061615175,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.003,
+  "reject_rate_5pct": 0.086,
+  "abs_t_q95": 2.2943691156749098,
+  "other_se": {
+   "imperial district": {
+    "share_abs_t_ge": 0.008,
+    "reject_rate_5pct": 0.076
+   },
+   "region": {
+    "share_abs_t_ge": 0.023,
+    "reject_rate_5pct": 0.067
+   }
+  }
+ },
+ "democ_vanhanen_96|plus industry, religion, coordinates": {
+  "name": "democ_vanhanen_96, plus industry, religion, coordinates",
+  "n": 2060,
+  "locations": 2060,
+  "clusters": 2060,
+  "coef": 0.19708299414322597,
+  "se": 0.049747224034889584,
+  "t": 3.9616882744051067,
+  "moran_resid_I": 0.05037348953524765,
+  "moran_resid_z": 3.87617080832904,
+  "alt_t": {
+   "Conley 100 km": 3.887179193183851,
+   "Conley 250 km": 3.474440643684874,
+   "Conley 500 km": 3.2048199107979096,
+   "imperial district": 3.795654920417054,
+   "region": 3.4303317001811813
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.3
+  },
+  "moran_exposure_net_real": 0.3960038098131375,
+  "moran_exposure_net_placebo": 0.3191242428187106,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.09,
+  "abs_t_q95": 2.227110629621944,
+  "other_se": {
+   "imperial district": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.085
+   },
+   "region": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.06
+   }
+  }
+ },
+ "efnumk_96|region dummies": {
+  "name": "efnumk_96, region dummies",
+  "n": 2061,
+  "locations": 2061,
+  "clusters": 2061,
+  "coef": 0.015173233069685004,
+  "se": 0.002644377761227986,
+  "t": 5.737921900628493,
+  "moran_resid_I": 0.18832509854316606,
+  "moran_resid_z": 13.954626141098013,
+  "alt_t": {
+   "Conley 100 km": 4.405046610010052,
+   "Conley 250 km": 3.615935657036673,
+   "Conley 500 km": 3.0278010781829776,
+   "imperial district": 4.0618092657107265,
+   "region": 3.3612249269649026
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.25
+  },
+  "moran_exposure_net_real": 0.4037853275326648,
+  "moran_exposure_net_placebo": 0.34159283061615175,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.115,
+  "abs_t_q95": 2.5272466931333453,
+  "other_se": {
+   "imperial district": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.092
+   },
+   "region": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.062
+   }
+  }
+ },
+ "efnumk_96|plus industry, religion, coordinates": {
+  "name": "efnumk_96, plus industry, religion, coordinates",
+  "n": 2060,
+  "locations": 2060,
+  "clusters": 2060,
+  "coef": 0.016245379479149256,
+  "se": 0.00326662338671797,
+  "t": 4.973141239728665,
+  "moran_resid_I": 0.1802495700592508,
+  "moran_resid_z": 13.87308483591321,
+  "alt_t": {
+   "Conley 100 km": 4.097250773052681,
+   "Conley 250 km": 3.633814598680551,
+   "Conley 500 km": 3.361631649701512,
+   "imperial district": 3.7368620384646056,
+   "region": 3.3582446144101543
+  },
+  "noise": {
+   "range_km": 100,
+   "nugget": 0.3
+  },
+  "moran_exposure_net_real": 0.3960038098131375,
+  "moran_exposure_net_placebo": 0.3191242428187106,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.122,
+  "abs_t_q95": 2.4394464249414964,
+  "other_se": {
+   "imperial district": {
+    "share_abs_t_ge": 0.0,
+    "reject_rate_5pct": 0.093
+   },
+   "region": {
+    "share_abs_t_ge": 0.002,
+    "reject_rate_5pct": 0.06
+   }
+  }
+ }
+}

@@ -130,8 +130,77 @@ estimates are unverified. The rebuilt exposure equals the archive variables in e
 - Grid of 10 to 100 km, 9 radii: critical value 2.64; uniform interval 0.008 to 0.200.
 - t with region clusters 3.03; with country clusters 3.21 (15 countries).
 
+## District and grid frame: Diagnostic B across nine more studies
+
+Script for all of these: `code/district_b.py`, with one loader per study (`code/audit_dfgn.py`,
+`audit_haff.py`, `audit_zhb.py`, `audit_maz.py`, `audit_char.py`, `audit_baut.py`, `audit_ll.py`,
+`audit_wilf.py`, `audit_wang.py`). For each regression the table gives the estimate with the published
+type of standard error, Moran's I of the residuals, the smallest |t| among the Conley and
+coarser-cluster alternatives, the share of 1,000 spatial-noise placebos (500 for Haffert and Wilfahrt)
+with |t| at least as large as the real one, and how often the placebo is significant at the 5% level
+(nominal 5%). "Unverified" means the published table could not be read from here.
+
+| Study | Regression | N / locations | Estimate (se) | t | Moran's I, residuals | Smallest alternative t | Placebo share | Placebo rejection | Reproduction |
+|---|---|---|---|---|---|---|---|---|---|
+| Dower et al. (APSR 2018) | OLS, representation on unrest | 362 / 362 | -3.41 (1.8) | -1.91 | 0.17 | 1.40 | 11.9% | 10.9% | unverified |
+|  | reduced form, serf share | 362 / 362 | -11.6 (1.7) | -7.00 | 0.12 | 6.61 | 0.0% | 19.6% | unverified |
+|  | first stage | 362 / 362 | 0.275 (0.039) | 7.05 | 0.15 | 4.66 | 0.0% | 21.8% | unverified |
+| Haffert (APSR 2022) | Catholic share x Prussia (Conley 50 km published) | 8,370 / 8,370 | -0.0799 (0.021) | -3.82 | 0.42 | 2.52 | 0.2% | 12.2% | unverified |
+| Ziblatt, Hilbig and Bischof (APSR 2024) | dialect distance, no controls | 399 / 399 | 0.757 (0.17) | 4.42 | 0.78 | 0.98 | 40.6% | 70.6% | unverified |
+|  | dialect distance, controls and state effects | 392 / 392 | 1.17 (0.34) | 3.45 | 0.37 | 1.86 | 1.6% | 18.8% | unverified |
+|  | historical measure, controls and state effects | 391 / 391 | 0.472 (0.23) | 2.08 | 0.37 | 0.81 | 19.7% | 21.9% | unverified |
+| Mazumder (AJPS 2018) | racial resentment | 2,530 / 2,529 | -0.0901 (0.032) | -2.79 | 0.02 | 2.74 | 0.5% | 7.1% | unverified |
+|  | affirmative action | 2,865 / 2,864 | 0.0205 (0.0087) | 2.35 | 0.02 | 1.95 | 4.2% | 8.5% | unverified |
+|  | Democratic identification | 2,865 / 2,864 | 0.0277 (0.011) | 2.49 | 0.02 | 2.17 | 2.8% | 9.3% | unverified |
+| Charnysh (World Politics 2022) | relief index on Muslim share | 173 / 173 | -1.73 (0.49) | -3.56 | -0.06 | 4.29 | 0.3% | 9.0% | unverified |
+|  | months on relief | 188 / 188 | -5.6 (1.7) | -3.33 | -0.11 | 3.27 | 0.2% | 5.1% | unverified |
+| Bautista et al. (AJPS 2023) | victims on military presence | 276 / 276 | 2.09 (0.41) | 5.13 | 0.01 | 4.68 | 0.0% | 8.6% | exact |
+|  | registration on military presence | 276 / 276 | 9.25 (4.4) | 2.11 | -0.09 | 1.67 | 7.1% | 9.1% | exact |
+|  | No share on military presence | 276 / 276 | 2.24 (1) | 2.21 | 0.15 | 2.81 | 6.8% | 10.7% | exact |
+|  | registration on log distance to base | 276 / 276 | -2.98 (1.3) | -2.24 | -0.08 | 1.66 | 4.4% | 8.3% | exact |
+|  | No share on log distance to base | 276 / 276 | -0.792 (0.31) | -2.59 | 0.15 | 2.78 | 3.3% | 9.9% | exact |
+| Lankina and Libman (APSR 2021) | Vanhanen index, region dummies | 2,061 / 2,061 | 0.135 (0.039) | 3.51 | 0.06 | 2.11 | 0.3% | 8.6% | unverified |
+|  | effective candidates, region dummies | 2,061 / 2,061 | 0.0152 (0.0026) | 5.74 | 0.19 | 3.03 | 0.0% | 11.5% | unverified |
+| Wilfahrt (World Politics 2018) | schools 2002-09, linear model | 14,264 / 14,264 | 0.0379 (0.016) | 2.36 | 0.32 | 1.62 | 11.4% | 18.0% | not comparable (logit published) |
+|  | schools 2009-12, linear model | 14,221 / 14,221 | 0.0295 (0.011) | 2.79 | 0.29 | 1.65 | 6.4% | 22.0% |  |
+|  | clinics 2009-12, linear model | 10,850 / 10,850 | 0.0612 (0.024) | 2.59 | 0.52 | 2.02 | 2.6% | 9.0% |  |
+| Wang (BJPS 2021) | trust in central leaders, minimum controls | 1,690 / 52 | -0.0937 (0.039) | -2.40 | -0.18 | 1.82 | 7.4% | 13.9% | close (posted log -0.0925 (0.0326)) |
+|  | trust, full controls | 1,296 / 43 | -0.259 (0.037) | -6.93 | -0.05 | 7.08 | 1.2% | 35.3% | exact |
+|  | lacking democracy, full controls | 1,201 / 43 | 1.13 (0.15) | 7.64 | -0.14 | 6.23 | 0.2% | 34.3% | exact |
+|  | ever protested, full controls | 1,461 / 43 | -0.0131 (0.0021) | -6.36 | -0.19 | 5.01 | 1.8% | 35.4% | exact |
+
+Notes on single studies.
+
+- Dower et al.: the published headline is the instrumental-variable estimate; the ratio of my reduced
+  form to first stage is -42.0. The OLS column is not significant here (t = -1.91).
+- Haffert: the author already uses Conley standard errors (50 km). Column 1 (Catholic share alone) is
+  not significant here (t = -0.71); the paper's argument rests on the interaction.
+- Ziblatt, Hilbig and Bischof: without controls the placebo is significant 71% of the time and
+  the t statistic falls from 4.42 to about 1 with state clusters or wide Conley bandwidths. With
+  controls and state effects the contemporary measure survives (placebo share 1.6%); the historical
+  measure does not (19.7%). County centroids were computed from the archive shapefile; one county had
+  no match.
+- Bautista et al.: exact reproduction of the posted Tables 2 and 3. The reduced forms on military
+  presence have placebo shares of 7.1% (registration) and 6.8% (No share); on log distance 4.4% and
+  3.3%. The authors report Conley standard errors as a robustness check.
+- Lankina and Libman: the exposure is measured for imperial districts and shared by the rayons in
+  one district. Clustering on imperial district lowers the t statistics (3.51 to 3.02; 5.74 to 4.06)
+  but the results survive.
+- Wilfahrt: the published models are logits; a linear probability model is used here, so this is
+  not a reproduction. The archive has the exposure at 20, 25 and 30 km. Under a uniform band over
+  the three radii, schools 2002-09 is significant at 1 of 3 radii (critical value 2.22), schools
+  2009-12 at 3 of 3, clinics at 2 of 3.
+- Wang: with full controls the sample has 43 prefectures, province fixed effects and 15
+  prefecture-level controls. The placebo there is significant 34% to 42% of the time even though the
+  fitted noise is almost unstructured (nugget 0.95), so the over-rejection comes from few clusters
+  and many cluster-level regressors, not from spatial correlation. The real t statistics (6 to 8) are
+  still beyond almost all placebo draws (shares 0.2% to 1.8%).
+- Kustov and Pardelli (APSR 2018): not possible; the archive has latitude but no longitude.
+
 ## Not yet done
 
 - The 20 borderline and other-journal studies with an archive.
-- The district and grid frame (81 archives, 23 with coordinates or shapefiles). Two grid studies and
-  one county study were run in the pilot.
+- District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
+  and nine here. One (Kustov and Pardelli) turned out to lack longitude. Still to do: Homola et al.,
+  Wucherpfennig et al., Hager and Hilbig, Mueller-Crepon (2020), De Juan et al., Harada et al.,
+  Gingerich and Vogler, Grasse, Nemeth et al., Hirose et al., Pardelli and Kustov, Reny and Newman.

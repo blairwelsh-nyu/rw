@@ -1,0 +1,206 @@
+{
+ "shVictims_70|DMilitaryPresence": {
+  "name": "shVictims_70 on DMilitaryPresence",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": 2.0855563961656887,
+  "se": 0.40689243829100025,
+  "t": 5.125571772543352,
+  "moran_resid_I": 0.007936092537436957,
+  "moran_resid_z": 0.311317077269668,
+  "alt_t": {
+   "Conley 50 km": 4.858340742282518,
+   "Conley 100 km": 5.051495444815732,
+   "Conley 200 km": 6.170220428797048,
+   "Conley 346 km": 7.923711530417892,
+   "province": 4.683616003184246
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.65
+  },
+  "moran_exposure_net_real": 0.13220226415835354,
+  "moran_exposure_net_placebo": 0.1713546880380838,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.0,
+  "reject_rate_5pct": 0.086,
+  "abs_t_q95": 2.289905538920362,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.002,
+    "reject_rate_5pct": 0.135
+   }
+  }
+ },
+ "Share_reg70_w2|DMilitaryPresence": {
+  "name": "Share_reg70_w2 on DMilitaryPresence",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": 9.25464656225727,
+  "se": 4.377071319134748,
+  "t": 2.114346760081285,
+  "moran_resid_I": -0.08539568026061893,
+  "moran_resid_z": -2.2253873668007738,
+  "alt_t": {
+   "Conley 50 km": 1.7816582234145717,
+   "Conley 100 km": 1.7729971927864179,
+   "Conley 200 km": 2.1757652494230935,
+   "Conley 346 km": 2.2330633945879166,
+   "province": 1.6703409619236784
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.65
+  },
+  "moran_exposure_net_real": 0.13220226415835354,
+  "moran_exposure_net_placebo": 0.1713546880380838,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.071,
+  "reject_rate_5pct": 0.091,
+  "abs_t_q95": 2.3467539066167884,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.212,
+    "reject_rate_5pct": 0.152
+   }
+  }
+ },
+ "VoteShareNo|DMilitaryPresence": {
+  "name": "VoteShareNo on DMilitaryPresence",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": 2.2423059425208565,
+  "se": 1.0143406828355523,
+  "t": 2.210604366427039,
+  "moran_resid_I": 0.15102153590573505,
+  "moran_resid_z": 4.266168426669686,
+  "alt_t": {
+   "Conley 50 km": 2.9582528135258115,
+   "Conley 100 km": 2.8056640689247843,
+   "Conley 200 km": 3.3949140089485663,
+   "Conley 346 km": 4.360648214771511,
+   "province": 2.8139190618768017
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.65
+  },
+  "moran_exposure_net_real": 0.13220226415835354,
+  "moran_exposure_net_placebo": 0.1713546880380838,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.068,
+  "reject_rate_5pct": 0.107,
+  "abs_t_q95": 2.3274681162119486,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.029,
+    "reject_rate_5pct": 0.127
+   }
+  }
+ },
+ "shVictims_70|LnDistMilitaryBase": {
+  "name": "shVictims_70 on LnDistMilitaryBase",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": -0.6234139385888617,
+  "se": 0.14333986636517088,
+  "t": -4.349201338032924,
+  "moran_resid_I": 0.04012501848922832,
+  "moran_resid_z": 1.2227133378134185,
+  "alt_t": {
+   "Conley 50 km": -3.7510580479981153,
+   "Conley 100 km": -3.926423505874504,
+   "Conley 200 km": -4.951294621750236,
+   "Conley 346 km": -6.619189337574056,
+   "province": -3.633491133650147
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.15
+  },
+  "moran_exposure_net_real": 0.19839825651715387,
+  "moran_exposure_net_placebo": 0.4344075619753365,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.001,
+  "reject_rate_5pct": 0.083,
+  "abs_t_q95": 2.2425542912666785,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.005,
+    "reject_rate_5pct": 0.135
+   }
+  }
+ },
+ "Share_reg70_w2|LnDistMilitaryBase": {
+  "name": "Share_reg70_w2 on LnDistMilitaryBase",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": -2.9800280909400363,
+  "se": 1.3324671394374352,
+  "t": -2.2364739832895224,
+  "moran_resid_I": -0.07760508379438776,
+  "moran_resid_z": -1.9992226956853067,
+  "alt_t": {
+   "Conley 50 km": -1.7175505209696602,
+   "Conley 100 km": -1.707872948021647,
+   "Conley 200 km": -2.230626528262748,
+   "Conley 346 km": -2.5450721326682304,
+   "province": -1.6632050661942568
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.15
+  },
+  "moran_exposure_net_real": 0.19839825651715387,
+  "moran_exposure_net_placebo": 0.4344075619753365,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.044,
+  "reject_rate_5pct": 0.083,
+  "abs_t_q95": 2.1393310106726204,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.187,
+    "reject_rate_5pct": 0.132
+   }
+  }
+ },
+ "VoteShareNo|LnDistMilitaryBase": {
+  "name": "VoteShareNo on LnDistMilitaryBase",
+  "n": 276,
+  "locations": 276,
+  "clusters": 276,
+  "coef": -0.7919692906541782,
+  "se": 0.30603831663583514,
+  "t": -2.587810896883765,
+  "moran_resid_I": 0.14913383181500833,
+  "moran_resid_z": 4.232222944330233,
+  "alt_t": {
+   "Conley 50 km": -2.987133574237355,
+   "Conley 100 km": -2.922278346787103,
+   "Conley 200 km": -3.1309075137756213,
+   "Conley 346 km": -3.60353294833808,
+   "province": -2.78440623639336
+  },
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.15
+  },
+  "moran_exposure_net_real": 0.19839825651715387,
+  "moran_exposure_net_placebo": 0.4344075619753365,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.033,
+  "reject_rate_5pct": 0.099,
+  "abs_t_q95": 2.3786007115035463,
+  "other_se": {
+   "province": {
+    "share_abs_t_ge": 0.02,
+    "reject_rate_5pct": 0.095
+   }
+  }
+ }
+}
