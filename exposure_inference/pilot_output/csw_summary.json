@@ -1,0 +1,67 @@
+{
+ "model5_rugg_var": {
+  "n": 64458,
+  "clusters": 2237,
+  "countries": 183,
+  "coef": 0.024696953911728704,
+  "se": 0.021751311378135706,
+  "t": 1.1354236754917655,
+  "moran_resid_I": 0.6312261227732201,
+  "moran_resid_z": 342.6017788163591,
+  "moran_exposure_net_real": 0.7204982852896175,
+  "moran_exposure_net_placebo_mean": 0.6485129391969927,
+  "alt_se": {
+   "administrative unit (published)": 0.021751311378135706,
+   "heteroskedasticity-robust": 0.0042786520459484655,
+   "Conley 250 km": 0.013853351503689172,
+   "Conley 500 km": 0.019979901437839197,
+   "Conley 1000 km": 0.024518391188695816,
+   "5-degree cells": 0.01666132250001057,
+   "10-degree cells": 0.022879977502386604,
+   "country": 0.02433201277598442
+  },
+  "alt_t": {
+   "administrative unit (published)": 1.1354236754917655,
+   "heteroskedasticity-robust": 5.772134225103605,
+   "Conley 250 km": 1.7827421692975784,
+   "Conley 500 km": 1.2360898770479445,
+   "Conley 1000 km": 1.0072828074916764,
+   "5-degree cells": 1.4822925318031048,
+   "10-degree cells": 1.0794133826902832,
+   "country": 1.0149983948760901
+  },
+  "fit": {
+   "range_km": 200,
+   "nugget": 0.05
+  },
+  "placebo_reps": 1000,
+  "placebo": {
+   "share_abs_t_ge_published": 0.439,
+   "reject_rate_5pct": 0.165,
+   "abs_t_q95": 2.9026738075820813,
+   "t_sd": 1.4482442433812694
+  },
+  "placebo_other_se": {
+   "hc": {
+    "t": 5.772134225103605,
+    "share_abs_t_ge": 0.283,
+    "reject_rate_5pct": 0.719
+   },
+   "country": {
+    "t": 1.0149983948760901,
+    "share_abs_t_ge": 0.426,
+    "reject_rate_5pct": 0.128
+   },
+   "cell5": {
+    "t": 1.4822925318031048,
+    "share_abs_t_ge": 0.368,
+    "reject_rate_5pct": 0.217
+   },
+   "cell10": {
+    "t": 1.0794133826902832,
+    "share_abs_t_ge": 0.409,
+    "reject_rate_5pct": 0.126
+   }
+  }
+ }
+}

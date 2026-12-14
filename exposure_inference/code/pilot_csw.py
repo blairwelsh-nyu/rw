@@ -5,13 +5,19 @@ Table 1 Models 5 and 6 (authors' do-file): number of ethnic groups in a PRIO-GRI
 (variance of ruggedness; mean ruggedness), distance to capital and border, cell area, three crop
 suitability measures and country fixed effects; standard errors clustered by administrative unit.
 Cell centroids come from the PRIO-GRID row and column numbers (0.5 degree cells).
-Noise is simulated within blocks: countries, with countries of more than 3,000 cells cut into
-30-degree longitude bands.
+Noise is simulated within blocks: countries, with countries of more than 1,500 cells cut into
+15-degree longitude bands.
 """
 import sys, json
 import numpy as np, pandas as pd
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
 import spatial
+from scipy.spatial import cKDTree
+
+
+def xyz(la, lo):
+    la, lo = np.radians(la), np.radians(lo)
+    return np.column_stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)])
 
 f, out = sys.argv[1], sys.argv[2]
 rng = np.random.default_rng(20261215)
@@ -50,13 +56,19 @@ for model, xvar in (('model5_rugg_var', 'rugg_var'), ('model6_rugged', 'rugged')
     e = yt - b * xr
     print(model, 'n', n, 'clusters', G, 'countries', len(np.unique(cc)), 'coef %.4f se %.4f t %.2f' % (b, se, t_pub), flush=True)
 
-    nb = spatial.knn_weights(lat, lon, 8)
+    P3 = xyz(lat, lon); tree = cKDTree(P3)
+    nb = tree.query(P3, 9)[1][:, 1:]
+    print('  neighbours done', flush=True)
     mI, mz, mp = spatial.moran(e, nb, rng, perms=199)
     mx = spatial.moran(xr, nb)[0]
     alt = {'administrative unit (published)': se,
            'heteroskedasticity-robust': float(np.sqrt(n / (n - k) * (infl ** 2).sum()))}
-    for bw in (250, 500, 1000):
-        alt[f'Conley {bw} km'] = spatial.conley_se(infl, lat, lon, bw)
+    for bw in (250, 500):
+        m = tree.sparse_distance_matrix(tree, 2 * np.sin(bw / 6371.0 / 2), output_type='ndarray')
+        dkm = 2 * 6371.0 * np.arcsin(np.clip(m['v'] / 2, 0, 1))
+        alt[f'Conley {bw} km'] = float(np.sqrt((infl[m['i']] * infl[m['j']] * (1 - dkm / bw)).sum()))
+        del m, dkm
+        print('  Conley', bw, 'done', flush=True)
     for sdeg in (5, 10):
         alt[f'{sdeg}-degree cells'] = spatial.grouped_se(infl, np.floor(lat / sdeg).astype(int) * 1000 + np.floor(lon / sdeg).astype(int))[0]
     alt['country'] = spatial.grouped_se(infl, cc)[0]
@@ -65,7 +77,7 @@ for model, xvar in (('model5_rugg_var', 'rugg_var'), ('model6_rugged', 'rugged')
 
     # blocks for fitting and simulating the noise
     size = pd.Series(cc).map(pd.Series(cc).value_counts()).to_numpy()
-    block = np.where(size > 3000, cc * 100 + np.floor((lon + 180) / 30), cc * 100 + 99).astype(int)
+    block = np.where(size > 1500, cc * 100 + np.floor((lon + 180) / 15), cc * 100 + 99).astype(int)
     fitp = spatial.fit_exp_nugget(xr, lat, lon, block, ranges=RANGES)
     print('  ML fit of exposure net of controls: range %s km, nugget %.2f, largest block %d'
           % (fitp['rho'], fitp['tau'], np.bincount(np.unique(block, return_inverse=True)[1]).max()), flush=True)
@@ -82,6 +94,8 @@ for model, xvar in (('model5_rugg_var', 'rugg_var'), ('model6_rugged', 'rugged')
         tt[r] = tcl(bp, ip)
         alt_t['hc'][r] = bp / np.sqrt(n / (n - k) * (ip ** 2).sum())
         alt_t['country'][r] = bp / gse(ip, labc); alt_t['cell5'][r] = bp / gse(ip, lab5); alt_t['cell10'][r] = bp / gse(ip, lab10)
+        if r % 200 == 0:
+            print('  draw', r, flush=True)
         if r < 100:
             mor[r] = spatial.moran(pr, nb)[0]
     real_alt = dict(hc=b / alt['heteroskedasticity-robust'], country=b / alt['country'],
