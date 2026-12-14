@@ -18,11 +18,11 @@ outside the repository. Pilot studies are described in `pilot_results.md`.
 | Isaksson (IO 2020) | Not possible: archive has code only | | |
 | DiGiuseppe and Haer (JPR 2023) | Not possible now: the PRIO file server asks for a login | | |
 | Andrabi, Daniels and Das (JDE 2026) | Data must be requested | | |
-| Pengl, Roessler and Rueda (APSR 2022) | Not yet examined | | |
-| Pickbourn, Caraher and Ndikumana (World Development 2022) | Not yet examined | | |
+| Pengl, Roessler and Rueda (APSR 2022) | Close, against the authors' posted table (0.0128 (0.0044) against 0.013 (0.004); same N) | Done, with buffers I constructed | Done: 12.0% of placebos beat the published t |
+| Pickbourn, Caraher and Ndikumana (World Development 2022) | Runs; published table not readable from here | Done | Not possible: no household coordinates. District clustering only |
 
-Of the ten studies examined so far, both diagnostics can be run in two, one diagnostic in three, and
-neither in five. The usual obstacle is that posted archives omit survey coordinates.
+Of the twelve studies, both diagnostics can be run in three, one diagnostic in four, and neither in
+five. The usual obstacle is that posted archives omit survey coordinates.
 
 ## Knutsen, Kotsadam, Olsen and Wig (2017), "Mining and Local Corruption in Africa"
 
@@ -84,11 +84,54 @@ correlation (Moran's I between -0.02 and 0.03). The noise matches the proximity 
 (Moran's I 0.65 against 0.82) and the other two exposures poorly (0.21 against 0.02 for the event
 count; 0.03 against 0.19 for the indicator), so those placebo figures are rough.
 
+## Pengl, Roessler and Rueda (2022), "Cash Crops, Print Technologies, and the Politicization of Ethnicity in Africa"
+
+Afrobarometer respondents; the archive includes survey-location coordinates. The exposure is whether
+the location lies in a colonial cash-crop area. Script: `code/audit_pengl.py`.
+
+- Reproduction of the first column of the authors' posted table: 0.0128 (0.0044), t = 2.91,
+  N = 126,995, 13,075 locations. Posted: 0.013 (0.004), N = 126,995.
+- Diagnostic A. The published measure is a polygon. I added buffers of 5 to 100 km around the
+  polygons, which is my construction and not the authors'. Critical value 2.44; uniform interval for
+  the published measure 0.0021 to 0.0235. All 8 definitions have the same sign; 7 are significant
+  one at a time and 6 under the band.
+- Diagnostic B. Moran's I of the residuals is 0.090 (z = 17.3). The t statistic falls from 2.91 with
+  location clusters to 1.55 to 1.57 with Conley standard errors (100 to 500 km), 1.58 and 1.67 with
+  1 and 2 degree cells, and 1.41 with country clusters.
+- Noise placebo (1,000 draws; fitted range 50 km, nugget 0.05): 12.0% of placebo exposures give a
+  |t| at least as large as the published one. With location clusters the placebo rejects at the 5%
+  level 30.4% of the time; with 2 degree cells 12.0%; with country clusters 9.7%.
+- The authors' own posted table includes a spatial two-stage column with a smaller coefficient
+  (0.003 (0.007)), so the paper does not rest on this column alone.
+
+## Pickbourn, Caraher and Ndikumana (2022), Uganda water projects
+
+Uganda panel households, radii of 1, 5, 10, 15, 20 and 25 km in the archive; no household
+coordinates. The published table could not be read from here, so the estimates are unverified.
+Script: `code/audit_pick.py`.
+
+- Improved water source (n = 43,057; 1,930 households): significant at 5 of 6 radii one at a time
+  and under the band (critical value 2.56; t from 2.96 to 3.72 for 5 to 25 km; 0.43 at 1 km). With
+  district clusters (99 districts) only 2 of 6 radii are significant.
+- Travel time to water: not significant at any radius.
+- Waiting time: significant at 1 and 5 km one at a time, at 5 km only under the band, and the sign
+  changes at 25 km.
+
+## Huang and Cao (2023), Chinese aid and preference for experts (Foreign Policy Analysis)
+
+Not in a listed journal. Afrobarometer, no coordinates, but the archive has distances, and the
+authors report a sweep of radii from 20 to 50 km. Published table not readable from here, so the
+estimates are unverified. The rebuilt exposure equals the archive variables in every row. Script:
+`code/audit_hc.py`.
+
+- At 20 km: active minus inactive 0.104 (0.036), t = 2.87 (n = 11,039; 1,299 clusters).
+- Authors' sweep, 31 radii: critical value 2.58; uniform interval 0.010 to 0.198; all 31 have the
+  same sign; 6 significant one at a time, 3 under the band.
+- Grid of 10 to 100 km, 9 radii: critical value 2.64; uniform interval 0.008 to 0.200.
+- t with region clusters 3.03; with country clusters 3.21 (15 countries).
+
 ## Not yet done
 
-- Pengl, Roessler and Rueda; Pickbourn, Caraher and Ndikumana (listed core, archives not yet examined).
-- Huang and Cao (Foreign Policy Analysis 2023): archive has distances and radii from 20 to 50 km, so
-  Diagnostic A is feasible. Not in a listed journal.
 - The 20 borderline and other-journal studies with an archive.
 - The district and grid frame (81 archives, 23 with coordinates or shapefiles). Two grid studies and
   one county study were run in the pilot.

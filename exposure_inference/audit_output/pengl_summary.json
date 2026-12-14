@@ -1,0 +1,52 @@
+{
+ "n": 126995,
+ "locations": 13075,
+ "coef": 0.012776656244702228,
+ "se": 0.0043847565633690685,
+ "t": 2.9138804081942387,
+ "A": {
+  "supt_crit": 2.439847128006661,
+  "uniform_ci_polygon": [
+   0.002078520536557849,
+   0.02347479195284661
+  ],
+  "specs": 8,
+  "same_sign": 8,
+  "excl_zero_pointwise": 7,
+  "excl_zero_uniform": 6
+ },
+ "B": {
+  "moran_resid_I": 0.08976022685870641,
+  "moran_resid_z": 17.2641298221242,
+  "alt_t": {
+   "location (published)": 2.9138804081942387,
+   "Conley 100 km": 1.5530192838344503,
+   "Conley 250 km": 1.5670021712504572,
+   "Conley 500 km": 1.5615899611050021,
+   "1-degree cells": 1.5790384582307768,
+   "2-degree cells": 1.665671091553182,
+   "country": 1.4126310264475783
+  },
+  "exposure_variance_within_location": 1.4836152174018113e-31,
+  "noise": {
+   "range_km": 50,
+   "nugget": 0.05
+  },
+  "moran_exposure_net_real": 0.8690991790236807,
+  "moran_exposure_net_placebo": 0.7178056666675015,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.12,
+  "reject_rate_5pct": 0.304,
+  "abs_t_q95": 3.506151898293344,
+  "other_se": {
+   "2-degree cells": {
+    "share_abs_t_ge": 0.187,
+    "reject_rate_5pct": 0.12
+   },
+   "country": {
+    "share_abs_t_ge": 0.231,
+    "reject_rate_5pct": 0.097
+   }
+  }
+ }
+}
