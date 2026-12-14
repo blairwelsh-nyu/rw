@@ -255,6 +255,17 @@ place of the ordered probit, so this is not a reproduction. Script: `code/audit_
 - 30 km: t = -1.76 unclustered, -1.55 on enumeration areas. Critical value over the two radii 2.24.
 - Preference for democracy: not significant at either radius.
 
+### Homola, Pereira and Tavits (APSR 2020), distance to concentration camps
+
+Listed in the district frame. EVS respondents (n = 2,075); the exposure is the distance from the
+respondent's district to the nearest camp, so it is shared within district. The authors use lm()
+with default standard errors. The analysis file has no coordinates, so only clustering is examined.
+This study has already been reanalysed in print by others. Script: `code/audit_hom.py`.
+
+- Intolerance: -0.0112; t = -3.88 with default errors, -1.70 clustered on rebuilt districts (150), -1.48 on states (16), -1.42 on nearest camp (10).
+- Resentment: -0.1162; t = -6.78 with default errors, -2.59 clustered on rebuilt districts (150), -2.16 on states (16), -2.74 on nearest camp (10).
+- Far-right support: -0.0013; t = -2.01 with default errors, -1.36 clustered on rebuilt districts (150), -1.47 on states (16), -1.59 on nearest camp (10).
+
 ### Not possible or not applicable
 
 - Wallace, Zepeda-Millan and Jones-Correa (AJPS 2014): one radius, no coordinates.
@@ -265,13 +276,14 @@ place of the ordered probit, so this is not a reproduction. Script: `code/audit_
 - Di Salvatore et al. (AJPS 2026): difference-in-differences across districts; the exposure is not a
   buffer and a time-invariant placebo is absorbed by the district effects.
 - Wegenast, Khanna and Schneider (ISQ 2020): the archive holds no replication files.
+- Thomas et al. (JDE 2020): a regression discontinuity at 40 m from an electricity pole, not a buffer.
 - Not yet examined: Lyall, Blair and Imai (2013); Lyall, Shiraito and Imai (2015); Yeandle (2025);
-  Henn (2023); Christensen (2019); Thomas et al. (2020); Mueller-Crepon (2023); three further Tuki
+  Henn (2023); Christensen (2019); Mueller-Crepon (2023); three further Tuki
   studies.
 
 ## Not yet done
 
 - Borderline and other-journal survey studies: see the list of those not yet examined above.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
-  and nine here. One (Kustov and Pardelli) turned out to lack longitude. Still to do: Homola et al.,
+  and twelve here. Two lack longitude and one needs R. Still to do:
   Mueller-Crepon (2020), Harada et al., Grasse, Nemeth et al., Hirose et al.

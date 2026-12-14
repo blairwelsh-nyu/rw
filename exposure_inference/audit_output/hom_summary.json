@@ -1,0 +1,35 @@
+{
+ "intolerance": {
+  "n": 2075,
+  "est": -0.011175940744154143,
+  "t_default": -3.880577545653146,
+  "t_district": -1.7008834827032362,
+  "district_clusters": 150,
+  "t_state": -1.477788257446968,
+  "state_clusters": 16,
+  "t_closest_camp": -1.4215424287867582,
+  "closest_camp_clusters": 10
+ },
+ "resentment": {
+  "n": 2075,
+  "est": -0.11616214442770316,
+  "t_default": -6.780527463851452,
+  "t_district": -2.590783884158117,
+  "district_clusters": 150,
+  "t_state": -2.1645243832949514,
+  "state_clusters": 16,
+  "t_closest_camp": -2.7400521574362737,
+  "closest_camp_clusters": 10
+ },
+ "far_right": {
+  "n": 2075,
+  "est": -0.0012975999568234518,
+  "t_default": -2.0085386975516046,
+  "t_district": -1.3565604102264426,
+  "district_clusters": 150,
+  "t_state": -1.4696229653219728,
+  "state_clusters": 16,
+  "t_closest_camp": -1.591348201547783,
+  "closest_camp_clusters": 10
+ }
+}
