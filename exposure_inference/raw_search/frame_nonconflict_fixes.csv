@@ -1,0 +1,49 @@
+citation_match,field,new_value,source,verification
+Racing to the bottom,radii_km,50,"PRIO open-access PDF of published article (World Development 106:284-298), Section 3 and Table 1",full text
+Racing to the bottom,alternatives_reported,25 and 75 km cut-offs (Table 2); probit; alternative union-involvement codings; ODA-like projects only; urban/rural and occupation splits,"PRIO open-access PDF of published article, Table 2",full text
+Racing to the bottom,se_choice,clustered at Afrobarometer survey cluster,"PRIO open-access PDF of published article, table notes",full text
+Racing to the bottom,headline_coef,"Ongoing50 = -0.058 (SE 0.012) with region FE; ongoing-minus-future difference = -0.071 (union member, Table 1 col. 2)","PRIO open-access PDF of published article, Table 1",full text
+Racing to the bottom,headline_t,-4.8 (coefficient/SE for Ongoing50; F test ongoing50-future50 = 23.2 so |t| = 4.8 for the difference),"PRIO open-access PDF of published article, Table 1",full text
+Racing to the bottom,window,ongoing project within 50 km at interview vs. future (not yet started) project within 50 km; reference group has no project within 50 km,"PRIO open-access PDF of published article, Section 3",full text
+"Kotsadam, Ostby",radii_km,50,"PRIO open-access PDF of published article (World Development 105:59-69), Section 6 and Table 3",full text
+"Kotsadam, Ostby",alternatives_reported,25 km buffer (Table 3 cols 3-4 and 6; appendix repeats mechanism analyses at 25 km); migration and distance robustness in appendix,"PRIO open-access PDF of published article, Table 3",full text
+"Kotsadam, Ostby",se_choice,clustered at DHS cluster,"PRIO open-access PDF of published article, table notes",full text
+"Kotsadam, Ostby",headline_coef,Active 50 km = -0.010 (SE 0.002) with mother fixed effects (Table 3 col. 5); cross-sectional active-minus-inactive difference = -0.0106,"PRIO open-access PDF of published article, Table 3",full text
+"Kotsadam, Ostby",headline_t,-5.0 (coefficient/SE; minus signs are dropped in the PDF text layer and were restored from the text's description of a 1 percentage point reduction),"PRIO open-access PDF of published article, Table 3",full text
+"Kotsadam, Ostby",window,child born after project start within 50 km (active) vs. born before start of a later project within 50 km (inactive); mother fixed effects compare siblings,"PRIO open-access PDF of published article, Section 6",full text
+Durevall & Isaksson,radii_km,10,Search-result excerpts of the working-paper versions (IFN WP 1448 / Gothenburg WP 830; AidData WP 123): benchmark treats a child as exposed if born 0-3 years after start of a project located within 10 km of the DHS cluster. Published WD text not read,snippet
+Durevall & Isaksson,alternatives_reported,5 km cut-off (similar but less precise per working paper); wider cut-offs said to be uninformative because nearly all children then have ongoing projects nearby,Search-result excerpts of IFN WP 1448 / Gothenburg WP 830,snippet
+Durevall & Isaksson,window,child born in project start year or up to 3 years after start of a project within 10 km (early-life exposure) vs. other children near sites,Search-result excerpts of IFN WP 1448 and AidData WP 123,snippet
+Durevall & Isaksson,doi,10.1016/j.worlddev.2024.106689 (confirmed; no change),IDEAS/RePEc record eee:wdevel:v182y2024,abstract
+Konte & Vincent,radii_km,50,Abstracts of working-paper versions (UNU-MERIT WP 2019-041; World Bank PRWP 9385): 'residents living within 50 km to an active mine'. Published WD text not read,abstract
+Konte & Vincent,event_data,SNL Metals & Mining (S&P) mine locations and status,IDEAS/RePEc abstract of the published WD article,abstract
+Konte & Vincent,window,within 50 km of an active mine vs. within 50 km of a non-active (not yet active) mine; difference-in-differences,WD abstract (IDEAS/RePEc) and working-paper abstracts,abstract
+Konte & Vincent,survey,"Afrobarometer 2005-2015 (more than 130,000 respondents; enumeration-area coordinates)",IDEAS/RePEc abstract of the published WD article,abstract
+Konte & Vincent,verification,abstract,IDEAS/RePEc,abstract
+Castet,doi,10.1016/j.worlddev.2024.106597,IDEAS/RePEc record eee:wdevel:v179y2024 (single author Antoine Castet confirmed),abstract
+Castet,radii_km,,"The '15-50 km treated' band could not be confirmed in any abstract, RePEc record or search excerpt; ScienceDirect and the author's PDF host are not reachable. Abstract only says children 'living in the vicinity of 45 LSLAs' / 'living close to LSLAs'. Radius should be left blank until the article is read",abstract
+Castet,window,before vs. after acquisition among children living near LSLAs (staggered difference-in-differences across deals since early 2000s),IDEAS/RePEc abstract,abstract
+Castet,survey,"DHS, African countries (surveys 2005-2018 per search excerpt); 18,276 children near 45 LSLAs",IDEAS/RePEc abstract,abstract
+Castet,event_data,Land Matrix Initiative deals supplemented by author's own research on locations/dates,IDEAS/RePEc abstract,abstract
+Castet,headline_coef,dietary diversity scores of children living close to LSLAs reduced by 20 per cent after acquisition,IDEAS/RePEc abstract,abstract
+Castet,verification,abstract,IDEAS/RePEc,abstract
+Bahia,doi,10.1016/j.jdeveco.2024.103314 (confirmed; no change),IDEAS/RePEc record eee:deveco:v170y2024 (DOI meta tag),abstract
+"Zhou, Grossman",doi,10.1016/j.worlddev.2023.106203 (confirmed; no change),IDEAS/RePEc record eee:wdevel:v166y2023 (DOI meta tag),abstract
+Knutsen & Kotsadam (2020),doi,10.1016/j.worlddev.2019.104729 (confirmed; no change),IDEAS/RePEc record eee:wdevel:v127y2020 (DOI meta tag),abstract
+"Wegenast, Richetta",doi,10.1016/j.worlddev.2022.106038 (confirmed; no change),IDEAS/RePEc record eee:wdevel:v159y2022 (DOI meta tag),abstract
+"Bove, Di Salvatore",doi,10.1016/j.jdeveco.2023.103226,IDEAS/RePEc record eee:deveco:v167y2024 (DOI meta tag),abstract
+Alix-Garcia,doi,10.1016/j.jdeveco.2017.09.005,IDEAS/RePEc record eee:deveco:v130y2018p66-83 (DOI meta tag),abstract
+Kotsadam & Tolonen,doi,10.1016/j.worlddev.2016.01.007,IDEAS/RePEc record eee:wdevel:v83y2016p325-339 (DOI meta tag),abstract
+von der Goltz,doi,10.1016/j.jdeveco.2018.05.005,IDEAS/RePEc record eee:deveco:v139y2019p1-16 (DOI meta tag),abstract
+"McCauley, Pearson",doi,10.1016/j.worlddev.2021.105738,IDEAS/RePEc record eee:wdevel:v150y2022 (DOI meta tag),abstract
+Deininger & Xia,doi,10.1016/j.worlddev.2016.06.016,IDEAS/RePEc record eee:wdevel:v87y2016p227-241 (DOI meta tag),abstract
+"Lay, Nolte",doi,10.1016/j.worlddev.2020.105277,IDEAS/RePEc record eee:wdevel:v140y2021 (DOI meta tag),abstract
+Calvi & Mantovanelli,doi,10.1016/j.jdeveco.2018.07.009,IDEAS/RePEc record eee:deveco:v135y2018p285-303 (DOI meta tag),abstract
+"Okoye, Pongou",doi,10.1016/j.jdeveco.2019.06.009,IDEAS/RePEc record eee:deveco:v140y2019p320-354 (DOI meta tag),abstract
+Cage & Rueda,doi,10.1257/app.20140379 (confirmed; no change),"Search-result listing of the AEA article page (aeaweb.org article id 10.1257/app.20140379; AEJ Applied 8(3):69-99, July 2016); IDEAS/RePEc record aea:aejapp:v8y2016i3p69-99 confirms title, authors, volume and pages but carries no DOI tag",snippet
+Cage & Rueda,replication_url,replication data package posted on the AEA article page (openICPSR deposit number not seen),Search-result summary of aeaweb.org article page,snippet
+Knutsen & Kotsadam (2020),radii_km,,"Still not established: abstract, RePEc and search excerpts give no cut-off; the authors' working-paper PDF and ScienceDirect are not reachable. Same-team papers use 50 km (25/75 km alternatives) but that is not evidence for this paper",abstract
+"Wegenast, Khanna",radii_km,,"Still not established: ISQ full text paywalled (academic.oup.com returns 403), no working paper located. Search excerpts give 92,762 Afrobarometer respondents linked to 496 industrial mines but no buffer radius; sister papers by the same group use 25 km (Wegenast & Beck, WD 2020) and 50 km (Wegenast et al., WD 2019)",snippet
+"Wegenast, Richetta",radii_km,,"Still not established: abstract and search excerpts give ~71,000 Afrobarometer respondents and 226 georeferenced land deals, difference-in-differences plus IV, but no buffer radius",abstract
+"Wegenast, Krauser",doi,10.1016/j.worlddev.2019.02.007,IDEAS/RePEc record eee:wdevel:v118y2019p39-51 (DOI meta tag),abstract
+"Wegenast, Krauser",alternatives_reported,buffer zones of different sizes around each respondent (sizes not seen),Search-result excerpt of the article / GIGA working-paper version,snippet
