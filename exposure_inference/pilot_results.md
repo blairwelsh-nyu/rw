@@ -114,8 +114,9 @@ alternative windows. The radius grid is therefore four points, all above the 10 
 Placebo construction. Exposure varies by location and birth cohort, so the noise is a space-time field
 (exponential in space within country, first-order autoregressive across years), thresholded to match each
 country's number of high-intensity location-years, then summed over each child's ages. The calibration
-matches the exposure's spatial correlogram only roughly and understates its year-to-year persistence
-(0.07 against 0.21).
+matches the exposure's spatial correlogram only roughly and understates its clustering at the shortest
+distances (first distance bin 2.37 against 3.27), so this percentage is also likely too favourable to
+the published result.
 
 ## Acharya, Blackwell and Sen (2016), "The Political Legacy of American Slavery"
 
