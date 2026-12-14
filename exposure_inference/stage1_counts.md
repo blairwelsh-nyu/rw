@@ -43,14 +43,28 @@ studies have already had a spatial-noise check. Verification: full text 8, abstr
 
 ## Decision point 1
 
-Against the brief's thresholds (survey-exposure studies with usable replication files):
+PI direction (14 December 2026): the survey-exposure frame and the district and grid frame are one
+article, not a main paper and a fallback, unless that proves infeasible.
 
-- Conflict only: 3 core studies with an archive in the listed journals. Too thin.
-- Conflict and non-conflict combined: 12. Letter-sized (10 to 15).
-- A stricter reading of "usable": both diagnostics need coordinates to rebuild exposure at other radii.
-  Only 5 archives appear to include them. For Afrobarometer and DHS studies the coordinates can be
-  obtained separately under their restricted-access procedures, so the binding count depends on that
-  access.
+On that reading the population is every listed-journal study in either frame: 94 survey-exposure and 103
+district or grid candidates, with 25 and 80 located archives. That is well above the brief's threshold
+for a Research Article (more than 15 with usable replication files), before verification.
+
+How the two diagnostics map onto one article:
+
+- The spatial noise placebo (Diagnostic B) applies to every study in both frames. It is the common spine.
+- The uniform band (Diagnostic A) applies where the researcher chose a radius and window, which is the
+  survey-exposure frame. Its counterpart in the other frame is the choice of unit or cell size, already
+  treated by Lee, Rogers and Soifer (2025) and Suzuki (2022).
+
+Constraints that remain:
+
+- Conflict-only survey-exposure studies with an archive in the listed journals: 3 core. Conflict cannot
+  carry the survey-exposure part alone; non-conflict exposures are needed.
+- Both diagnostics need coordinates. Archives that appear to include them: 6 of 25 (survey-exposure) and
+  23 of 80 (district and grid). The rest need restricted Afrobarometer or DHS coordinates, or shapefiles
+  matched to unit identifiers.
+- Both frames are candidate lists. Verified at full text or code: 12 of 94 and 8 of 103.
 
 ## Listed-journal World Development and JDE rows with no radius recorded
 
