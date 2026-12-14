@@ -1,0 +1,18 @@
+{
+ "variant": "common",
+ "reps": 500,
+ "valid_draws": 500,
+ "coef_published": -0.11646437880571514,
+ "t_published": -2.693253825718034,
+ "rebuilt_equal_share": 0.9939752145692913,
+ "coef_rebuilt": -0.11583956901720867,
+ "t_rebuilt": -3.1400176843236576,
+ "share_abs_t_ge_published": 0.066,
+ "reject_rate_5pct": 0.164,
+ "t_mean": -0.10904677404942739,
+ "t_sd": 1.4251866131901827,
+ "abs_t_q95": 2.905435645950588,
+ "mean_exposure_real": 0.08741865915769464,
+ "mean_exposure_placebo": 0.031250414372971026,
+ "mean_corr_with_real_exposure": 0.20851910244661886
+}

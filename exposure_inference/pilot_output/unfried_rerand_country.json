@@ -1,0 +1,18 @@
+{
+ "variant": "country",
+ "reps": 500,
+ "valid_draws": 500,
+ "coef_published": -0.11646437880571514,
+ "t_published": -2.693253825718034,
+ "rebuilt_equal_share": 0.9939752145692913,
+ "coef_rebuilt": -0.11583956901720867,
+ "t_rebuilt": -3.1400176843236576,
+ "share_abs_t_ge_published": 0.052,
+ "reject_rate_5pct": 0.18,
+ "t_mean": -0.32557995286147057,
+ "t_sd": 1.3862591504817232,
+ "abs_t_q95": 2.7257479289428606,
+ "mean_exposure_real": 0.08741865915769464,
+ "mean_exposure_placebo": 0.029281002065105952,
+ "mean_corr_with_real_exposure": 0.2112021996401226
+}
