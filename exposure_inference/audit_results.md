@@ -302,7 +302,7 @@ This study has already been reanalysed in print by others. Script: `code/audit_h
 
 ## Not yet done
 
-- Borderline and other-journal survey studies: see the list of those not yet examined above.
+- Borderline and other-journal survey studies: all archives have been opened or classified; see the list above for those not run.
 - District and grid frame: 23 archives have coordinates or shapefiles. Three were run in the pilot
   and twelve here. Two lack longitude. Not run: Gingerich and Vogler and Harada et al. (exposure or
   analysis file is assembled in long R scripts, and there is no R here); Mueller-Crepon (2020; Cox
