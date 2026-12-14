@@ -1,0 +1,176 @@
+{
+ "dem": {
+  "n": 1152,
+  "coef": -0.12659103731219976,
+  "se": 0.042504121338986525,
+  "t": -2.9783238265905583,
+  "moran_resid_I": 0.030195402942809507,
+  "moran_resid_z": 1.757057897823062,
+  "moran_resid_p": 0.037,
+  "alt_se": {
+   "conventional (published)": 0.042504121338986525,
+   "heteroskedasticity-robust": 0.05070508758407935,
+   "Conley 100 km": 0.05332001921660246,
+   "Conley 300 km": 0.05597872345612603,
+   "Conley 500 km": 0.055016102809914855,
+   "state clusters": 0.05161653842297003,
+   "2-degree cells": 0.05592039545378475
+  },
+  "alt_t": {
+   "conventional (published)": -2.9783238265905583,
+   "heteroskedasticity-robust": -2.4966141139641276,
+   "Conley 100 km": -2.37417463782126,
+   "Conley 300 km": -2.2614134352566464,
+   "Conley 500 km": -2.300981546249871,
+   "state clusters": -2.452528611563481,
+   "2-degree cells": -2.2637722119976877
+  },
+  "fit_raw": {
+   "range_km": 200,
+   "nugget": 0.0
+  },
+  "fit_net_of_controls": {
+   "range_km": 75,
+   "nugget": 0.05
+  },
+  "moran_exposure_real": 0.7988445975742173,
+  "moran_exposure_placebo_raw_mean": 0.764693953969558,
+  "placebo_raw": {
+   "share_abs_t_ge_published": 0.056,
+   "reject_rate_5pct": 0.204,
+   "abs_t_q95": 3.0347233761033015
+  },
+  "placebo_net_of_controls_robust": {
+   "t": -2.4966141139641276,
+   "share_abs_t_ge": 0.038,
+   "reject_rate_5pct": 0.114
+  },
+  "placebo_net_of_controls_conley300": {
+   "t": -2.2614134352566464,
+   "share_abs_t_ge": 0.083,
+   "reject_rate_5pct": 0.122
+  },
+  "weight_share_top_5pct_counties": 0.40471587345716237,
+  "placebo_net_of_controls": {
+   "share_abs_t_ge_published": 0.056,
+   "reject_rate_5pct": 0.194,
+   "abs_t_q95": 3.029455274898829
+  }
+ },
+ "affirm": {
+  "n": 1152,
+  "coef": -0.1450536859258855,
+  "se": 0.036418944880001934,
+  "t": -3.982918406994711,
+  "moran_resid_I": 0.01917659602814745,
+  "moran_resid_z": 1.0443414947421816,
+  "moran_resid_p": 0.157,
+  "alt_se": {
+   "conventional (published)": 0.036418944880001934,
+   "heteroskedasticity-robust": 0.038034790233167644,
+   "Conley 100 km": 0.039783107224675304,
+   "Conley 300 km": 0.04047796667179168,
+   "Conley 500 km": 0.040035626803636905,
+   "state clusters": 0.04186637334708063,
+   "2-degree cells": 0.03852185161588444
+  },
+  "alt_t": {
+   "conventional (published)": -3.982918406994711,
+   "heteroskedasticity-robust": -3.813710685313408,
+   "Conley 100 km": -3.6461125348177066,
+   "Conley 300 km": -3.583522045512494,
+   "Conley 500 km": -3.6231151478489796,
+   "state clusters": -3.4646823770323105,
+   "2-degree cells": -3.765491009421592
+  },
+  "fit_raw": {
+   "range_km": 200,
+   "nugget": 0.0
+  },
+  "fit_net_of_controls": {
+   "range_km": 75,
+   "nugget": 0.05
+  },
+  "moran_exposure_real": 0.7988445975742173,
+  "moran_exposure_placebo_raw_mean": 0.7647631819947608,
+  "placebo_raw": {
+   "share_abs_t_ge_published": 0.004,
+   "reject_rate_5pct": 0.165,
+   "abs_t_q95": 2.78449048316491
+  },
+  "placebo_net_of_controls_robust": {
+   "t": -3.813710685313408,
+   "share_abs_t_ge": 0.002,
+   "reject_rate_5pct": 0.088
+  },
+  "placebo_net_of_controls_conley300": {
+   "t": -3.583522045512495,
+   "share_abs_t_ge": 0.005,
+   "reject_rate_5pct": 0.103
+  },
+  "weight_share_top_5pct_counties": 0.40471587345716237,
+  "placebo_net_of_controls": {
+   "share_abs_t_ge_published": 0.008,
+   "reject_rate_5pct": 0.156,
+   "abs_t_q95": 2.7914121035889647
+  }
+ },
+ "resent": {
+  "n": 1027,
+  "coef": 0.46305823592573453,
+  "se": 0.13910646672202165,
+  "t": 3.3288045253213867,
+  "moran_resid_I": -0.015013211735601354,
+  "moran_resid_z": -0.7090791903008473,
+  "moran_resid_p": 0.748,
+  "alt_se": {
+   "conventional (published)": 0.13910646672202165,
+   "heteroskedasticity-robust": 0.16751887384673578,
+   "Conley 100 km": 0.17647690113480238,
+   "Conley 300 km": 0.1823114085428049,
+   "Conley 500 km": 0.1678334615840381,
+   "state clusters": 0.15366223083356917,
+   "2-degree cells": 0.1967644939075023
+  },
+  "alt_t": {
+   "conventional (published)": 3.3288045253213867,
+   "heteroskedasticity-robust": 2.7642153107439693,
+   "Conley 100 km": 2.6239028051157027,
+   "Conley 300 km": 2.5399301098428686,
+   "Conley 500 km": 2.7590340540874236,
+   "state clusters": 3.0134811489706324,
+   "2-degree cells": 2.3533627776534476
+  },
+  "fit_raw": {
+   "range_km": 200,
+   "nugget": 0.0
+  },
+  "fit_net_of_controls": {
+   "range_km": 75,
+   "nugget": 0.1
+  },
+  "moran_exposure_real": 0.7713385583476787,
+  "moran_exposure_placebo_raw_mean": 0.7579129904742065,
+  "placebo_raw": {
+   "share_abs_t_ge_published": 0.021,
+   "reject_rate_5pct": 0.197,
+   "abs_t_q95": 2.799841093729892
+  },
+  "placebo_net_of_controls_robust": {
+   "t": 2.7642153107439693,
+   "share_abs_t_ge": 0.011,
+   "reject_rate_5pct": 0.08
+  },
+  "placebo_net_of_controls_conley300": {
+   "t": 2.5399301098428686,
+   "share_abs_t_ge": 0.024,
+   "reject_rate_5pct": 0.088
+  },
+  "weight_share_top_5pct_counties": 0.4045227930127219,
+  "placebo_net_of_controls": {
+   "share_abs_t_ge_published": 0.037,
+   "reject_rate_5pct": 0.203,
+   "abs_t_q95": 3.086702023271031
+  }
+ }
+}

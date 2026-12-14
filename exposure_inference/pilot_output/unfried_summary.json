@@ -1,0 +1,77 @@
+{
+ "A": {
+  "n": 480847,
+  "regions": 428,
+  "coef": -0.11646437880571424,
+  "se": 0.04324300134416973,
+  "t": -2.6932538257180116,
+  "pointwise_ci": [
+   -0.2012206614402869,
+   -0.031708096171141564
+  ],
+  "crit_radius_grid": 2.416328000722279,
+  "crit_radius_by_threshold_grid": 2.9311319247869,
+  "uniform_ci_radius_grid": [
+   -0.22095365378890272,
+   -0.011975103822525757
+  ],
+  "uniform_ci_full_grid": [
+   -0.24321532056921297,
+   0.010286562957784504
+  ],
+  "radius_grid_same_sign": 0.75,
+  "radius_grid_excl_zero_pointwise": 0.25,
+  "radius_grid_excl_zero_uniform": 0.25,
+  "full_grid_cells": 32,
+  "full_grid_same_sign": 0.375,
+  "full_grid_excl_zero_pointwise": 0.125,
+  "full_grid_excl_zero_uniform": 0.0
+ },
+ "B": {
+  "moran_resid_I": 0.04200406676298261,
+  "moran_resid_z": 9.781577804278752,
+  "moran_resid_p": 0.001,
+  "alt_se": {
+   "region cluster (published)": 0.04324300134416973,
+   "Conley 100 km": 0.042932039991114314,
+   "Conley 500 km": 0.04210167878279185,
+   "1-degree cells": 0.03896531846557417,
+   "2-degree cells": 0.04331061532148991,
+   "country": 0.04855661411848372
+  },
+  "alt_t": {
+   "region cluster (published)": -2.6932538257180116,
+   "Conley 100 km": -2.7127613509588406,
+   "Conley 500 km": -2.7662644857125396,
+   "1-degree cells": -2.988924084082886,
+   "2-degree cells": -2.6890492767468674,
+   "country": -2.398527593409371
+  },
+  "calibrated": {
+   "range_km": 400,
+   "nugget": 0.0,
+   "ar1": 0.5,
+   "target": [
+    3.2662150558774288,
+    2.6167089905933967,
+    1.4192049221851704,
+    0.4785033805709419,
+    0.003743107703299398,
+    0.20477926642549896
+   ],
+   "fitted": [
+    2.3670146066895135,
+    2.0703782663138157,
+    1.5166390236681035,
+    0.5529792582363516,
+    0.003927450129388117,
+    0.07051135287395519
+   ]
+  },
+  "placebo_reps": 500,
+  "placebo_share_abs_t_ge_published": 0.022,
+  "placebo_reject_rate_5pct": 0.102,
+  "placebo_t_sd": 1.2216460917557734,
+  "placebo_abs_t_q95": 2.309155701895307
+ }
+}

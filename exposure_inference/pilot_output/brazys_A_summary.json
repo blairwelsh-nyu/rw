@@ -1,0 +1,28 @@
+{
+ "n": 100688,
+ "clusters": 8776,
+ "published_radius": 50,
+ "diff": -0.013063837591779249,
+ "se": 0.005765301023036184,
+ "t": -2.265941975896938,
+ "pointwise_ci": [
+  -0.02436382759693017,
+  -0.00176384758662833
+ ],
+ "crit_pairs_grid": 2.612739485487045,
+ "crit_mult_grid": 2.582905839419342,
+ "crit_mult_all100": 2.815107189293151,
+ "uniform_ci_published": [
+  -0.02880940620764178,
+  0.0026817310240832837
+ ],
+ "share_grid_same_sign": 1.0,
+ "share_grid_excl_zero_pointwise": 0.7,
+ "share_grid_excl_zero_uniform": 0.0,
+ "all100_same_sign": 0.99,
+ "all100_excl_zero_pointwise": 0.79,
+ "all100_excl_zero_uniform": 0.01,
+ "max_abs_t_grid": 2.5861578647919092,
+ "max_abs_t_all100": 2.841349884324145,
+ "radius_of_max_abs_t_all100": 18
+}
