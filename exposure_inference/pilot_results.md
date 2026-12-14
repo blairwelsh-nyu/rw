@@ -8,27 +8,29 @@ survey data or coordinates are committed.
 
 With the re-randomisation placebo added, **both diagnostics change the conclusion in both
 survey-exposure studies**, which is the brief's condition for the full article. The grid-cell slot is
-filled but its headline could not be assessed (see that section).
+filled by Pierskalla, De Juan and Montgomery, whose headline reproduces exactly and survives the
+placebo.
 
 | Study | A: uniform interval includes zero where the pointwise one did not | B: placebo draws beating the published t, noise field | B: same, sites or events re-randomised | Published standard error rejects placebo at nominal 5% |
 |---|---|---|---|---|
 | Brazys and Kotsadam (ISQ 2020) | Yes | 3.9% to 4.4% | 10.9% to 14.8% | 8% (noise); 16% to 20% (re-randomised) |
 | Unfried and Kis-Katos (JPR 2023) | No over radius alone; yes once the casualty threshold is searched too | 2.2% | 5.2% to 6.6% | 10% (noise); 16% to 18% (re-randomised) |
 | Acharya, Blackwell and Sen (JOP 2016) | Not applicable | 5.6% for the headline outcome; 0.4% to 3.7% for the other two | Not applicable | 16% to 20% |
+| Pierskalla, De Juan and Montgomery (BJPS 2019), grid cells | Not applicable | 0.6% and 1.1% (two headline exposures) | Not applicable | 9% to 13% |
 | Carter, Shaver and Wright (JOP 2019), grid cells | Not applicable | Not assessed: my estimate is not significant and is unverified | Not applicable | 15% to 18% |
 
 Reasoning. The search adjustment raises critical values from 1.96 to between 2.4 and 2.9, enough to
 change one headline result outright and a second under a wider search. A stationary noise field
 understated the problem for buffer exposures, as suspected: once the placebo moves the actual sites or
 events and rebuilds the buffers, the share of placebo draws beating the published t rises above 5% in
-both survey studies, clearly for Brazys and Kotsadam and narrowly for Unfried and Kis-Katos. In all four
+both survey studies, clearly for Brazys and Kotsadam and narrowly for Unfried and Kis-Katos. In all five
 studies the published standard errors reject placebo exposures 8% to 20% of the time at a nominal 5%.
 The one-article plan therefore holds on this evidence: the placebo is the common spine, built from a
 noise field for district and grid designs and from re-randomised sites for survey-exposure designs, with
 the uniform band added for the latter. The Unfried and Kis-Katos result is close to the 5% line and
 rests on 500 draws, so it should not be leaned on.
 
-Nothing in the pilot establishes an error in a published study. The three headline estimates checked
+Nothing in the pilot establishes an error in a published study. The four headline estimates checked
 against published or posted numbers were recovered. The Carter, Shaver and Wright estimates could not be
 checked against the published table.
 
@@ -183,6 +185,40 @@ to small differences in exposure coding. 500 draws per variant.
 Moved events fall further from survey clusters than real ones, so placebo exposure is about a third as
 common as the real exposure. A placebo that keeps events near populated places would be a better match.
 
+## Pierskalla, De Juan and Montgomery (2019), "The Territorial Expansion of the Colonial State" (grid-cell pilot)
+
+`code/pilot_pdm.py`. 393 grid cells of 50 km in German East Africa, 1890 to 1909 (7,074 cell-years);
+logit of colonial station presence on the one-year lags of a Battle Index (exposure to nearby battles)
+and a Territorial Control Value, with controls and year dummies; clustered by grid cell. Table 1
+Model 1 was read from the article and **reproduces exactly**.
+
+| Quantity | Battle Index | Control Value |
+|---|---|---|
+| Published coefficient (se) | 0.621 (0.170) | 2.292 (0.590) |
+| Reproduced coefficient (se), t | 0.621 (0.170), 3.65 | 2.292 (0.590), 3.89 |
+| Moran's I of residuals (cell means, 8 nearest cells) | -0.03, z = -1.3 | same model |
+| t, Conley 100 km; 200 km; 400 km | 3.67; 3.48; 2.98 | 3.80; 3.73; 4.30 |
+| t, 1-degree cells; 2-degree cells | 3.96; 3.21 | 3.85; 3.35 |
+| Fitted noise: range, nugget share, year-to-year correlation | 800 km, 0, 0.35 | 300 km, 0.45, 0.95 |
+| Moran's I of exposure, real against placebo | 0.90 against 0.76 | 0.19 against 0.19 |
+| Placebo draws with larger absolute t | 0.6% | 1.1% |
+| Placebo rejection rate at nominal 5% | 12.6% | 9.0% |
+
+Both headline results survive: the published standard errors over-reject noise by a factor of about
+two, but the t statistics are large enough that it does not matter. This gives the reanalysis table a
+case where the placebo leaves a conclusion standing. The placebo for the Battle Index is less spatially
+clustered than the real index (0.76 against 0.90), so 0.6% is somewhat too favourable.
+
+Cell positions are reconstructed. The archive maps only an alternative 40 km grid, so centroids of the
+50 km cells were recovered from the cell numbering, with cell size and origin chosen so the cells fall
+inside the mapped colony and the 1909 station cells sit next to the mapped 1909 stations. On the 1890
+stations, which were not used in the fit, all 12 station cells lie within 0.4 degrees of a mapped
+station cell. Positions are approximate, by roughly a quarter of a cell.
+
+Other candidates examined and set aside: Pierskalla and Hollenbach (APSR 2013; exposure variable
+withheld from the archive) and Koren and Sarbahi (ISQ 2018; a pooled logit on more than a million
+cell-years, too heavy for 1,000 refits here, and its main table could not be read).
+
 ## Carter, Shaver and Wright (2019), "Places to Hide" (grid-cell pilot)
 
 `code/pilot_csw.py`. 64,458 PRIO-GRID cells in 183 countries, one cross-section; number of ethnic groups
@@ -190,9 +226,7 @@ in the cell on terrain, with distances to capital and border, cell area, three c
 and country fixed effects; clustered by administrative unit (2,237). Specification from the authors'
 do-file (Table 1, Models 5 and 6). **The estimates are unverified: the published table could not be
 retrieved, and my estimates are not statistically significant, so either the published models are also
-insignificant or my sample or specification differs from the authors'.** The first candidate examined
-for this slot (Pierskalla and Hollenbach, APSR 2013) could not be used because its archive omits the
-cell phone coverage variable.
+insignificant or my sample or specification differs from the authors'.**
 
 | Quantity | Model 5: variance of ruggedness | Model 6: mean ruggedness |
 |---|---|---|
@@ -209,8 +243,7 @@ cell phone coverage variable.
 The placebo works as intended on a grid: residuals are strongly spatially correlated, unclustered
 standard errors reject noise about 70% of the time, and even clustering by administrative unit or
 country leaves rejection rates of 12% to 18%. Because the estimate itself is not significant here, the
-"changes conclusions" rule cannot be applied; a grid study with a significant, verifiable headline is
-still needed for the reanalysis table. Noise was simulated within countries, with countries of more than
+"changes conclusions" rule cannot be applied. Noise was simulated within countries, with countries of more than
 1,500 cells cut into 15-degree longitude bands, which understates long-range dependence.
 
 ## What the pilot implies for the paper
@@ -225,9 +258,9 @@ still needed for the reanalysis table. Noise was simulated within countries, wit
 
 ## Departures from the brief
 
-- The grid-cell slot was filled with Carter, Shaver and Wright after two other candidates proved
-  unusable (Nemeth, Mauslein and Stapley, JOP 2014: no single headline exposure; Pierskalla and
-  Hollenbach, APSR 2013: exposure variable withheld from the archive). Its headline is unverified.
+- The grid-cell slot is filled by Pierskalla, De Juan and Montgomery (verified), with Carter, Shaver
+  and Wright as a second, unverified case. Both are pooled or global grids; neither is the
+  single-country cross-section the brief had in mind, and the first uses reconstructed cell positions.
 - The radius-by-window grid was limited to what the archives supply. Neither survey design has a
   look-back window, and Unfried and Kis-Katos has four radii. Rebuilding exposure from event data was
   not attempted.

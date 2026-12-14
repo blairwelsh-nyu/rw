@@ -1,41 +1,80 @@
 {
  "battle_index": {
-  "n": 2736,
-  "cells": 152,
-  "coef": 0.89653721289933,
-  "se": 0.39868950111442075,
-  "t": 2.248710363311099,
-  "moran_resid_I": -0.007270746011477414,
-  "moran_resid_z": -0.055574583069018926,
+  "n": 7074,
+  "cells": 393,
+  "coef": 0.6208202801787671,
+  "se": 0.16995331190299248,
+  "t": 3.6528872148906673,
+  "moran_resid_I": -0.033561763741484105,
+  "moran_resid_z": -1.2656857105588262,
   "alt_se": {
-   "grid cell (published)": 0.39868950111442075,
-   "Conley 100 km": 0.3938379906263335,
-   "Conley 200 km": 0.3493942118549924,
-   "Conley 400 km": 0.28891024128353987,
-   "1-degree cells": 0.38934170090237535,
-   "2-degree cells": 0.34387279518866143
+   "grid cell (published)": 0.16995331190299248,
+   "Conley 100 km": 0.16924964092463532,
+   "Conley 200 km": 0.1785834495745087,
+   "Conley 400 km": 0.20811569027812543,
+   "1-degree cells": 0.15673490980271118,
+   "2-degree cells": 0.1933595469125471
   },
   "alt_t": {
-   "grid cell (published)": 2.248710363311099,
-   "Conley 100 km": 2.2764112001321593,
-   "Conley 200 km": 2.565976145224226,
-   "Conley 400 km": 3.103168682827889,
-   "1-degree cells": 2.3027002009325743,
-   "2-degree cells": 2.6071769137987677
+   "grid cell (published)": 3.6528872148906673,
+   "Conley 100 km": 3.66807443009708,
+   "Conley 200 km": 3.4763595487595738,
+   "Conley 400 km": 2.9830537012807827,
+   "1-degree cells": 3.960957268296002,
+   "2-degree cells": 3.2107040489681773
   },
   "noise": {
-   "range_km": 100,
+   "range_km": 800,
    "nugget": 0.0,
-   "ar1": 0.35633143216895535
+   "ar1": 0.34887914169038803
   },
-  "moran_exposure_real": 0.4061473319589263,
-  "moran_exposure_placebo": 0.4268360707156762,
-  "lag1_corr_real": 0.33204402459952886,
-  "lag1_corr_placebo": 0.2847293470754886,
+  "moran_exposure_real": 0.8977890334743319,
+  "moran_exposure_placebo": 0.7558102540960745,
+  "lag1_corr_real": 0.3208302680718861,
+  "lag1_corr_placebo": 0.2595091819863795,
   "placebo_reps": 1000,
-  "share_abs_t_ge_published": 0.075,
-  "reject_rate_5pct": 0.121,
-  "abs_t_q95": 2.539803114593254,
-  "t_sd": 1.2919996038236887
+  "share_abs_t_ge_published": 0.006,
+  "reject_rate_5pct": 0.126,
+  "abs_t_q95": 2.609432646776829,
+  "t_sd": 1.2855275212894037
+ },
+ "control_value": {
+  "n": 7074,
+  "cells": 393,
+  "coef": 2.2923571597863805,
+  "se": 0.5898872316331383,
+  "t": 3.8860938783839276,
+  "moran_resid_I": -0.03356176374148408,
+  "moran_resid_z": -1.3182423180836178,
+  "alt_se": {
+   "grid cell (published)": 0.5898872316331383,
+   "Conley 100 km": 0.6032035482486439,
+   "Conley 200 km": 0.6143516497294076,
+   "Conley 400 km": 0.5327371759449318,
+   "1-degree cells": 0.5954321416690298,
+   "2-degree cells": 0.6834460488138424
+  },
+  "alt_t": {
+   "grid cell (published)": 3.8860938783839276,
+   "Conley 100 km": 3.8003045015933132,
+   "Conley 200 km": 3.7313437032293377,
+   "Conley 400 km": 4.302979524040834,
+   "1-degree cells": 3.8499049671063683,
+   "2-degree cells": 3.354115754659626
+  },
+  "noise": {
+   "range_km": 300,
+   "nugget": 0.45,
+   "ar1": 0.9466260638307786
+  },
+  "moran_exposure_real": 0.18725884292686132,
+  "moran_exposure_placebo": 0.19430785646348042,
+  "lag1_corr_real": 0.9428341452129785,
+  "lag1_corr_placebo": 0.8565183942315027,
+  "placebo_reps": 1000,
+  "share_abs_t_ge_published": 0.011,
+  "reject_rate_5pct": 0.09,
+  "abs_t_q95": 2.4749328004235127,
+  "t_sd": 1.1265537242088988
  }
 }
