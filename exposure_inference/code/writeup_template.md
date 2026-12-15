@@ -191,6 +191,6 @@ Run on 15 December 2026; results in `remaining_checks.md`.
 ## Open
 
 - Coordinates posted by authors (Brazys and Kotsadam; Unfried and Kis-Katos; Pengl et al.; Kaila et
-  al.) were read from scratch storage and nothing recoverable was committed. Whether using them
-  fits the survey access terms is for the PI to confirm.
+  al.) were read from scratch storage and nothing recoverable was committed. The PI confirmed on
+  15 December 2026 that they may be used.
 - Schutte and Donnay (2014) and the Conley and Kelly table of studies are still unread.

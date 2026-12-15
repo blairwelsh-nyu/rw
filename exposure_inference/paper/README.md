@@ -8,8 +8,9 @@ output files. `manuscript.docx` is a pandoc conversion of `manuscript.md`.
 
 1. **Authors.** The author line is a placeholder. Co-authorship and whether to include your own
    exposure designs are undecided.
-2. **Access terms.** Five results use survey coordinates posted by the studies' authors. Confirm
-   that this fits the Afrobarometer and DHS terms before the results are circulated.
+2. **Access terms.** Five results use survey coordinates posted by the studies' authors. The PI
+   confirmed on 15 December 2026 that these may be used. The coordinates stay outside the
+   repository.
 3. **Named studies.** The draft names studies whose results weaken under the diagnostics. No error is
    alleged and no author has been contacted. Whether to contact authors before circulation is your
    decision.
