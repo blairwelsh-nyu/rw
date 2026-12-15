@@ -1,0 +1,250 @@
+{
+ "bribe_police": {
+  "cluster": {
+   "groups": 8611,
+   "supt_crit": 2.4459468626136016,
+   "pointwise": 3,
+   "beyond_band": 3,
+   "cells": 4,
+   "t": {
+    "25": 1.1941242362209468,
+    "50": 5.3211602943327465,
+    "100": 5.67681372954717,
+    "200": 2.7883671687372353
+   },
+   "t_published_cell": 5.3211602943327465,
+   "published_cell_beyond_band": true
+  },
+  "district_id": {
+   "groups": 4127,
+   "supt_crit": 2.4406592407931083,
+   "pointwise": 3,
+   "beyond_band": 3,
+   "cells": 4,
+   "t": {
+    "25": 1.1392178315977113,
+    "50": 5.287123906153438,
+    "100": 4.866215452515506,
+    "200": 2.545113373669183
+   },
+   "t_published_cell": 5.287123906153438,
+   "published_cell_beyond_band": true
+  },
+  "region_id": {
+   "groups": 539,
+   "supt_crit": 2.4280262873086573,
+   "pointwise": 2,
+   "beyond_band": 2,
+   "cells": 4,
+   "t": {
+    "25": 1.1182531150571227,
+    "50": 4.325768773621114,
+    "100": 4.2474418534377785,
+    "200": 1.367271708081651
+   },
+   "t_published_cell": 4.325768773621114,
+   "published_cell_beyond_band": true
+  },
+  "country": {
+   "groups": 33,
+   "supt_crit": 2.4279722351219357,
+   "pointwise": 2,
+   "beyond_band": 2,
+   "cells": 4,
+   "t": {
+    "25": 1.4134627042009063,
+    "50": 3.5199555219754637,
+    "100": 3.9660356810485125,
+    "200": 1.4073214400619365
+   },
+   "t_published_cell": 3.5199555219754637,
+   "published_cell_beyond_band": true
+  }
+ },
+ "bribe_permit": {
+  "cluster": {
+   "groups": 8612,
+   "supt_crit": 2.415696856346815,
+   "pointwise": 1,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": -0.3955873239971567,
+    "50": 1.7176485961522185,
+    "100": 1.3465379847411363,
+    "200": 2.9562420759393278
+   },
+   "t_published_cell": 1.7176485961522185,
+   "published_cell_beyond_band": false
+  },
+  "district_id": {
+   "groups": 4127,
+   "supt_crit": 2.452160348516404,
+   "pointwise": 2,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": -0.6351251197316327,
+    "50": 2.4069606846384857,
+    "100": 1.4493531548858027,
+    "200": 2.8736487650966707
+   },
+   "t_published_cell": 2.4069606846384857,
+   "published_cell_beyond_band": false
+  },
+  "region_id": {
+   "groups": 539,
+   "supt_crit": 2.430392223378729,
+   "pointwise": 1,
+   "beyond_band": 0,
+   "cells": 4,
+   "t": {
+    "25": -0.5953384767627153,
+    "50": 2.1998064751624797,
+    "100": 1.2610306036143428,
+    "200": 1.9328873883480793
+   },
+   "t_published_cell": 2.1998064751624797,
+   "published_cell_beyond_band": false
+  },
+  "country": {
+   "groups": 33,
+   "supt_crit": 2.3543538055127478,
+   "pointwise": 1,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": -0.48059643743605346,
+    "50": 1.7011561788660343,
+    "100": 1.1289370813862032,
+    "200": 2.3842481250750316
+   },
+   "t_published_cell": 1.7011561788660343,
+   "published_cell_beyond_band": false
+  }
+ },
+ "local_corruption": {
+  "cluster": {
+   "groups": 6688,
+   "supt_crit": 2.4632306300531623,
+   "pointwise": 4,
+   "beyond_band": 2,
+   "cells": 4,
+   "t": {
+    "25": 2.657595752884725,
+    "50": 2.193835723935294,
+    "100": 2.137867588427514,
+    "200": 6.557320875162954
+   },
+   "t_published_cell": 2.193835723935294,
+   "published_cell_beyond_band": false
+  },
+  "district_id": {
+   "groups": 3649,
+   "supt_crit": 2.456113152395532,
+   "pointwise": 4,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": 2.252981517539264,
+    "50": 2.2568162034428965,
+    "100": 2.1148748304202822,
+    "200": 6.00070989488405
+   },
+   "t_published_cell": 2.2568162034428965,
+   "published_cell_beyond_band": false
+  },
+  "region_id": {
+   "groups": 464,
+   "supt_crit": 2.365648449706536,
+   "pointwise": 1,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": 1.6789542862012776,
+    "50": 1.8993490083679927,
+    "100": 1.3056538276916485,
+    "200": 5.287503553620955
+   },
+   "t_published_cell": 1.8993490083679927,
+   "published_cell_beyond_band": false
+  },
+  "country": {
+   "groups": 32,
+   "supt_crit": 2.4228353524666693,
+   "pointwise": 3,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": 2.0151259002149087,
+    "50": 2.3951738971403187,
+    "100": 1.7348195847117243,
+    "200": 4.438551973462157
+   },
+   "t_published_cell": 2.3951738971403187,
+   "published_cell_beyond_band": false
+  }
+ },
+ "corruption_police": {
+  "cluster": {
+   "groups": 8581,
+   "supt_crit": 2.4810766040655037,
+   "pointwise": 1,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": 0.5769670744537021,
+    "50": 0.18227877952508859,
+    "100": 0.789013170550094,
+    "200": 3.556007596814354
+   },
+   "t_published_cell": 0.18227877952508859,
+   "published_cell_beyond_band": false
+  },
+  "district_id": {
+   "groups": 4125,
+   "supt_crit": 2.4682210459933875,
+   "pointwise": 1,
+   "beyond_band": 1,
+   "cells": 4,
+   "t": {
+    "25": 0.5946623971215956,
+    "50": 0.14420514995872272,
+    "100": 0.6750486788104682,
+    "200": 3.292127193467393
+   },
+   "t_published_cell": 0.14420514995872272,
+   "published_cell_beyond_band": false
+  },
+  "region_id": {
+   "groups": 538,
+   "supt_crit": 2.441480994444894,
+   "pointwise": 1,
+   "beyond_band": 0,
+   "cells": 4,
+   "t": {
+    "25": 0.46759321100450435,
+    "50": 0.11789984614248193,
+    "100": 0.44953154358232733,
+    "200": 2.195850584527471
+   },
+   "t_published_cell": 0.11789984614248193,
+   "published_cell_beyond_band": false
+  },
+  "country": {
+   "groups": 33,
+   "supt_crit": 2.4742962640740758,
+   "pointwise": 0,
+   "beyond_band": 0,
+   "cells": 4,
+   "t": {
+    "25": 0.38609204891917576,
+    "50": 0.14593171346552858,
+    "100": 0.5184846625808955,
+    "200": 1.752120760016681
+   },
+   "t_published_cell": 0.14593171346552858,
+   "published_cell_beyond_band": false
+  }
+ }
+}

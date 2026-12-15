@@ -126,6 +126,7 @@ Found while reproducing, not planned in the brief.
 | Hager and Hilbig (AJPS 2019), with controls | default lm | 3.04 (HC1) | | 2.31 (county); 1.85 (state) |
 | Pickbourn et al. (World Development 2022), improved water | household clusters | 5 of 6 radii significant | | 2 of 6 with district clusters |
 | Reny and Newman (APSR 2018) | robust | 4.02 | | 1.91 (16 counties) |
+| Tuki (Terrorism and Political Violence 2024), two-stage least squares, 30 km | default | 3.33 | 2.05 (138 districts) | 1.48 (37 states) |
 | Wang, Pearson and McCauley (JOP 2022), economy bad | location clusters | -4.64 | as published | -1.89 (regions); -2.04 (19 countries) |
 
 The Homola et al. result has been reanalysed in print by others; it is included because the same
@@ -179,6 +180,12 @@ Run on 15 December 2026; results in `remaining_checks.md`.
   over-rejection under spatial correlation (to 22% to 28%) and does not remove it.
 - Window as a second dimension: possible only in Unfried and Kis-Katos. The published cell survives
   radii alone and age ranges alone, and not the 24-cell grid (critical value 2.91).
+- Coarse-cluster band for the four survey studies without coordinates: Knutsen et al. (police
+  bribes) and Huang and Cao hold at every level; Wang, Pearson and McCauley and Pickbourn et al.
+  do not hold with region, country or district clusters.
+- Tuki (Terrorism and Political Violence 2024), instrumental variables with default errors: t at
+  30 km falls from 3.33 to 2.05 with district clusters and the first-stage F from 22.9 to 4.6.
+  Unverified against the published table.
 - Prior work: two of the five sources read in full, three at abstract level, one still unread.
 
 ## Open

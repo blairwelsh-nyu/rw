@@ -1,7 +1,8 @@
 # Remaining checks
 
 Written 15 December 2026. Every number is from the output files named in each section. These are
-the four items listed as not done in `audit_writeup.md`.
+the four items listed as not done in `audit_writeup.md` (sections 1 to 4) and two further items
+left open after them (sections 5 and 6).
 
 ## 1. DHS displacement (regression calibration)
 
@@ -110,6 +111,63 @@ are now in `stage0_prior_work.md`.
 
 Nothing read contradicts the conclusion of Stage 0 that both diagnostics are open for survey-exposure
 designs.
+
+## 5. Uniform band with coarse clusters, studies without coordinates
+
+Script `code/checks_coarse.py`; outputs `audit_output/{kkow,wpm,pick,hc}_coarse.json`.
+
+Four survey studies give exposure at several radii but no coordinates, so spatial cells cannot be
+formed. The band is recomputed with scores summed over the administrative units in each archive.
+Entries are: t of the published cell; critical value; cells beyond the band, of the grid size.
+
+| Study, outcome (grid) | Published clusters | Districts | Regions | Countries |
+|---|---|---|---|---|
+| Knutsen et al., police bribes (4 radii) | 5.32; 2.45; 3 | 5.29; 2.44; 3 | 4.33; 2.43; 2 | 3.52; 2.43; 2 |
+| Knutsen et al., local corruption (4) | 2.19; 2.46; 2 | 2.26; 2.46; 1 | 1.90; 2.37; 1 | 2.40; 2.42; 1 |
+| Wang, Pearson and McCauley, economy bad, binary (8) | -4.64; 2.59; 8 | | -1.88; 2.45; 1 | -2.03; 2.44; 2 |
+| Wang et al., economy bad, ordinal (8) | -5.26; 2.62; 8 | | -1.90; 2.50; 1 | -2.04; 2.46; 1 |
+| Wang et al., economy worse in a year, binary (8) | -4.89; 2.58; 5 | | -2.13; 2.44; 3 | -2.18; 2.45; 3 |
+| Wang et al., economy worse in a year, ordinal (8) | -4.08; 2.56; 5 | | -1.79; 2.46; 1 | -1.80; 2.37; 3 |
+| Huang and Cao (authors' 31 radii) | 2.87; 2.58; 3 | | 3.01; 2.50; 3 | 3.19; 2.43; 3 |
+| Pickbourn et al., improved water (6 radii, no single published cell) | 2.53; 5 | 2.54; 0 | | |
+
+Group counts: Knutsen et al. 8,611 clusters, 4,127 districts, 539 regions, 33 countries; Wang et
+al. about 6,200 towns, 258 to 283 regions, 20 countries; Huang and Cao 1,299 locations, 132 regions,
+15 countries; Pickbourn et al. 1,930 households, 99 districts.
+
+Reading. Knutsen et al. (police bribes) and Huang and Cao hold at every level. The four Wang,
+Pearson and McCauley results hold with town clusters and at the published 50 km cell fail the band
+with region or country clusters; the published cell is then not significant even one at a time in
+two of four outcomes. Pickbourn et al. lose every radius under the band with district clusters. One
+count differs from `audit_results.md` (8 of 8 here against 7 of 8 for the first Wang et al. outcome):
+one cell sits at the critical value and the bootstrap draw differs.
+
+Country-level groupings have 15 to 33 groups, where the simulation in section 2 shows the band
+over-rejects, so failures at that level are the more informative direction.
+
+## 6. Tuki (Terrorism and Political Violence 2024)
+
+Script `code/audit_tuki24.py`; output `audit_output/tuki24_summary.json`. Listed in
+`audit_results.md` as feasible and not run. Afrobarometer round 7, Nigeria, 1,406 respondents.
+Two-stage least squares of outgroup hostility on violent incidents within 30 km, instrumented by
+forest cover within the buffer and its square; default standard errors in the author's do-file. The
+published table was not read, so the estimates are unverified.
+
+| Radius | Coefficient | t, default | t, robust | t, district clusters (138) | t, state clusters (37) | First-stage F, default | First-stage F, district | First-stage F, state |
+|---|---|---|---|---|---|---|---|---|
+| 20 km | 0.013 | 1.30 | 1.29 | 0.92 | 0.68 | 12.8 | 2.2 | 1.5 |
+| 30 km (published) | 0.025 | 3.33 | 3.38 | 2.05 | 1.48 | 22.9 | 4.6 | 2.4 |
+| 40 km | 0.020 | 3.23 | 3.27 | 2.10 | 1.57 | 28.3 | 5.2 | 2.8 |
+
+Reading. Buffers are drawn around each dwelling, so there is no sampling-cluster identifier to
+rebuild (1,370 distinct buffers for 1,406 respondents); the district is the smallest usable spatial
+cluster. With district clusters the 30 km estimate is at the margin (t = 2.05) and the instrument
+is weak (first-stage F of 4.6). The 20 km estimate is not significant under any standard error. The
+least-squares coefficient at 30 km is 0.0015, one seventeenth of the instrumented one. Sup-t
+critical value over the three radii, near-individual clusters: 2.31.
+
+This joins the clustering table in the write-up: a third study by the same author with errors that
+are not clustered, and the one where clustering matters most.
 
 ## What changes in the write-up
 

@@ -307,9 +307,8 @@ This study has already been reanalysed in print by others. Script: `code/audit_h
   buffer and a time-invariant placebo is absorbed by the district effects.
 - Wegenast, Khanna and Schneider (ISQ 2020): the archive holds no replication files.
 - Thomas et al. (JDE 2020): a regression discontinuity at 40 m from an electricity pole, not a buffer.
-- Tuki (Terrorism and Political Violence 2024): instrumental-variable models with default errors;
-  radii of 20, 30 and 40 km are in the archive but the outcome has to be rebuilt from survey items.
-  Not run.
+- Tuki (Terrorism and Political Violence 2024): run on 15 December 2026; see `remaining_checks.md`,
+  section 6.
 - Tuki (Environment and Security 2026): one radius (10 km), no coordinates.
 - Lyall, Blair and Imai (APSR 2013) and Lyall, Shiraito and Imai (JOP 2015): endorsement
   experiments estimated with multilevel Bayesian models, as I understand the design; scripts not
