@@ -284,8 +284,23 @@ both diagnostics as **apparently open** there, pending the Stage 1 reading of th
 
 ## Still to verify
 
-1. Conley and Kelly's paper itself, in particular the table of studies examined.
-2. Lewis and Topal, full text, for any joint inference across the 12 buffers.
-3. The Schutte and Donnay article and Linke and O'Loughlin (2015).
-4. Kelly's 2021 paper (CEPR DP16609).
-5. The published versions of Butts and Pollmann, where only working-paper text was read.
+Checked on 15 December 2026 against open versions (see `remaining_checks.md`, section 4).
+
+1. Conley and Kelly: abstract record only (UCD working paper WP24/17). It gives 30 studies. The table of
+   studies, and any statement on spatial HAC errors, remain unread.
+2. Lewis and Topal: Afrobarometer Working Paper 189 read in full. Twelve buffers (25, 50, 100, 250 km by
+   3, 6, 12 months) crossed with three trust outcomes, 36 models; results are summarised by counting
+   significant models; no joint or multiplicity-adjusted inference. Exposure is a five-category ordinal
+   of event counts, not a raw count. The journal version remains unread.
+3. Schutte and Donnay: still unverified, no open copy reached. Linke and O'Loughlin: abstract only (2005
+   North Caucasus survey, events in the two preceding years, "a wide range of distance and time
+   boundaries"); nothing on inference across windows at abstract level.
+4. Kelly (CEPR DP16609): abstract record only. Twenty studies; significance judged against synthetic
+   noise with the estimated spatial structure. Details unread.
+5. Pollmann: arXiv version 3 (April 2026) has pointwise intervals and no uniform band; reported as
+   *Econometrica* 94(5), 2026, doi:10.3982/ECTA21571, from a search listing (typeset article unread).
+   Butts: arXiv version 1 confirms pointwise inference and the criticism of ring "robustness"; published
+   as *Journal of Urban Economics* 133 (2023), doi:10.1016/j.jue.2022.103493 (article unread). The two
+   statements above about "valid inference after selection" and about pooling over significant rings are
+   not in arXiv version 1; they come from the later draft read for this review and should not be
+   attributed to the published article until it is checked.

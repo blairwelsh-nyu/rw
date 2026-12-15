@@ -188,12 +188,22 @@ probit, so they are not reproductions.
 - Five survey archives and four district archives were classified as out of scope from their file
   lists or scripts without being run.
 
-## Not done
+## Further checks
 
-- The regression-calibration sensitivity check for DHS displacement required by the brief.
-- A spatial-block version of the uniform band.
-- Window as a second grid dimension, except in Kaila et al.
-- The items marked "still to verify" in `stage0_prior_work.md`.
+Run on 15 December 2026; results in `remaining_checks.md`.
+
+- DHS displacement: regression calibration in Unfried and Kis-Katos leaves the estimate unchanged
+  (t of -2.79 before, -2.63 after, at 50 km). Possible in that study only.
+- Spatial blocks in the uniform band: Brazys and Kotsadam and Pengl et al. lose significance with any
+  spatial grouping; Unfried and Kis-Katos does not. In simulation the block band halves the
+  over-rejection under spatial correlation (to 22% to 28%) and does not remove it.
+- Window as a second dimension: possible only in Unfried and Kis-Katos. The published cell survives
+  radii alone and age ranges alone, and not the 24-cell grid (critical value 2.91).
+- Prior work: two of the five sources read in full, three at abstract level, one still unread.
+
+## Open
+
 - Coordinates posted by authors (Brazys and Kotsadam; Unfried and Kis-Katos; Pengl et al.; Kaila et
   al.) were read from scratch storage and nothing recoverable was committed. Whether using them
   fits the survey access terms is for the PI to confirm.
+- Schutte and Donnay (2014) and the Conley and Kelly table of studies are still unread.

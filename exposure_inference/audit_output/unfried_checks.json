@@ -1,0 +1,139 @@
+{
+ "n": 480847,
+ "locations": 19098,
+ "n_groups": {
+  "region": 428,
+  "country": 31,
+  "cell_2deg": 390,
+  "cell_4deg": 117
+ },
+ "archive": {
+  "coef": -0.11646437880571407,
+  "t": {
+   "region": -2.6932538257180076,
+   "country": -2.3985201111863685,
+   "cell_2deg": -2.689040888239509,
+   "cell_4deg": -3.041060109612967
+  }
+ },
+ "rebuilt_equal_share": {
+  "high": 0.9939752145692913,
+  "moderate": 0.8941430434212961
+ },
+ "grid": {
+  "region": {
+   "t_published_cell": -2.7943276226177534,
+   "pointwise": 6,
+   "cells": 24,
+   "all_24": {
+    "crit": 2.90529794448224,
+    "cells": 24,
+    "beyond_band": 3,
+    "published_cell_beyond_band": false
+   },
+   "radii_only": {
+    "crit": 2.4426303021126006,
+    "cells": 4,
+    "beyond_band": 1,
+    "published_cell_beyond_band": true
+   },
+   "windows_only": {
+    "crit": 2.4906809298480836,
+    "cells": 6,
+    "beyond_band": 4,
+    "published_cell_beyond_band": true
+   }
+  },
+  "country": {
+   "t_published_cell": -2.128311319872004,
+   "pointwise": 6,
+   "cells": 24,
+   "all_24": {
+    "crit": 2.8099278183241907,
+    "cells": 24,
+    "beyond_band": 1,
+    "published_cell_beyond_band": false
+   },
+   "radii_only": {
+    "crit": 2.417040409744527,
+    "cells": 4,
+    "beyond_band": 0,
+    "published_cell_beyond_band": false
+   },
+   "windows_only": {
+    "crit": 2.4119563752247135,
+    "cells": 6,
+    "beyond_band": 4,
+    "published_cell_beyond_band": false
+   }
+  },
+  "cell_2deg": {
+   "t_published_cell": -2.8638455533980216,
+   "pointwise": 8,
+   "cells": 24,
+   "all_24": {
+    "crit": 2.88040694838255,
+    "cells": 24,
+    "beyond_band": 3,
+    "published_cell_beyond_band": false
+   },
+   "radii_only": {
+    "crit": 2.434193197638559,
+    "cells": 4,
+    "beyond_band": 1,
+    "published_cell_beyond_band": true
+   },
+   "windows_only": {
+    "crit": 2.4228922648011575,
+    "cells": 6,
+    "beyond_band": 4,
+    "published_cell_beyond_band": true
+   }
+  },
+  "cell_4deg": {
+   "t_published_cell": -2.834807618493021,
+   "pointwise": 8,
+   "cells": 24,
+   "all_24": {
+    "crit": 2.8430276035354227,
+    "cells": 24,
+    "beyond_band": 3,
+    "published_cell_beyond_band": false
+   },
+   "radii_only": {
+    "crit": 2.382787612679303,
+    "cells": 4,
+    "beyond_band": 1,
+    "published_cell_beyond_band": true
+   },
+   "windows_only": {
+    "crit": 2.437289305295974,
+    "cells": 6,
+    "beyond_band": 5,
+    "published_cell_beyond_band": true
+   }
+  }
+ },
+ "displacement": {
+  "25": {
+   "draws": 40,
+   "coef_naive": -0.0850004489910092,
+   "t_naive": -1.1967061942607493,
+   "coef_calibrated": -0.09622729921749039,
+   "t_calibrated": -1.2817976702202372,
+   "corr_naive_calibrated": 0.9883583491608182,
+   "share_location_years_changed": 0.000872691730373163,
+   "share_persons_changed": 0.011849923156430216
+  },
+  "50": {
+   "draws": 40,
+   "coef_naive": -0.11769532387161052,
+   "t_naive": -2.7943276226177534,
+   "coef_calibrated": -0.11626623783957002,
+   "t_calibrated": -2.627700402652675,
+   "corr_naive_calibrated": 0.9954861452162742,
+   "share_location_years_changed": 0.0020071909798582747,
+   "share_persons_changed": 0.02367904967692426
+  }
+ }
+}
