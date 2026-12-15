@@ -8,7 +8,7 @@ def addb(study, frame, label, r, verif):
     add(study, frame, label, r['t'], r['share_abs_t_ge_published'], r['reject_rate_5pct'], r['moran_resid_I'], min(abs(v) for v in r['alt_t'].values()), verif)
 # pilot
 b = L(p + 'brazys_B_summary.json'); rr = L(p + 'brazys_rerand_summary.json')['placebo']
-add('Brazys and Kotsadam (ISQ 2020)', 'survey', 'active minus inactive, 25 km (sites re-randomised: relocate)', b['t_published'], rr['relocate']['share_abs_t_ge_published'], rr['relocate']['reject_rate_5pct'], b['moran_resid_I'], min(abs(v) for v in b['alt_t'].values()), 'exact')
+add('Brazys and Kotsadam (ISQ 2020)', 'survey', 'active minus inactive, 50 km (sites re-randomised)', b['t_published'], rr['relocate']['share_abs_t_ge_published'], rr['relocate']['reject_rate_5pct'], b['moran_resid_I'], min(abs(v) for v in b['alt_t'].values()), 'exact')
 u = L(p + 'unfried_summary.json'); uc = L(p + 'unfried_rerand_common.json')
 add('Unfried and Kis-Katos (JPR 2023)', 'survey', 'conflict exposure (events shifted)', u['A']['t'], uc['share_abs_t_ge_published'], uc['reject_rate_5pct'], u['B']['moran_resid_I'], min(abs(v) for v in u['B']['alt_t'].values()), 'matches working paper')
 a = L(p + 'abs_summary.json')['dem']

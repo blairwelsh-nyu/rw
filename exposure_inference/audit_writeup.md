@@ -96,7 +96,7 @@ One headline regression per study. "Smallest |t|" is the smallest across the sta
 
 | Study | Regression | Published t | Moran's I, residuals | Smallest \|t\| | Placebo share | Placebo rejection at 5% | Reproduction |
 |---|---|---|---|---|---|---|---|
-| Brazys and Kotsadam (ISQ 2020) | active minus inactive, 25 km (sites re-randomised: relocate) | -2.27 | 0.08 | 1.54 | 14.8% | 19.7% | exact |
+| Brazys and Kotsadam (ISQ 2020) | active minus inactive, 50 km (sites re-randomised) | -2.27 | 0.08 | 1.54 | 14.8% | 19.7% | exact |
 | Unfried and Kis-Katos (JPR 2023) | conflict exposure (events shifted) | -2.69 | 0.04 | 2.40 | 6.6% | 16.4% | matches working paper |
 | Acharya, Blackwell and Sen (JOP 2016) | Democratic identification on 1860 slave share | -2.98 | 0.03 | 2.26 | 5.6% | 20.4% | unverified |
 | Pierskalla, De Juan and Montgomery (BJPS 2019) | battle index | 3.65 | -0.03 | 2.98 | 0.6% | 12.6% | exact |
